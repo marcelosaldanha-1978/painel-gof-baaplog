@@ -27,15 +27,15 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.14'
       - name: Dependencias
         run: pip install -r requirements.txt
-      - name: 7. zizmor nos workflows
+      - name: 7. zizmor nos workflows e no dependabot.yml
         env:
           GH_TOKEN: ${{ github.token }}  # so para listar tags das actions (auditoria artipacked/unpinned)
-        run: zizmor --min-severity low --min-confidence low .github/workflows
+        run: zizmor --min-severity low --min-confidence low .github
       - name: Lint (ruff)
         run: ruff check motor tests
       - name: 1 e 2. Suite (vinculo, leitor, motor, extrato publico)
@@ -68,7 +68,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.14'
       - name: Dependencias
