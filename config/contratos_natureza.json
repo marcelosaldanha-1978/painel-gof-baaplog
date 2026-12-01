@@ -1,0 +1,12 @@
+{
+ "versao": "v1.0 (01dez2026)",
+ "fonte": "leitura do objeto, do amparo e dos aditivos de cada contrato no Contratos.gov.br; o Contratos.gov.br não informa se o objeto é contínuo ou de escopo. BaApLog: tabela começa vazia; todo contrato sai com a natureza presumida até ser classificado (python motor/contratos_a_classificar.py lista os pendentes)",
+ "valores": {
+  "continuo": "serviço ou fornecimento contínuo",
+  "escopo": "escopo predefinido",
+  "monopolio": "serviço público em monopólio",
+  "art108": "Lei 14.133, art. 108 (até 10 anos)"
+ },
+ "por_ug": {},
+ "conferir": {}
+}
