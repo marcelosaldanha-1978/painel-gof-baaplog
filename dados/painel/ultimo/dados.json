@@ -3,7 +3,7 @@
   "versao_motor": "0.4",
   "regra_vinculo": "2.0",
   "base_b1": "liquido",
-  "hoje": "2026-11-30",
+  "hoje": "2026-12-01",
   "fase": "A",
   "fontes": [
    {
@@ -16,20 +16,20 @@
    {
     "nome": "carteira",
     "arquivo": "carteira_processos.json",
-    "sha256": "53935e5e1231f6dc07c1f89b5adfad920134b2bfe3ed9bb98a014b335cb2263b",
-    "data_dado": "2026-11-30"
+    "sha256": "f064a95aa839b47488144aaf2676eaf08d663716f7aa4829c01c54c36e9f6477",
+    "data_dado": "2026-12-01"
    },
    {
     "nome": "kpis_painel",
     "arquivo": "kpis_painel.json",
-    "sha256": "e7e510bbe6f7ad460f0d6274c0507ebb45c351e4f11b5b9e1b78d91482350c91",
-    "data_dado": "2026-11-30"
+    "sha256": "bed4cc1718f6f7d5e7999180607b0dd91876af845a29ade0637bc0db2fa6919b",
+    "data_dado": "2026-12-01"
    },
    {
     "nome": "atas",
-    "arquivo": "atas_pncp_2026-11-30.json",
-    "sha256": "1f5df75e48b142d561239a5bc584c44348fde4c8bec42d1a6f695b10326e9cec",
-    "data_dado": "2026-11-30"
+    "arquivo": "atas_pncp_2026-12-01.json",
+    "sha256": "2acbf91761edb6e340a7af41ccdaf37415a9b3f1efb4ec090b49858a3873a314",
+    "data_dado": "2026-12-01"
    },
    {
     "nome": "fichas_pncp",
@@ -51,11 +51,11 @@
    }
   ],
   "fonte_b1": "tg",
-  "idade_b1_dias_uteis": 1,
+  "idade_b1_dias_uteis": 2,
   "b1_fresco": true,
   "dias_uteis_fresco": 2,
   "dias_pendencias_amarelo": 14,
-  "fonte_b1_motivo": "TG fresco (1 dias uteis)",
+  "fonte_b1_motivo": "TG fresco (2 dias uteis)",
   "data_portal": "2026-11-25",
   "data_tg": "2026-11-27"
  },
@@ -506,8 +506,8 @@
    "nao_publicados": 2
   },
   "kpis_painel": {
-   "lido_em": "2026-11-30",
-   "origem": "Planilha GCALC_BAAPLOG_-_VF, lida em 2026-11-30 pela conta de serviço só de leitura (gof-painel-leitura@claude-workspace-mcp-486219.iam.gserviceaccount.com); aba Painel, linha 5 (A5:E5)",
+   "lido_em": "2026-12-01",
+   "origem": "Planilha GCALC_BAAPLOG_-_VF, lida em 2026-12-01 pela conta de serviço só de leitura (gof-painel-leitura@claude-workspace-mcp-486219.iam.gserviceaccount.com); aba Painel, linha 5 (A5:E5)",
    "processos": "12",
    "valor_estimado": "R$ 75.312.730,52",
    "score_bsc": "66,9%",
@@ -527,7 +527,7 @@
     "processo": "PE 90315/2026",
     "ata": "00014/2026",
     "vigencia_fim": "2027-05-17",
-    "dias": 168
+    "dias": 167
    }
   },
   "processos": [
@@ -693,13 +693,13 @@
      "desde": "2026-11-04"
     }
    ],
-   "dias": 23
+   "dias": 24
   },
   "conferencia": {
-   "data": "2026-11-23",
+   "data": "2026-11-30",
    "divergencias": 1,
    "eventos": 1,
-   "gravaveis": 0,
+   "gravaveis": 3,
    "atas_diferentes": 0,
    "pendencia": true,
    "linhas_lidas_pncp": 10,
@@ -713,16 +713,37 @@
      "detalhe": "mesmo processo na UASG 160307: PE 114/2026 (seq. 23583), situacao Divulgada no PNCP. Nao consta nas observacoes da linha"
     },
     {
-     "linha": "5",
+     "linha": "9",
      "celula": "",
-     "pregao": "PE 90023/2025",
+     "pregao": "PE 76/2026",
      "tipo": "evento",
-     "detalhe": "atualizacao: 2026-02-13T07:08:41 -> 2026-11-17T10:52:41"
+     "detalhe": "homologado: 0 -> 2203282.08"
+    },
+    {
+     "linha": "",
+     "celula": "Z9",
+     "pregao": "PE 76/2026",
+     "tipo": "gravavel",
+     "detalhe": "Pendente -> Aceito/Habilitado (PNCP: homologado em R$ 2203282.08)"
+    },
+    {
+     "linha": "",
+     "celula": "AB9",
+     "pregao": "PE 76/2026",
+     "tipo": "gravavel",
+     "detalhe": "Pendente -> Homologado (PNCP: valorTotalHomologado R$ 2203282.08)"
+    },
+    {
+     "linha": "",
+     "celula": "AD9",
+     "pregao": "PE 76/2026",
+     "tipo": "gravavel",
+     "detalhe": " -> 2203282.08 (PNCP valorTotalHomologado)"
     }
    ],
    "fonte": "confronto semanal planilha x PNCP/Compras.gov no runner (D19 parte 1); a gravacao do provado e sessao do Claude"
   },
-  "data_dado_atas": "2026-11-30"
+  "data_dado_atas": "2026-12-01"
  },
  "encerramento": {
   "norma": "Portaria SEF/C Ex nº 399, de 24/09/2026 (EB90-D-08.001)",
@@ -733,7 +754,7 @@
     "texto": "Data-limite para a UGE emitir NE (a UGR pode prorrogar, em caráter excepcional) e nomear em BI quem indica RPNP",
     "vencido": true,
     "dias_uteis": 0,
-    "dias_corridos": -5
+    "dias_corridos": -6
    },
    {
     "data": "2026-11-26",
@@ -741,47 +762,47 @@
     "texto": "A UGR recolhe todo o crédito que restar em tela",
     "vencido": true,
     "dias_uteis": 0,
-    "dias_corridos": -4
+    "dias_corridos": -5
    },
    {
     "data": "2026-12-03",
     "evento": "ev. 10",
     "texto": "Data-limite de NE dos créditos remanejados",
     "vencido": false,
-    "dias_uteis": 3,
-    "dias_corridos": 3
+    "dias_uteis": 2,
+    "dias_corridos": 2
    },
    {
     "data": "2026-12-04",
     "evento": "ev. 11",
     "texto": "Última NC do EME ou da UGR",
     "vencido": false,
-    "dias_uteis": 4,
-    "dias_corridos": 4
+    "dias_uteis": 3,
+    "dias_corridos": 3
    },
    {
     "data": "2026-12-15",
     "evento": "ev. 16",
     "texto": "Fase interna das demandas do PCA 2027 concluída",
     "vencido": false,
-    "dias_uteis": 11,
-    "dias_corridos": 15
+    "dias_uteis": 10,
+    "dias_corridos": 14
    },
    {
     "data": "2026-12-23",
     "evento": "ev. 19 e 20",
     "texto": "Fim da indicação no SIAFI das NE a inscrever em RPNP (início em 01/12) e desbloqueio de RPNP de 2024",
     "vencido": false,
-    "dias_uteis": 17,
-    "dias_corridos": 23
+    "dias_uteis": 16,
+    "dias_corridos": 22
    },
    {
     "data": "2026-12-30",
     "evento": "ev. 26, 28 e 32",
     "texto": "Liquidar RPNP inscrito até 2023; ordens bancárias até 14h; anular NE não indicadas",
     "vencido": false,
-    "dias_uteis": 21,
-    "dias_corridos": 30
+    "dias_uteis": 20,
+    "dias_corridos": 29
    }
   ],
   "feriados_considerados": [
@@ -2039,10 +2060,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 4 dias",
+       "rotulo": "Fora da Portaria há 5 dias",
        "valor": 29878.17,
        "material": false,
-       "dias": 4
+       "dias": 5
       }
      },
      "167238": {
@@ -2064,10 +2085,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 4 dias",
+       "rotulo": "Fora da Portaria há 5 dias",
        "valor": 969.34,
        "material": false,
-       "dias": 4
+       "dias": 5
       }
      }
     },
@@ -2087,10 +2108,10 @@
      "cod": "FORA",
      "nivel": 5,
      "cor": "red",
-     "rotulo": "Fora da Portaria há 4 dias",
+     "rotulo": "Fora da Portaria há 5 dias",
      "valor": 30847.51,
      "material": false,
-     "dias": 4,
+     "dias": 5,
      "n_ug": 2,
      "de_ug": 2
     }
@@ -2116,10 +2137,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 4 dias",
+       "rotulo": "Fora da Portaria há 5 dias",
        "valor": 23.52,
        "material": false,
-       "dias": 4
+       "dias": 5
       }
      },
      "167329": {
@@ -2141,10 +2162,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 4 dias",
+       "rotulo": "Fora da Portaria há 5 dias",
        "valor": 160.01,
        "material": false,
-       "dias": 4
+       "dias": 5
       }
      }
     },
@@ -2164,10 +2185,10 @@
      "cod": "FORA",
      "nivel": 5,
      "cor": "red",
-     "rotulo": "Fora da Portaria há 4 dias",
+     "rotulo": "Fora da Portaria há 5 dias",
      "valor": 183.53,
      "material": false,
-     "dias": 4,
+     "dias": 5,
      "n_ug": 2,
      "de_ug": 2
     }
@@ -2193,10 +2214,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 4 dias",
+       "rotulo": "Fora da Portaria há 5 dias",
        "valor": 29.36,
        "material": false,
-       "dias": 4
+       "dias": 5
       }
      },
      "167304": {
@@ -2218,10 +2239,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 4 dias",
+       "rotulo": "Fora da Portaria há 5 dias",
        "valor": 3309.88,
        "material": false,
-       "dias": 4
+       "dias": 5
       }
      }
     },
@@ -2241,10 +2262,10 @@
      "cod": "FORA",
      "nivel": 5,
      "cor": "red",
-     "rotulo": "Fora da Portaria há 4 dias",
+     "rotulo": "Fora da Portaria há 5 dias",
      "valor": 3339.24,
      "material": false,
-     "dias": 4,
+     "dias": 5,
      "n_ug": 2,
      "de_ug": 2
     }
@@ -2270,10 +2291,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 4 dias",
+       "rotulo": "Fora da Portaria há 5 dias",
        "valor": 221.64,
        "material": false,
-       "dias": 4
+       "dias": 5
       }
      },
      "167321": {
@@ -2317,10 +2338,10 @@
      "cod": "FORA",
      "nivel": 5,
      "cor": "red",
-     "rotulo": "Fora da Portaria há 4 dias",
+     "rotulo": "Fora da Portaria há 5 dias",
      "valor": 221.64,
      "material": false,
-     "dias": 4,
+     "dias": 5,
      "n_ug": 1,
      "de_ug": 2
     }
@@ -2346,10 +2367,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 4 dias",
+       "rotulo": "Fora da Portaria há 5 dias",
        "valor": 95.0,
        "material": false,
-       "dias": 4
+       "dias": 5
       }
      },
      "167246": {
@@ -2371,10 +2392,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 4 dias",
+       "rotulo": "Fora da Portaria há 5 dias",
        "valor": 235.33,
        "material": false,
-       "dias": 4
+       "dias": 5
       }
      }
     },
@@ -2394,10 +2415,10 @@
      "cod": "FORA",
      "nivel": 5,
      "cor": "red",
-     "rotulo": "Fora da Portaria há 4 dias",
+     "rotulo": "Fora da Portaria há 5 dias",
      "valor": 330.33,
      "material": false,
-     "dias": 4,
+     "dias": 5,
      "n_ug": 2,
      "de_ug": 2
     }
@@ -2423,10 +2444,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 4 dias",
+       "rotulo": "Fora da Portaria há 5 dias",
        "valor": 67550.4,
        "material": false,
-       "dias": 4
+       "dias": 5
       }
      },
      "167307": {
@@ -2448,10 +2469,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 4 dias",
+       "rotulo": "Fora da Portaria há 5 dias",
        "valor": 71.96,
        "material": false,
-       "dias": 4
+       "dias": 5
       }
      }
     },
@@ -2471,10 +2492,10 @@
      "cod": "FORA",
      "nivel": 5,
      "cor": "red",
-     "rotulo": "Fora da Portaria há 4 dias",
+     "rotulo": "Fora da Portaria há 5 dias",
      "valor": 67622.36,
      "material": false,
-     "dias": 4,
+     "dias": 5,
      "n_ug": 2,
      "de_ug": 2
     }
