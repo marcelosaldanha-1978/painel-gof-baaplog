@@ -1,0 +1,5546 @@
+{
+ "data_coleta": "2026-12-01",
+ "por_omds": [
+  {
+   "omds": "BaApLog",
+   "rotulo": "Cmdo BaApLog",
+   "ug": "160238",
+   "indisponivel": false,
+   "contratos": [
+    {
+     "numero": "90006/2025",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DA EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFO (EBCT) PARA A EXECUÇÃO DE SERVIÇOS POSTAIS E DE TRANSPORTE LOGÍSTICO DE ENCOMENDAS E CARGAS, COM A POSSIBILIDADE DE INCLUIR SEGURO, DE ACORDO ",
+     "vigencia_inicio": "2025-02-26",
+     "vigencia_fim": "2027-02-14",
+     "dias_para_vencer": 75,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 7500000.0,
+     "situacao_api": "Ativo",
+     "id_api": 481995,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 75, IX",
+      "inicio": "26/02/2025",
+      "meses_total": 24,
+      "meses_corridos": 21,
+      "termo": "TA 00001/2026, de 11/02/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 25/02/2035",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00001/2026",
+     "tipo": "Contrato",
+     "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS ADMINISTRATIVOS PARA O PAGAMENTO DE TAXAS, TARIFAS, SERVIÇOS E ENCARGOS DEVIDOS A EMPRESAS E INSTITUI",
+     "vigencia_inicio": "2026-02-25",
+     "vigencia_fim": "2027-02-24",
+     "dias_para_vencer": 85,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 2613336.0,
+     "situacao_api": "Ativo",
+     "id_api": 818234,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "25/02/2026",
+      "meses_total": 12,
+      "meses_corridos": 9,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 24/02/2036",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00008/2025",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE AGENCIAMENTO DE VIAGEM E EMISSÃO DE PASSAGENS AÉREAS INTERNACIONAIS.",
+     "vigencia_inicio": "2025-03-13",
+     "vigencia_fim": "2027-03-11",
+     "dias_para_vencer": 100,
+     "faixa": "91 a 180 dias",
+     "valor_global_teto": 175000.12,
+     "situacao_api": "Ativo",
+     "id_api": 496066,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Fellipe Roberto Pereira dos S. da Silva",
+       "bi": "BI NR 91, DE 21/05/2025, DO(A) BA AP LOG)",
+       "papel": "Fiscal (tipo não informado)",
+       "subst": [
+        "Allef Luiz Domingos de Freitas"
+       ]
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "13/03/2025",
+      "meses_total": 24,
+      "meses_corridos": 20,
+      "termo": "TA 00003/2026, de 11/02/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 12/03/2035",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00010/2025",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE EMPRESA PARA SERVIÇO DE LOCAÇÃO DE ESPAÇO PARA A REALIZAÇÃO DO CONCURSO DA ESCOLA DE SARGENTO DE ARMAS DO EXÉRCITO, COORDENADO PELA BASE DE APOIO LOGÍSTICO, NAS CONDIÇÕES ESTABELECIDAS ",
+     "vigencia_inicio": "2025-03-12",
+     "vigencia_fim": "2027-03-11",
+     "dias_para_vencer": 100,
+     "faixa": "91 a 180 dias",
+     "valor_global_teto": 135405.0,
+     "situacao_api": "Ativo",
+     "id_api": 490519,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "12/03/2025",
+      "meses_total": 24,
+      "meses_corridos": 20,
+      "termo": "TA 00001/2026, de 24/02/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 11/03/2035",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00015/2023",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE SERVIÇO DE RASTREAMENTO E MONITORAMENTO VEICULAR.",
+     "vigencia_inicio": "2023-06-26",
+     "vigencia_fim": "2027-06-08",
+     "dias_para_vencer": 189,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 10788.0,
+     "situacao_api": "Ativo",
+     "id_api": 204349,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 75, II",
+      "inicio": "26/06/2023",
+      "meses_total": 47,
+      "meses_corridos": 41,
+      "termo": "TA 00003/2026, de 01/06/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 25/06/2033",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00039/2025",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE SERVIÇO MÓVEL PESSOAL - SMP (DADOS MÓVEIS\nE VOZ), INCLUINDO APARELHOS MÓVEIS EM COMODATO",
+     "vigencia_inicio": "2025-07-15",
+     "vigencia_fim": "2027-07-14",
+     "dias_para_vencer": 225,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 8878.8,
+     "situacao_api": "Ativo",
+     "id_api": 594655,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 75, II",
+      "inicio": "15/07/2025",
+      "meses_total": 24,
+      "meses_corridos": 16,
+      "termo": "TA 00001/2026, de 14/07/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 14/07/2035",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "90046/2025",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE SOLUÇÃO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DE SERVIÇOS DE OUTSOURCING DE IMPRESSÃO CORPORATIVA.",
+     "vigencia_inicio": "2025-08-28",
+     "vigencia_fim": "2027-08-28",
+     "dias_para_vencer": 270,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 22080.0,
+     "situacao_api": "Ativo",
+     "id_api": 634499,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "28/08/2025",
+      "meses_total": 24,
+      "meses_corridos": 15,
+      "termo": "TA 00001/2026, de 27/08/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 27/08/2035",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00004/2024",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS\nDE AGENCIAMENTO DE VIAGEM E EMISSÃO DE PASSAGENS AÉREAS NACIONAIS",
+     "vigencia_inicio": "2024-09-11",
+     "vigencia_fim": "2027-09-12",
+     "dias_para_vencer": 285,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 7200024.0,
+     "situacao_api": "Ativo",
+     "id_api": 312506,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Fellipe Roberto Pereira dos S. da Silva",
+       "bi": "BI NR 28, DE 11/02/2025",
+       "papel": "Fiscal (tipo não informado)",
+       "subst": []
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "11/09/2024",
+      "meses_total": 36,
+      "meses_corridos": 26,
+      "termo": "TA 00006/2026, de 11/09/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 10/09/2034",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00002/2026",
+     "tipo": "Contrato",
+     "objeto": "OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE SERVIÇOS COMUNS DE MANUTENÇÃO,\nPRESERVAÇÃO E RECUPERAÇÃO DE BENS IMÓVEIS, COM FORNECIMENTO INTEGRAL DOS INSUMOS, EQUIPAMENTOS E\nMÃO DE OBRA NECESSÁRIO",
+     "vigencia_inicio": "2026-11-16",
+     "vigencia_fim": "2027-11-16",
+     "dias_para_vencer": 350,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 1712660.4,
+     "situacao_api": "Ativo",
+     "id_api": 1069251,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "16/11/2026",
+      "meses_total": 12,
+      "meses_corridos": 0,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00009/2025",
+     "tipo": "Contrato",
+     "objeto": "A DISTRIBUIÇÃO, PELA CONTRATADA, DA PUBLICIDADE LEGAL IMPRESSA E/OU ELETRÔNICA DE INTERESSE DO(A) CONTRATANTE, OBEDECIDAS ÀS DETERMINAÇÕES CONTIDAS NO ART. 74, CAPUT, DA LEI N° 14.133, DE 01 DE ABRIL ",
+     "vigencia_inicio": "2025-03-08",
+     "vigencia_fim": "2030-03-07",
+     "dias_para_vencer": 1192,
+     "faixa": "mais de 365 dias",
+     "valor_global_teto": 10771.2,
+     "situacao_api": "Ativo",
+     "id_api": 490212,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 74",
+      "inicio": "08/03/2025",
+      "meses_total": 60,
+      "meses_corridos": 20,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 07/03/2035",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00007/2025",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO DE ENERGIA ELÉTRICA NA MODALIDADE VAREJISTA",
+     "vigencia_inicio": "2025-04-03",
+     "vigencia_fim": "2030-04-03",
+     "dias_para_vencer": 1219,
+     "faixa": "mais de 365 dias",
+     "valor_global_teto": 1934184.0,
+     "situacao_api": "Ativo",
+     "id_api": 502072,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Luiz Fernando de Souza Azevedo",
+       "bi": "BI NR 91, DE 21/05/2025, DO(A) BA AP LOG)",
+       "papel": "Fiscal (tipo não informado)",
+       "subst": [
+        "Raphael Brandao Estevam"
+       ]
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "03/04/2025",
+      "meses_total": 60,
+      "meses_corridos": 19,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 02/04/2035",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00001/2016",
+     "tipo": "Contrato",
+     "objeto": "SERVIÇO DE PUBLICAÇÕES DE AVISOS DE  LICITAÇÕES E EDITAIS NO DIÁRIO OFICIAL DA UNIÃO.",
+     "vigencia_inicio": "2016-03-28",
+     "vigencia_fim": "2099-12-31",
+     "dias_para_vencer": 26693,
+     "faixa": "mais de 365 dias",
+     "valor_global_teto": 2000.0,
+     "situacao_api": "Ativo",
+     "id_api": 73898,
+     "responsaveis": [
+      {
+       "nome": "Cristiano Gentil Araujo da Silva",
+       "bi": "BOLETIM INTERNO NR 152, DE 15/08/2022, DO CMDO BAAPLOGEX",
+       "papel": "Gestor",
+       "subst": []
+      },
+      {
+       "papel": "Fiscal (tipo não informado)",
+       "nome": null,
+       "falta": "red",
+       "motivo": "sem titular",
+       "subst": [
+        "Jaqueline Aparecida dos Santos Selbach"
+       ],
+       "bi": "BI NR 91, DE 21/05/2025, DO(A) BA AP LOG)"
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Fiscal só substituto, sem titular"
+     ],
+     "vigencia": {
+      "lei": "Lei 8.666/93",
+      "lei_como": "assinado antes da Lei 14.133 (art. 190)",
+      "inicio": "28/03/2016",
+      "meses_total": 1005,
+      "meses_corridos": 128,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "60 meses em 27/03/2021 · excepcional até 27/03/2022",
+      "base": "Lei 8.666, art. 57, II e §4º; IN 5/2017, Anexo IX, itens 3 e 6",
+      "situacao": "vigência além de 72 meses: conferir",
+      "acao": "nova",
+      "cor": "red",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00002/2015",
+     "tipo": "Contrato",
+     "objeto": "SERVIÇO DE FORNECIMENTO DE REDE DE ÁGUA E DE REDE DE TRATAMENTO DE ESGOTO.",
+     "vigencia_inicio": "2015-02-02",
+     "vigencia_fim": "2099-12-31",
+     "dias_para_vencer": 26693,
+     "faixa": "mais de 365 dias",
+     "valor_global_teto": 8000.0,
+     "situacao_api": "Ativo",
+     "id_api": 74026,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Mauricio Nunes",
+       "bi": "BI NR 91, DE 21/05/2025, DO(A) BA AP LOG)",
+       "papel": "Fiscal (tipo não informado)",
+       "subst": []
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 8.666/93",
+      "lei_como": "assinado antes da Lei 14.133 (art. 190)",
+      "inicio": "02/02/2015",
+      "meses_total": 1019,
+      "meses_corridos": 141,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "60 meses em 01/02/2020 · excepcional até 01/02/2021",
+      "base": "Lei 8.666, art. 57, II e §4º; IN 5/2017, Anexo IX, itens 3 e 6",
+      "situacao": "vigência além de 72 meses: conferir",
+      "acao": "nova",
+      "cor": "red",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    }
+   ],
+   "quantidade": 13,
+   "teto_total": 21333127.52,
+   "vencem_90": 2,
+   "vencem_180": 4,
+   "vencem_365": 9,
+   "no_limite": 2
+  },
+  {
+   "omds": "BCMS",
+   "rotulo": "BCMS",
+   "ug": "160329",
+   "indisponivel": false,
+   "contratos": [
+    {
+     "numero": "00001/2026",
+     "tipo": "Contrato",
+     "objeto": "AQUISIÇÃO DE PEÇAS ORIGINAIS/ GENUÍNAS (ABNT NBR 15296), NAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
+     "vigencia_inicio": "2026-01-30",
+     "vigencia_fim": "2027-01-30",
+     "dias_para_vencer": 60,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 455188.0,
+     "situacao_api": "Ativo",
+     "id_api": 799635,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Leticia Reis Nogueira",
+       "bi": "BI NR 18, DE 28/01/2026, DO BCMS",
+       "papel": "Fiscal (tipo não informado)",
+       "subst": []
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "30/01/2026",
+      "meses_total": 12,
+      "meses_corridos": 10,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00002/2026",
+     "tipo": "Contrato",
+     "objeto": "AQUISIÇÃO CENTRALIZADA DE PEÇAS DE VTR AGRALE ÂMBITO NACIONAL, NAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
+     "vigencia_inicio": "2026-02-02",
+     "vigencia_fim": "2027-02-02",
+     "dias_para_vencer": 63,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 299999.82,
+     "situacao_api": "Ativo",
+     "id_api": 799787,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Leticia Reis Nogueira",
+       "bi": "BI NR 18, DE 28/01/2026, DO BCMS",
+       "papel": "Fiscal (tipo não informado)",
+       "subst": []
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "02/02/2026",
+      "meses_total": 12,
+      "meses_corridos": 9,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00003/2026",
+     "tipo": "Contrato",
+     "objeto": "AQUISIÇÃO CENTRALIZADA DE PEÇAS DE VTR AGRALE ÂMBITO NACIONAL, NAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
+     "vigencia_inicio": "2026-02-02",
+     "vigencia_fim": "2027-02-02",
+     "dias_para_vencer": 63,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 159999.56,
+     "situacao_api": "Ativo",
+     "id_api": 799804,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Leticia Reis Nogueira",
+       "bi": "BI NR 18, DE 28/01/2026, DO BCMS",
+       "papel": "Fiscal (tipo não informado)",
+       "subst": []
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "02/02/2026",
+      "meses_total": 12,
+      "meses_corridos": 9,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00005/2026",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇO DE MANUTENÇÃO CORRETIVA DE VIATURAS MILITARES E ADMINISTRATIVAS, SOB DEMANDA E COM FORNECIMENTO DE PEÇAS E COMPONENTES GENUÍNOS E/OU ORIG",
+     "vigencia_inicio": "2026-02-02",
+     "vigencia_fim": "2027-02-02",
+     "dias_para_vencer": 63,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 69893.0,
+     "situacao_api": "Ativo",
+     "id_api": 799842,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Leticia Reis Nogueira",
+       "bi": "BI NR 18, DE 28/01/2026, DO BCMS",
+       "papel": "Fiscal (tipo não informado)",
+       "subst": []
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "02/02/2026",
+      "meses_total": 12,
+      "meses_corridos": 9,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 01/02/2036",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00016/2024",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE SOLUÇÃO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DE SERVIÇOS TERCEIRIZADOS DE OUTSOURCING DE IMPRESSÃO, CÓPIA E DIGITALIZAÇÃO SEM DEDICAÇÃO EXCLUSIVA DE MÃO-DE-OBRA PARA ATENDER AS NEC",
+     "vigencia_inicio": "2025-02-10",
+     "vigencia_fim": "2027-02-11",
+     "dias_para_vencer": 72,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 19840.0,
+     "situacao_api": "Ativo",
+     "id_api": 449390,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Waldevir Aguiar Franco",
+       "bi": "BI NR 42, DE 05/03/2025, DO BCMS",
+       "papel": "Fiscal (tipo não informado)",
+       "subst": []
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "10/02/2025",
+      "meses_total": 24,
+      "meses_corridos": 21,
+      "termo": "TA 00002/2026, de 10/02/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 09/02/2035",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00002/2025",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA DE CONDICIONADORES DE AR, NAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
+     "vigencia_inicio": "2025-02-26",
+     "vigencia_fim": "2027-02-26",
+     "dias_para_vencer": 87,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 80943.42,
+     "situacao_api": "Ativo",
+     "id_api": 476735,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Vitor Paulo Jose dos Santos",
+       "bi": "BI NR 42, DE 05/03/2025, DO BCMS",
+       "papel": "Fiscal (tipo não informado)",
+       "subst": [
+        "Akio Osami Carvalho Hashimoto"
+       ]
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "26/02/2025",
+      "meses_total": 24,
+      "meses_corridos": 21,
+      "termo": "TA 00001/2026, de 26/02/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 25/02/2035",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00005/2024",
+     "tipo": "Contrato",
+     "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE SERVIÇOS COMUNS DE PACOTE DE SERVIÇOS EMPRESARIAL SMP",
+     "vigencia_inicio": "2024-03-21",
+     "vigencia_fim": "2027-03-21",
+     "dias_para_vencer": 110,
+     "faixa": "91 a 180 dias",
+     "valor_global_teto": 6192.0,
+     "situacao_api": "Ativo",
+     "id_api": 257656,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 75, II",
+      "inicio": "21/03/2024",
+      "meses_total": 36,
+      "meses_corridos": 32,
+      "termo": "TA 00002/2026, de 25/02/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 20/03/2034",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00007/2026",
+     "tipo": "Contrato",
+     "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE SERVIÇOS COMUNS DE EMPRESA ESPECIALIZADA EM\nMANUTENÇÃO/REPAROS DE EQUIPAMENTOS E MÁQUINAS DE REFEITÓRIO, COZINHA INDUSTRIAL E ESTOQUE DE ALIMENTOS,\n",
+     "vigencia_inicio": "2026-03-31",
+     "vigencia_fim": "2027-03-31",
+     "dias_para_vencer": 120,
+     "faixa": "91 a 180 dias",
+     "valor_global_teto": 85066.89,
+     "situacao_api": "Ativo",
+     "id_api": 844957,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Yuri Rodrigues Cavalcanti",
+       "bi": "BI NR 50, DE 17/03/2026, DO BCMS",
+       "papel": "Fiscal (tipo não informado)",
+       "subst": []
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "31/03/2026",
+      "meses_total": 12,
+      "meses_corridos": 8,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 30/03/2036",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00004/2024",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE PRODUTOS E SERVIÇOS POR MEIO DE PACOTE DE SERVIÇOS DOS CORREIOS MEDIANTE ADESÃO AO TERMO DE CONDIÇÕES COMERCIAIS",
+     "vigencia_inicio": "2024-04-09",
+     "vigencia_fim": "2027-04-10",
+     "dias_para_vencer": 130,
+     "faixa": "91 a 180 dias",
+     "valor_global_teto": 3587.95,
+     "situacao_api": "Ativo",
+     "id_api": 262453,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Evandro Vieira Machado",
+       "bi": "BI NR 52, DE 15/03/2024, DO BCMS",
+       "papel": "Fiscal (tipo não informado)",
+       "subst": [
+        "Rafael Rosa de Melo"
+       ]
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 74, I",
+      "inicio": "09/04/2024",
+      "meses_total": 36,
+      "meses_corridos": 31,
+      "termo": "TA 00002/2026, de 23/03/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 08/04/2034",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00007/2024",
+     "tipo": "Contrato",
+     "objeto": "DISTRIBUIÇÃO DE PUBLICIDADE LEGAL E/OU ELETRÔNICA",
+     "vigencia_inicio": "2024-05-10",
+     "vigencia_fim": "2027-04-25",
+     "dias_para_vencer": 145,
+     "faixa": "91 a 180 dias",
+     "valor_global_teto": 14013.84,
+     "situacao_api": "Ativo",
+     "id_api": 271434,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Yuri Rodrigues Cavalcanti",
+       "bi": "BI NR 100, DE 28/05/2024",
+       "papel": "Fiscal (tipo não informado)",
+       "subst": []
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 74, I",
+      "inicio": "10/05/2024",
+      "meses_total": 35,
+      "meses_corridos": 30,
+      "termo": "TA 00002/2026, de 24/04/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 09/05/2034",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00007/2025",
+     "tipo": "Contrato",
+     "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A ESCOLHA DA PROPOSTA MAIS VANTAJOSA PARA A CONTRATAÇÃO, POR DISPENSA DE LICITAÇÃO, DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇO DE HOSPEDAGEM E MANUTENÇÃO DE SÍ",
+     "vigencia_inicio": "2025-05-20",
+     "vigencia_fim": "2027-05-21",
+     "dias_para_vencer": 171,
+     "faixa": "91 a 180 dias",
+     "valor_global_teto": 9000.0,
+     "situacao_api": "Ativo",
+     "id_api": 543596,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 75, II",
+      "inicio": "20/05/2025",
+      "meses_total": 24,
+      "meses_corridos": 18,
+      "termo": "TA 00001/2026, de 20/05/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 19/05/2035",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00008/2026",
+     "tipo": "Contrato",
+     "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A AQUISIÇÃO CENTRALIZADA DE PEÇAS DE VTR AGRALE ÂMBITO NACIONAL, \nNAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
+     "vigencia_inicio": "2026-05-28",
+     "vigencia_fim": "2027-05-28",
+     "dias_para_vencer": 178,
+     "faixa": "91 a 180 dias",
+     "valor_global_teto": 500000.56,
+     "situacao_api": "Ativo",
+     "id_api": 907563,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "28/05/2026",
+      "meses_total": 12,
+      "meses_corridos": 6,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00009/2026",
+     "tipo": "Contrato",
+     "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A AQUISIÇÃO CENTRALIZADA DE PEÇAS DE VTR AGRALE ÂMBITO NACIONAL, \nNAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
+     "vigencia_inicio": "2026-05-28",
+     "vigencia_fim": "2027-05-28",
+     "dias_para_vencer": 178,
+     "faixa": "91 a 180 dias",
+     "valor_global_teto": 500702.32,
+     "situacao_api": "Ativo",
+     "id_api": 908283,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "28/05/2026",
+      "meses_total": 12,
+      "meses_corridos": 6,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00010/2026",
+     "tipo": "Contrato",
+     "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A AQUISIÇÃO DE MATERIAL PARA A MANUTENÇÃO DE VTR CASCAVEL \nÂMBITO NACIONAL, NAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
+     "vigencia_inicio": "2026-05-28",
+     "vigencia_fim": "2027-05-28",
+     "dias_para_vencer": 178,
+     "faixa": "91 a 180 dias",
+     "valor_global_teto": 399999.87,
+     "situacao_api": "Ativo",
+     "id_api": 908580,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "28/05/2026",
+      "meses_total": 12,
+      "meses_corridos": 6,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00003/2022",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE SERVIÇOS DE PASSAGEM AÉREA.",
+     "vigencia_inicio": "2022-06-09",
+     "vigencia_fim": "2027-06-10",
+     "dias_para_vencer": 191,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 120006.0,
+     "situacao_api": "Ativo",
+     "id_api": 149076,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Yuri Rodrigues Cavalcanti",
+       "bi": "BI N° 18, DE 25 DE JANEIRO DE 2024, DO BCMS",
+       "papel": "Fiscal (tipo não informado)",
+       "subst": [
+        "Jonathan Fernandes Vacal"
+       ]
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 8.666/93",
+      "lei_como": "pregão (Lei 10.520); o contrato segue a 8.666",
+      "inicio": "09/06/2022",
+      "meses_total": 60,
+      "meses_corridos": 53,
+      "termo": "TA 00004/2026, de 27/05/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "60 meses em 08/06/2027 · excepcional até 08/06/2028",
+      "base": "Lei 8.666, art. 57, II e §4º; IN 5/2017, Anexo IX, itens 3 e 6",
+      "situacao": "em prorrogação excepcional: ao fim, só contratação nova",
+      "acao": "nova",
+      "cor": "orange",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00005/2022",
+     "tipo": "Contrato",
+     "objeto": "É A CONTRATAÇÃO DO SERVIÇO DE COLETA, TRANSPORTE E DISPOSIÇÃO FINAL DE RESÍDUOS  GERADOS.",
+     "vigencia_inicio": "2022-06-15",
+     "vigencia_fim": "2027-06-16",
+     "dias_para_vencer": 197,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 196108.8,
+     "situacao_api": "Ativo",
+     "id_api": 150436,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 8.666/93",
+      "lei_como": "pregão (Lei 10.520); o contrato segue a 8.666",
+      "inicio": "15/06/2022",
+      "meses_total": 60,
+      "meses_corridos": 53,
+      "termo": "TA 00004/2026, de 15/06/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "60 meses em 14/06/2027 · excepcional até 14/06/2028",
+      "base": "Lei 8.666, art. 57, II e §4º; IN 5/2017, Anexo IX, itens 3 e 6",
+      "situacao": "em prorrogação excepcional: ao fim, só contratação nova",
+      "acao": "nova",
+      "cor": "orange",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00011/2026",
+     "tipo": "Contrato",
+     "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO DE PEÇAS GENUÍNAS E INSUMOS DA MARCA/FABRICANTE AGRALE PARA MANUTENÇÃO DA VIATURA AGRALE MARRUÁ, UTILIZANDO O CRITÉRIO DE JUL",
+     "vigencia_inicio": "2026-09-02",
+     "vigencia_fim": "2027-09-02",
+     "dias_para_vencer": 275,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 1149999.74,
+     "situacao_api": "Ativo",
+     "id_api": 993721,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "02/09/2026",
+      "meses_total": 12,
+      "meses_corridos": 2,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00013/2024",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE SERVIÇO DE SISTEMA DE CONTROLE DE PONTO, ACESSO E HORAS TRABALHADAS EM REGIME DE COMODATO PARA O BATALHÃO CENTRAL DE MANUTENÇÃO E SUPRIMENTO (BCMS) INCLUINDO INSTALAÇÃO, OPERAÇÃO E MANU",
+     "vigencia_inicio": "2024-09-11",
+     "vigencia_fim": "2027-09-12",
+     "dias_para_vencer": 285,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 3888.0,
+     "situacao_api": "Ativo",
+     "id_api": 310423,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Fábio Salles da Silva",
+       "bi": "BI NR 237, DE 13/12/2024, DO BCMS",
+       "papel": "Fiscal (tipo não informado)",
+       "subst": []
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 75, II",
+      "inicio": "11/09/2024",
+      "meses_total": 36,
+      "meses_corridos": 26,
+      "termo": "TA 00002/2026, de 20/08/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 10/09/2034",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00013/2026",
+     "tipo": "Contrato",
+     "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A AQUISIÇÃO DE VIATURA ADMINISTRATIVAS, NAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
+     "vigencia_inicio": "2026-11-05",
+     "vigencia_fim": "2027-10-31",
+     "dias_para_vencer": 334,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 1176235.0,
+     "situacao_api": "Ativo",
+     "id_api": 1057690,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Christhian Guilherme Barroso dos Santos",
+       "bi": "BI NR 206, DE 05/11/2026, DO(A) BCMS",
+       "papel": "Fiscal (tipo não informado)",
+       "subst": []
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "05/11/2026",
+      "meses_total": 12,
+      "meses_corridos": 0,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00012/2026",
+     "tipo": "Contrato",
+     "objeto": "EVENTUAL AQUISIÇÃO EM ÂMBITO NACIONAL DE PEÇAS DE VIATURAS AGRALE PARA USO NOS PARQUES REGIONAIS DE MANUTENÇÃO E UNIDADES LOGÍSTICAS RESPONSÁVEIS PELA MANUTENÇÃO DE 3° ESCALÃO  ESPECIFICADO NOS ITENS ",
+     "vigencia_inicio": "2026-11-11",
+     "vigencia_fim": "2027-11-11",
+     "dias_para_vencer": 345,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 650000.0,
+     "situacao_api": "Ativo",
+     "id_api": 1064534,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "11/11/2026",
+      "meses_total": 12,
+      "meses_corridos": 0,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00005/2025",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE ENERGIA ELÉTRICA NA MODALIDADE VAREJISTA, A PARTIR DE 14/03/2025 PARA O PERÍODO DE TRANSIÇÃO E COM FORNECIMENTO EFETIVO EM 01/11/2025, COM AQUISIÇÃO DE ENER",
+     "vigencia_inicio": "2025-05-08",
+     "vigencia_fim": "2030-11-08",
+     "dias_para_vencer": 1438,
+     "faixa": "mais de 365 dias",
+     "valor_global_teto": 199532.2,
+     "situacao_api": "Ativo",
+     "id_api": 573074,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "08/05/2025",
+      "meses_total": 66,
+      "meses_corridos": 18,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 07/05/2035",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária; contrato inicial acima de 5 anos (art. 106): conferir",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00008/2020",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE SERVIÇO DE FORNECIMENTO DE ENERGIA ELÉTRICA",
+     "vigencia_inicio": "2020-11-25",
+     "vigencia_fim": "2061-11-24",
+     "dias_para_vencer": 12777,
+     "faixa": "mais de 365 dias",
+     "valor_global_teto": 921975.48,
+     "situacao_api": "Ativo",
+     "id_api": 89497,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 8.666/93",
+      "lei_como": "amparo: art. 24, XXII",
+      "inicio": "25/11/2020",
+      "meses_total": 492,
+      "meses_corridos": 72,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "60 meses em 24/11/2025 · excepcional até 24/11/2026",
+      "base": "Lei 8.666, art. 57, II e §4º; IN 5/2017, Anexo IX, itens 3 e 6",
+      "situacao": "vigência além de 72 meses: conferir",
+      "acao": "nova",
+      "cor": "red",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00018/2024",
+     "tipo": "Contrato",
+     "objeto": "CONSISTE, NA PRESTAÇÃO, POR PARTE DA CONTRATADA E DA EMPRESA RIO+SANEAMENTO BL3 SA, SOB SUAS EXCLUSIVAS RESPONSABILIDADES E DENTRO DA MELHOR TÉCNICA, DILIGÊNCIA, ZELO E PROBIDADE, DE SERVIÇOS DE ESGOT",
+     "vigencia_inicio": "2025-02-26",
+     "vigencia_fim": "2070-02-26",
+     "dias_para_vencer": 15793,
+     "faixa": "mais de 365 dias",
+     "valor_global_teto": 836079.12,
+     "situacao_api": "Ativo",
+     "id_api": 476215,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Waldevir Aguiar Franco",
+       "bi": "BI NR 42, DE 05/03/2025, DO BCMS",
+       "papel": "Fiscal (tipo não informado)",
+       "subst": []
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 74, I",
+      "inicio": "26/02/2025",
+      "meses_total": 540,
+      "meses_corridos": 21,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 25/02/2035",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "vigência além de 10 anos: conferir; contrato inicial acima de 5 anos (art. 106): conferir",
+      "acao": "nova",
+      "cor": "red",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    }
+   ],
+   "quantidade": 23,
+   "teto_total": 7858251.57,
+   "vencem_90": 6,
+   "vencem_180": 14,
+   "vencem_365": 20,
+   "no_limite": 4
+  },
+  {
+   "omds": "BMSA",
+   "rotulo": "BMSA",
+   "ug": "160304",
+   "indisponivel": false,
+   "contratos": [
+    {
+     "numero": "00131/2025",
+     "tipo": "Contrato",
+     "objeto": "AQUISICAO DE MATERIAL DE CONSTRUCAO PARA O BMSA.",
+     "vigencia_inicio": "2025-12-01",
+     "vigencia_fim": "2026-12-01",
+     "dias_para_vencer": 0,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 14999.99,
+     "situacao_api": "Ativo",
+     "id_api": 955597,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "01/12/2025",
+      "meses_total": 12,
+      "meses_corridos": 11,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00132/2025",
+     "tipo": "Contrato",
+     "objeto": "AQUISICAO DE MATERIAL DE CONSTRUCAO PARA O BMSA.",
+     "vigencia_inicio": "2025-12-01",
+     "vigencia_fim": "2026-12-01",
+     "dias_para_vencer": 0,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 4999.65,
+     "situacao_api": "Ativo",
+     "id_api": 955608,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "01/12/2025",
+      "meses_total": 12,
+      "meses_corridos": 11,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00133/2025",
+     "tipo": "Contrato",
+     "objeto": "AQUISICAO DE MATERIAL ELETRICO PARA O BMSA.",
+     "vigencia_inicio": "2025-12-08",
+     "vigencia_fim": "2026-12-08",
+     "dias_para_vencer": 7,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 4000.01,
+     "situacao_api": "Ativo",
+     "id_api": 955621,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "08/12/2025",
+      "meses_total": 12,
+      "meses_corridos": 11,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00134/2025",
+     "tipo": "Contrato",
+     "objeto": "AQUISICAO DE MATERIAL DE CONSTRUCAO PARA O BMSA.",
+     "vigencia_inicio": "2025-12-08",
+     "vigencia_fim": "2026-12-08",
+     "dias_para_vencer": 7,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 4999.89,
+     "situacao_api": "Ativo",
+     "id_api": 955623,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "08/12/2025",
+      "meses_total": 12,
+      "meses_corridos": 11,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00135/2025",
+     "tipo": "Contrato",
+     "objeto": "AQUISICAO DE MATERIAL DE CONSTRUCAO PARA O BMSA.",
+     "vigencia_inicio": "2025-12-08",
+     "vigencia_fim": "2026-12-08",
+     "dias_para_vencer": 7,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 10988.32,
+     "situacao_api": "Ativo",
+     "id_api": 955632,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "08/12/2025",
+      "meses_total": 12,
+      "meses_corridos": 11,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00136/2025",
+     "tipo": "Contrato",
+     "objeto": "CONTRATACAO DE RECARGA DE EXTINTORES PARA O BMSA.",
+     "vigencia_inicio": "2025-12-12",
+     "vigencia_fim": "2026-12-12",
+     "dias_para_vencer": 11,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 800.94,
+     "situacao_api": "Ativo",
+     "id_api": 955651,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "12/12/2025",
+      "meses_total": 12,
+      "meses_corridos": 11,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00137/2025",
+     "tipo": "Contrato",
+     "objeto": "CONTRATACAO DE SERVICO DE DEDETIZACAO PARA O BMSA.",
+     "vigencia_inicio": "2025-12-12",
+     "vigencia_fim": "2026-12-12",
+     "dias_para_vencer": 11,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 2522.5,
+     "situacao_api": "Ativo",
+     "id_api": 955667,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "12/12/2025",
+      "meses_total": 12,
+      "meses_corridos": 11,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 11/12/2035",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00138/2025",
+     "tipo": "Contrato",
+     "objeto": "CONTRATACAO DE SERVICO DE DESRATIZACAO PARA O BMSA.",
+     "vigencia_inicio": "2025-12-23",
+     "vigencia_fim": "2026-12-23",
+     "dias_para_vencer": 22,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 407.05,
+     "situacao_api": "Ativo",
+     "id_api": 955689,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "23/12/2025",
+      "meses_total": 12,
+      "meses_corridos": 11,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00139/2025",
+     "tipo": "Contrato",
+     "objeto": "CONTRATACAO DE SERVICO DE DEDETIZACAO PARA O BMSA.",
+     "vigencia_inicio": "2025-12-23",
+     "vigencia_fim": "2026-12-23",
+     "dias_para_vencer": 22,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 255.55,
+     "situacao_api": "Ativo",
+     "id_api": 955713,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "23/12/2025",
+      "meses_total": 12,
+      "meses_corridos": 11,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 22/12/2035",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00003/2024",
+     "tipo": "Contrato",
+     "objeto": "PRESTAÇÃO DE SERVIÇOS DE TELEFONIA",
+     "vigencia_inicio": "2024-02-02",
+     "vigencia_fim": "2027-02-02",
+     "dias_para_vencer": 63,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 537.58,
+     "situacao_api": "Ativo",
+     "id_api": 247823,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Gabriel Quirino Ramos Baena Nascimento",
+       "bi": "41 DE 29/02/2024",
+       "papel": "Fiscal (tipo não informado)",
+       "subst": []
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 75, II",
+      "inicio": "02/02/2024",
+      "meses_total": 36,
+      "meses_corridos": 33,
+      "termo": "TA 00001/2025, de 18/11/2025",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 01/02/2034",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00003/2026",
+     "tipo": "Contrato",
+     "objeto": "CONTRATACAO DE SERVICO DE SUBSTITUICAO DE BICO INJETOR DE AMBULANCIA JUMPER PARA SECAO DE TRANSPORTE DO BMSA.",
+     "vigencia_inicio": "2026-02-11",
+     "vigencia_fim": "2027-02-11",
+     "dias_para_vencer": 72,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 2400.0,
+     "situacao_api": "Ativo",
+     "id_api": 848313,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal (tipo não informado)",
+       "nome": null,
+       "falta": "red",
+       "motivo": "sem titular",
+       "subst": [
+        "Ramon Ferreira Lisboa"
+       ],
+       "bi": "BI NR 4, DE 07/01/2026"
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo",
+      "Fiscal só substituto, sem titular"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "11/02/2026",
+      "meses_total": 12,
+      "meses_corridos": 9,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 10/02/2036",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00004/2026",
+     "tipo": "Contrato",
+     "objeto": "AQUISICAO DE BOTIJAO DE GAS PARA O RANCHO DO BMSA.",
+     "vigencia_inicio": "2026-02-23",
+     "vigencia_fim": "2027-02-23",
+     "dias_para_vencer": 84,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 27343.0,
+     "situacao_api": "Ativo",
+     "id_api": 848351,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal (tipo não informado)",
+       "nome": null,
+       "falta": "red",
+       "motivo": "sem titular",
+       "subst": [
+        "Fernando Reis Dantas"
+       ],
+       "bi": "BI NR 4, DE 07/01/2026"
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo",
+      "Fiscal só substituto, sem titular"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "23/02/2026",
+      "meses_total": 12,
+      "meses_corridos": 9,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00005/2026",
+     "tipo": "Contrato",
+     "objeto": "AQUISICAO DE GENEROS ALIMENTICIOS PARA O RANCHO DO BMSA.",
+     "vigencia_inicio": "2026-02-27",
+     "vigencia_fim": "2027-02-27",
+     "dias_para_vencer": 88,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 4800.0,
+     "situacao_api": "Ativo",
+     "id_api": 848383,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal (tipo não informado)",
+       "nome": null,
+       "falta": "red",
+       "motivo": "sem titular",
+       "subst": [
+        "Fernando Reis Dantas"
+       ],
+       "bi": "BI NR 4, DE 07/01/2026"
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo",
+      "Fiscal só substituto, sem titular"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "27/02/2026",
+      "meses_total": 12,
+      "meses_corridos": 9,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00006/2026",
+     "tipo": "Contrato",
+     "objeto": "AQUISICAO DE GENEROS ALIMENTICIOS PARA O RANCHO DO BMSA.",
+     "vigencia_inicio": "2026-02-27",
+     "vigencia_fim": "2027-02-27",
+     "dias_para_vencer": 88,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 5690.2,
+     "situacao_api": "Ativo",
+     "id_api": 848398,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "27/02/2026",
+      "meses_total": 12,
+      "meses_corridos": 9,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00007/2026",
+     "tipo": "Contrato",
+     "objeto": "AQUISICAO DE GENEROS ALIMENTICIOS PARA O RANCHO DO BMSA.",
+     "vigencia_inicio": "2026-02-27",
+     "vigencia_fim": "2027-02-27",
+     "dias_para_vencer": 88,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 9613.0,
+     "situacao_api": "Ativo",
+     "id_api": 848407,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal (tipo não informado)",
+       "nome": null,
+       "falta": "red",
+       "motivo": "sem titular",
+       "subst": [
+        "Fernando Reis Dantas"
+       ],
+       "bi": "BI NR 4, DE 07/01/2026"
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo",
+      "Fiscal só substituto, sem titular"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "27/02/2026",
+      "meses_total": 12,
+      "meses_corridos": 9,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00008/2026",
+     "tipo": "Contrato",
+     "objeto": "AQUISICAO DE GENEROS ALIMENTICIOS PARA O RANCHO DO BMSA.",
+     "vigencia_inicio": "2026-02-27",
+     "vigencia_fim": "2027-02-27",
+     "dias_para_vencer": 88,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 197.0,
+     "situacao_api": "Ativo",
+     "id_api": 848424,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal (tipo não informado)",
+       "nome": null,
+       "falta": "red",
+       "motivo": "sem titular",
+       "subst": [
+        "Fernando Reis Dantas"
+       ],
+       "bi": "BI NR 4, DE 07/01/2026"
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo",
+      "Fiscal só substituto, sem titular"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "27/02/2026",
+      "meses_total": 12,
+      "meses_corridos": 9,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00055/2025",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE SERVIÇO DE COLETA DE RESÍDUOS DA FOSFATIZAÇÃO.",
+     "vigencia_inicio": "2025-05-27",
+     "vigencia_fim": "2027-05-26",
+     "dias_para_vencer": 176,
+     "faixa": "91 a 180 dias",
+     "valor_global_teto": 27818.66,
+     "situacao_api": "Ativo",
+     "id_api": 647073,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "27/05/2025",
+      "meses_total": 24,
+      "meses_corridos": 18,
+      "termo": "TA 00001/2026, de 25/05/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 26/05/2035",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00058/2025",
+     "tipo": "Contrato",
+     "objeto": "AQUISIÇÃO DE INSUMOS PARA MANUTENÇÃO DE VIATURA BLINDADA PARA O BMSA.",
+     "vigencia_inicio": "2025-06-25",
+     "vigencia_fim": "2027-06-24",
+     "dias_para_vencer": 205,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 117061.6,
+     "situacao_api": "Ativo",
+     "id_api": 649479,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "25/06/2025",
+      "meses_total": 24,
+      "meses_corridos": 17,
+      "termo": "TA 00004/2026, de 22/06/2026",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00059/2025",
+     "tipo": "Contrato",
+     "objeto": "AQUISIÇÃO DE INSUMOS PARA MANUTENÇÃO DE VIATURA BLINDADA PARA O BMSA.",
+     "vigencia_inicio": "2025-06-25",
+     "vigencia_fim": "2027-06-24",
+     "dias_para_vencer": 205,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 9656.8,
+     "situacao_api": "Ativo",
+     "id_api": 649484,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "25/06/2025",
+      "meses_total": 24,
+      "meses_corridos": 17,
+      "termo": "TA 00003/2026, de 22/06/2026",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00060/2025",
+     "tipo": "Contrato",
+     "objeto": "AQUISIÇÃO DE INSUMOS PARA MANUTENÇÃO DE VIATURA BLINDADA PARA O BMSA.",
+     "vigencia_inicio": "2025-06-25",
+     "vigencia_fim": "2027-06-24",
+     "dias_para_vencer": 205,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 112816.8,
+     "situacao_api": "Ativo",
+     "id_api": 649500,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "25/06/2025",
+      "meses_total": 24,
+      "meses_corridos": 17,
+      "termo": "TA 00002/2026, de 23/06/2026",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00071/2025",
+     "tipo": "Outros",
+     "objeto": "CONTRATAÇÃO DE OBRA DE ENGENHARIA PARA A EXECUÇÃO DE INFRAESTRUTURA DE REDE ELÉTRICA DE MÉDIA E BAIXA TENSÃO E ILUMINAÇÃO PÚBLICA DO BATALHÃO DE MANUTENÇÃO E SUPRIMENTO DE ARMAMENTO (BMSA).",
+     "vigencia_inicio": "2025-08-08",
+     "vigencia_fim": "2027-08-08",
+     "dias_para_vencer": 250,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 2418848.45,
+     "situacao_api": "Ativo",
+     "id_api": 615660,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, II",
+      "inicio": "08/08/2025",
+      "meses_total": 24,
+      "meses_corridos": 15,
+      "termo": "TA 00001/2026, de 15/07/2026",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00084/2024",
+     "tipo": "Contrato",
+     "objeto": "SERVIÇO DE EMISSÃO DE PASSAGENS AEREAS",
+     "vigencia_inicio": "2024-09-09",
+     "vigencia_fim": "2027-09-08",
+     "dias_para_vencer": 281,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 650218.47,
+     "situacao_api": "Ativo",
+     "id_api": 318941,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Gabriel Ramos Martins do Nascimento",
+       "bi": "BI Nº 167 DE 04/09/2024",
+       "papel": "Fiscal técnico",
+       "subst": [
+        "Carlos Alberto da Silva Junior"
+       ]
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "09/09/2024",
+      "meses_total": 36,
+      "meses_corridos": 26,
+      "termo": "TA 00002/2026, de 12/08/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 08/09/2034",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00075/2023",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE DE PRODUTOS E SERVIÇOS POR MEIO DE PACOTE DE SERVIÇOS DOS CORREIOS",
+     "vigencia_inicio": "2023-10-09",
+     "vigencia_fim": "2027-10-09",
+     "dias_para_vencer": 312,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 2000.0,
+     "situacao_api": "Ativo",
+     "id_api": 227814,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Eugênio Duque Barreto Ramos",
+       "bi": "11 DE 2023",
+       "papel": "Fiscal técnico",
+       "subst": [
+        "Valdeir Silva de Oliveira Filho"
+       ]
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 8.666/93",
+      "lei_como": "amparo: art. 25",
+      "inicio": "09/10/2023",
+      "meses_total": 48,
+      "meses_corridos": 37,
+      "termo": "TA 00003/2026, de 10/08/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "60 meses em 08/10/2028 · excepcional até 08/10/2029",
+      "base": "Lei 8.666, art. 57, II e §4º; IN 5/2017, Anexo IX, itens 3 e 6",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00058/2023",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE COLETA, TRANSPORTE E DESTINAÇÃO FINAL DE RESÍDUOS PARA ATENDER O BATALHÃO DE MANUTENÇÃO E SUPRIMENTO DE ARMAMENTO.",
+     "vigencia_inicio": "2023-11-20",
+     "vigencia_fim": "2027-11-20",
+     "dias_para_vencer": 354,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 82461.12,
+     "situacao_api": "Ativo",
+     "id_api": 232276,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Juliane Cabeda Gonçalves",
+       "bi": "BI Nº 42 DE 05/03/2025",
+       "papel": "Fiscal técnico",
+       "subst": []
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 8.666/93",
+      "lei_como": "pregão (Lei 10.520); o contrato segue a 8.666",
+      "inicio": "20/11/2023",
+      "meses_total": 48,
+      "meses_corridos": 36,
+      "termo": "TA 00003/2026, de 13/11/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "60 meses em 19/11/2028 · excepcional até 19/11/2029",
+      "base": "Lei 8.666, art. 57, II e §4º; IN 5/2017, Anexo IX, itens 3 e 6",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00086/2024",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE IMPRESSÃO (OUTSOURCING DE IMPRESSÃO) NA MODALIDADE FRANQUIA MENSAL DE PÁGINAS MAIS EXCEDENTES, CONFORME CONDIÇÕES, QUANTIDADES E EXIG",
+     "vigencia_inicio": "2024-11-27",
+     "vigencia_fim": "2027-11-26",
+     "dias_para_vencer": 360,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 11617.2,
+     "situacao_api": "Ativo",
+     "id_api": 342438,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "27/11/2024",
+      "meses_total": 36,
+      "meses_corridos": 24,
+      "termo": "TA 00002/2026, de 10/11/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 26/11/2034",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00140/2025",
+     "tipo": "Contrato",
+     "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO DE\nENERGIA ELÉTRICA NA MODALIDADE VAREJISTA.",
+     "vigencia_inicio": "2025-05-30",
+     "vigencia_fim": "2030-11-30",
+     "dias_para_vencer": 1460,
+     "faixa": "mais de 365 dias",
+     "valor_global_teto": 73459.06,
+     "situacao_api": "Ativo",
+     "id_api": 908197,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 28, I",
+      "inicio": "30/05/2025",
+      "meses_total": 66,
+      "meses_corridos": 18,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 29/05/2035",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária; contrato inicial acima de 5 anos (art. 106): conferir",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00001/2017",
+     "tipo": "Contrato",
+     "objeto": "SERVIÇO DE FORNECIMENTO DE ENERGIA ELÉTRICA - LIGHT",
+     "vigencia_inicio": "2017-01-02",
+     "vigencia_fim": "2099-12-31",
+     "dias_para_vencer": 26693,
+     "faixa": "mais de 365 dias",
+     "valor_global_teto": 8000.0,
+     "situacao_api": "Ativo",
+     "id_api": 74196,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Alexander Luna Gomes de Brito",
+       "bi": "11 DE 2023",
+       "papel": "Fiscal técnico",
+       "subst": []
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 8.666/93",
+      "lei_como": "assinado antes da Lei 14.133 (art. 190)",
+      "inicio": "02/01/2017",
+      "meses_total": 996,
+      "meses_corridos": 118,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "60 meses em 01/01/2022 · excepcional até 01/01/2023",
+      "base": "Lei 8.666, art. 57, II e §4º; IN 5/2017, Anexo IX, itens 3 e 6",
+      "situacao": "vigência além de 72 meses: conferir",
+      "acao": "nova",
+      "cor": "red",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    }
+   ],
+   "quantidade": 27,
+   "teto_total": 3608512.84,
+   "vencem_90": 16,
+   "vencem_180": 17,
+   "vencem_365": 25,
+   "no_limite": 1
+  },
+  {
+   "omds": "ECT",
+   "rotulo": "ECT",
+   "ug": "160321",
+   "indisponivel": false,
+   "contratos": [
+    {
+     "numero": "00021/2024",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE SERVIÇO DE AGENCIAMENTO DE VIAGENS, COMPREENDENDO RESERVA, SEGURO, EMISSÃO, MARCAÇÃO, REMARCAÇÃO E CANCELAMENTO DE PASSAGENS AÉREAS NACIONAIS, INTERNACIONAIS E RODOVIÁRIAS",
+     "vigencia_inicio": "2024-05-21",
+     "vigencia_fim": "2027-05-21",
+     "dias_para_vencer": 171,
+     "faixa": "91 a 180 dias",
+     "valor_global_teto": 110043.92,
+     "situacao_api": "Ativo",
+     "id_api": 289519,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 8.666/93",
+      "lei_como": "pregão (Lei 10.520); o contrato segue a 8.666",
+      "inicio": "21/05/2024",
+      "meses_total": 36,
+      "meses_corridos": 30,
+      "termo": "TA 00001/2026, de 14/05/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "60 meses em 20/05/2029 · excepcional até 20/05/2030",
+      "base": "Lei 8.666, art. 57, II e §4º; IN 5/2017, Anexo IX, itens 3 e 6",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "alerta": "Amparo da lei revogada num contrato assinado em 21/05/2024: conferir",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00003/2022",
+     "tipo": "Contrato",
+     "objeto": "SERVIÇO DE ADMINISTRAÇÃO E GERENCIAMENTO DE MANUTENÇÃO PREVENTIVA E CORRETIVA DOS VEÍCULOS AUTOMOTORES PERTENCENTES AO PATRIMÔNIO DA UNIÃO E DISTRIBUÍDOS AO ESTABELECIMENTO CENTRAL DE TRANSPORTES (ECT",
+     "vigencia_inicio": "2022-07-26",
+     "vigencia_fim": "2027-07-26",
+     "dias_para_vencer": 237,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 1790475.7,
+     "situacao_api": "Ativo",
+     "id_api": 155297,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 8.666/93",
+      "lei_como": "pregão (Lei 10.520); o contrato segue a 8.666",
+      "inicio": "26/07/2022",
+      "meses_total": 60,
+      "meses_corridos": 52,
+      "termo": "TA 00002/2026, de 24/07/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "60 meses em 25/07/2027 · excepcional até 25/07/2028",
+      "base": "Lei 8.666, art. 57, II e §4º; IN 5/2017, Anexo IX, itens 3 e 6",
+      "situacao": "60 meses ao fim deste termo: depois, só a excepcional (até 12 meses) ou contratação nova",
+      "acao": "excepcional",
+      "cor": "orange",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00018/2025",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE PUBLICIDADE LEGAL IMPRESSA E/OU ELETRÔNICA DE INTERESSE DO(A) CONTRATANTE.",
+     "vigencia_inicio": "2025-07-02",
+     "vigencia_fim": "2030-07-02",
+     "dias_para_vencer": 1309,
+     "faixa": "mais de 365 dias",
+     "valor_global_teto": 5160.0,
+     "situacao_api": "Ativo",
+     "id_api": 586653,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Gabriel Pessanha de Albuquerque Maranhao",
+       "bi": "BI 200, 29/10/2025",
+       "papel": "Fiscal (tipo não informado)",
+       "subst": []
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 74, I",
+      "inicio": "02/07/2025",
+      "meses_total": 60,
+      "meses_corridos": 16,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 01/07/2035",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00058/2023",
+     "tipo": "Contrato",
+     "objeto": "PRESTAÇÃO DE SRVIÇO POSTAL DE COMUNICAÇÃO POR CORREIO JUNTO À EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS - ECT",
+     "vigencia_inicio": "2023-05-05",
+     "vigencia_fim": "2035-05-05",
+     "dias_para_vencer": 3077,
+     "faixa": "mais de 365 dias",
+     "valor_global_teto": 13757.0,
+     "situacao_api": "Ativo",
+     "id_api": 193787,
+     "responsaveis": [
+      {
+       "nome": "Thiago Felipe dos Santos Siqueira",
+       "bi": "BI NR 31 DE 15/02/2024",
+       "papel": "Gestor",
+       "subst": []
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem fiscal ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 74",
+      "inicio": "05/05/2023",
+      "meses_total": 144,
+      "meses_corridos": 42,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 04/05/2033",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "vigência além de 10 anos: conferir; contrato inicial acima de 5 anos (art. 106): conferir",
+      "acao": "nova",
+      "cor": "red",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00008/2021",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE SERVIÇOS DE ÁGUA E ESGOTO -  FORNECIMENTO DE ÁGUA ENCANADA, TRATADA E ESGOTO DOMÉSTICO",
+     "vigencia_inicio": "2021-12-01",
+     "vigencia_fim": "2060-12-03",
+     "dias_para_vencer": 12421,
+     "faixa": "mais de 365 dias",
+     "valor_global_teto": 267183.0,
+     "situacao_api": "Ativo",
+     "id_api": 125106,
+     "responsaveis": [
+      {
+       "nome": "Thiago Felipe dos Santos Siqueira",
+       "bi": "BI NR 31 DE 15/02/2024",
+       "papel": "Gestor",
+       "subst": []
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem fiscal ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 8.666/93",
+      "lei_como": "amparo: art. 25",
+      "inicio": "01/12/2021",
+      "meses_total": 468,
+      "meses_corridos": 59,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "60 meses em 30/11/2026 · excepcional até 30/11/2027",
+      "base": "Lei 8.666, art. 57, II e §4º; IN 5/2017, Anexo IX, itens 3 e 6",
+      "situacao": "vigência além de 72 meses: conferir",
+      "acao": "nova",
+      "cor": "red",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    }
+   ],
+   "quantidade": 5,
+   "teto_total": 2186619.62,
+   "vencem_90": 0,
+   "vencem_180": 1,
+   "vencem_365": 2,
+   "no_limite": 3
+  },
+  {
+   "omds": "DCMun",
+   "rotulo": "DC Mun",
+   "ug": "160246",
+   "indisponivel": false,
+   "contratos": [
+    {
+     "numero": "00004/2024",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE SERVIÇOS DE TELEFONIA MÓVEL.",
+     "vigencia_inicio": "2024-04-19",
+     "vigencia_fim": "2027-04-18",
+     "dias_para_vencer": 138,
+     "faixa": "91 a 180 dias",
+     "valor_global_teto": 4787.64,
+     "situacao_api": "Ativo",
+     "id_api": 264901,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "nome": "Sergio da Costa Carneiro Junior",
+       "bi": "BI N° 20, DE 29/01/2025",
+       "papel": "Fiscal (tipo não informado)",
+       "subst": [
+        "José Lincoln Gonçalves Viana"
+       ]
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 8.666/93",
+      "lei_como": "pregão (Lei 10.520); o contrato segue a 8.666",
+      "inicio": "19/04/2024",
+      "meses_total": 36,
+      "meses_corridos": 31,
+      "termo": "TA 00002/2025, de 17/04/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "60 meses em 18/04/2029 · excepcional até 18/04/2030",
+      "base": "Lei 8.666, art. 57, II e §4º; IN 5/2017, Anexo IX, itens 3 e 6",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "alerta": "Amparo da lei revogada num contrato assinado em 19/04/2024: conferir",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00007/2022",
+     "tipo": "Contrato",
+     "objeto": "PRESTAÇÃO DE SERVIÇOS DE POSTAGENS",
+     "vigencia_inicio": "2022-06-08",
+     "vigencia_fim": "2027-06-02",
+     "dias_para_vencer": 183,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 360000.0,
+     "situacao_api": "Ativo",
+     "id_api": 147795,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "sem titular",
+       "subst": [
+        "Jose Vinicius de Morais Parente"
+       ],
+       "bi": "BOLETIM INTERNO NR 43, DE 04 DE MARÇO DE 2024"
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Gestor só substituto, sem titular",
+      "Sem fiscal ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 8.666/93",
+      "lei_como": "amparo: art. 25, II",
+      "inicio": "08/06/2022",
+      "meses_total": 60,
+      "meses_corridos": 53,
+      "termo": "TA 00004/2025, de 02/06/2025",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "60 meses em 07/06/2027 · excepcional até 07/06/2028",
+      "base": "Lei 8.666, art. 57, II e §4º; IN 5/2017, Anexo IX, itens 3 e 6",
+      "situacao": "60 meses ao fim deste termo: depois, só a excepcional (até 12 meses) ou contratação nova",
+      "acao": "excepcional",
+      "cor": "orange",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00006/2021",
+     "tipo": "Contrato",
+     "objeto": "PRESTAÇÃO DE SERVIÇOS DE POSTAGEM",
+     "vigencia_inicio": "2022-06-01",
+     "vigencia_fim": "2027-06-08",
+     "dias_para_vencer": 189,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 360000.0,
+     "situacao_api": "Ativo",
+     "id_api": 147993,
+     "responsaveis": [
+      {
+       "nome": "Jose Vinicius de Morais Parente",
+       "bi": "BOLETIM INTERNO NR 43, DE 04 DE MARÇO DE 2024",
+       "papel": "Gestor",
+       "subst": []
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem fiscal ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 8.666/93",
+      "lei_como": "amparo: art. 24, I",
+      "inicio": "01/06/2022",
+      "meses_total": 60,
+      "meses_corridos": 54,
+      "termo": "TA 00002/2025, de 02/06/2025",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "60 meses em 31/05/2027 · excepcional até 31/05/2028",
+      "base": "Lei 8.666, art. 57, II e §4º; IN 5/2017, Anexo IX, itens 3 e 6",
+      "situacao": "em prorrogação excepcional: ao fim, só contratação nova",
+      "acao": "nova",
+      "cor": "orange",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00009/2026",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE SERVIÇOS COMUNS DE REFORMA DE TELHADO, \nNAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA",
+     "vigencia_inicio": "2026-10-01",
+     "vigencia_fim": "2027-09-30",
+     "dias_para_vencer": 303,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 125379.21,
+     "situacao_api": "Ativo",
+     "id_api": 1023067,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "01/10/2026",
+      "meses_total": 12,
+      "meses_corridos": 2,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00010/2024",
+     "tipo": "Contrato",
+     "objeto": "PRESTAÇÃO DE SERVIÇOS PÚBLICOS DE ABASTECIMENTO DE ÁGUA E ESGOTAMENTO SANITÁRIO.",
+     "vigencia_inicio": "2024-08-20",
+     "vigencia_fim": "2029-08-19",
+     "dias_para_vencer": 992,
+     "faixa": "mais de 365 dias",
+     "valor_global_teto": 657506.88,
+     "situacao_api": "Ativo",
+     "id_api": 303289,
+     "responsaveis": [
+      {
+       "nome": "Jose Vinicius de Morais Parente",
+       "bi": "BI N° 20, DE 29/01/2025",
+       "papel": "Gestor",
+       "subst": []
+      },
+      {
+       "nome": "Juliana Gomes Oliveira",
+       "bi": "BI N° 20, DE 29/01/2025",
+       "papel": "Fiscal (tipo não informado)",
+       "subst": [
+        "Vanderson Cesar Teixeira Corrêa"
+       ]
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 74, I",
+      "inicio": "20/08/2024",
+      "meses_total": 60,
+      "meses_corridos": 27,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 19/08/2034",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00005/2024",
+     "tipo": "Contrato",
+     "objeto": "SERVIÇO DE FORNECIMENTO DE ENERGIA ELÉTRICA",
+     "vigencia_inicio": "2024-10-21",
+     "vigencia_fim": "2029-10-21",
+     "dias_para_vencer": 1055,
+     "faixa": "mais de 365 dias",
+     "valor_global_teto": 423200.16,
+     "situacao_api": "Ativo",
+     "id_api": 329307,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 74, I",
+      "inicio": "21/10/2024",
+      "meses_total": 60,
+      "meses_corridos": 25,
+      "termo": "contrato original",
+      "natureza": "serviço público em monopólio (presumida)",
+      "presumida": true,
+      "limite": "admite prazo indeterminado",
+      "base": "Lei 14.133, art. 109",
+      "situacao": "exige comprovar os créditos a cada exercício",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00003/2025",
+     "tipo": "Contrato",
+     "objeto": "PRESTAÇÃO DE SERVIÇO DE FORNECIMENTO DE ENERGIA",
+     "vigencia_inicio": "2025-06-27",
+     "vigencia_fim": "2030-06-27",
+     "dias_para_vencer": 1304,
+     "faixa": "mais de 365 dias",
+     "valor_global_teto": 100000.0,
+     "situacao_api": "Ativo",
+     "id_api": 581564,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "27/06/2025",
+      "meses_total": 60,
+      "meses_corridos": 17,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00001/2025",
+     "tipo": "Contrato",
+     "objeto": "DISTRIBUIÇÃO, PELA CONTRATADA, DA PUBLICIDADE LEGAL IMPRESSA E/OU ELETRÔNICA DE INTERESSE DO(A) CONTRATANTE",
+     "vigencia_inicio": "2025-09-12",
+     "vigencia_fim": "2030-09-11",
+     "dias_para_vencer": 1380,
+     "faixa": "mais de 365 dias",
+     "valor_global_teto": 44860.0,
+     "situacao_api": "Ativo",
+     "id_api": 839104,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 74, II",
+      "inicio": "12/09/2025",
+      "meses_total": 60,
+      "meses_corridos": 14,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 11/09/2035",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00010/2026",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE SERVIÇOS DE OUTSOURCING DE IMPRESSÃO NA\nMODALIDADE DE FRANQUIA MENSAL DE PÁGINAS MAIS EXCEDENTE, NAS CONDIÇÕES ESTABELECIDAS NO TERMO DE\nREFERÊNCIA DO PREGÃO ELETRÔNICO N. 90009/2025, D",
+     "vigencia_inicio": "2026-09-16",
+     "vigencia_fim": "2031-09-15",
+     "dias_para_vencer": 1749,
+     "faixa": "mais de 365 dias",
+     "valor_global_teto": 27600.0,
+     "situacao_api": "Ativo",
+     "id_api": 1017563,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "16/09/2026",
+      "meses_total": 60,
+      "meses_corridos": 2,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 15/09/2036",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00010/2015",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE SERVIÇO DE PUBLICIDADELEGAL COM A IMPRENSA NACIONAL PARA PUBLICAÇÃONO DOU",
+     "vigencia_inicio": "2015-11-09",
+     "vigencia_fim": "2099-12-31",
+     "dias_para_vencer": 26693,
+     "faixa": "mais de 365 dias",
+     "valor_global_teto": 6074.0,
+     "situacao_api": "Ativo",
+     "id_api": 74158,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "sem titular",
+       "subst": [
+        "Jose Vinicius de Morais Parente"
+       ],
+       "bi": "BOLETIM INTERNO NR 43, DE 04 DE MARÇO DE 2024"
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Gestor só substituto, sem titular",
+      "Sem fiscal ativo"
+     ],
+     "vigencia": {
+      "lei": "Lei 8.666/93",
+      "lei_como": "assinado antes da Lei 14.133 (art. 190)",
+      "inicio": "09/11/2015",
+      "meses_total": 1010,
+      "meses_corridos": 132,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "60 meses em 08/11/2020 · excepcional até 08/11/2021",
+      "base": "Lei 8.666, art. 57, II e §4º; IN 5/2017, Anexo IX, itens 3 e 6",
+      "situacao": "vigência além de 72 meses: conferir",
+      "acao": "nova",
+      "cor": "red",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    }
+   ],
+   "quantidade": 10,
+   "teto_total": 2109407.89,
+   "vencem_90": 0,
+   "vencem_180": 1,
+   "vencem_365": 4,
+   "no_limite": 3
+  },
+  {
+   "omds": "1oDSup",
+   "rotulo": "1º D Sup",
+   "ug": "160307",
+   "indisponivel": false,
+   "contratos": [
+    {
+     "numero": "00011/2025",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO DE ENERGIA ELÉTRICA NA MODALIDADE VAREJISTA",
+     "vigencia_inicio": "2025-05-19",
+     "vigencia_fim": "2026-12-05",
+     "dias_para_vencer": 4,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 800000.0,
+     "situacao_api": "Ativo",
+     "id_api": 735825,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "19/05/2025",
+      "meses_total": 19,
+      "meses_corridos": 18,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 18/05/2035",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00001/2025",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE PRODUTOS E SERVIÇOS POR MEIO DE PACOTE DE SERVIÇOS DOS CORREIOS",
+     "vigencia_inicio": "2025-01-14",
+     "vigencia_fim": "2027-01-30",
+     "dias_para_vencer": 60,
+     "faixa": "até 90 dias",
+     "valor_global_teto": 10000.0,
+     "situacao_api": "Ativo",
+     "id_api": 397139,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 8.666/93",
+      "lei_como": "amparo: art. 25",
+      "inicio": "14/01/2025",
+      "meses_total": 25,
+      "meses_corridos": 22,
+      "termo": "TA 00001/2026, de 13/01/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "60 meses em 13/01/2030 · excepcional até 13/01/2031",
+      "base": "Lei 8.666, art. 57, II e §4º; IN 5/2017, Anexo IX, itens 3 e 6",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "alerta": "Amparo da lei revogada num contrato assinado em 13/01/2025: conferir",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00001/2026",
+     "tipo": "Outros",
+     "objeto": "O OBJETO DA PRESENTE LICITAÇÃO É A EVENTUAL CONTRATAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREDIAL SOB\nDEMANDA, NÃO CONTÍNUOS, PARA O 1º DEPÓSITO DE SUPRIMENTO, CONFORME CONDIÇÕES, QUANTIDADES E\nEXIGÊNCIAS EST",
+     "vigencia_inicio": "2026-05-22",
+     "vigencia_fim": "2027-05-21",
+     "dias_para_vencer": 171,
+     "faixa": "91 a 180 dias",
+     "valor_global_teto": 239991.0,
+     "situacao_api": "Ativo",
+     "id_api": 908627,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "22/05/2026",
+      "meses_total": 12,
+      "meses_corridos": 6,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 21/05/2036",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00001/2026",
+     "tipo": "Contrato",
+     "objeto": "FORNECIMENTO DE ITENS DE ROUPAS DE BANHO, NAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA",
+     "vigencia_inicio": "2026-06-23",
+     "vigencia_fim": "2027-06-23",
+     "dias_para_vencer": 204,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 369900.0,
+     "situacao_api": "Ativo",
+     "id_api": 932401,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "23/06/2026",
+      "meses_total": 12,
+      "meses_corridos": 5,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00003/2026",
+     "tipo": "Contrato",
+     "objeto": "FORNECIMENTO DE ITENS DE UNIFORMES, NAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA",
+     "vigencia_inicio": "2026-06-23",
+     "vigencia_fim": "2027-06-23",
+     "dias_para_vencer": 204,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 544870.0,
+     "situacao_api": "Ativo",
+     "id_api": 932358,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "23/06/2026",
+      "meses_total": 12,
+      "meses_corridos": 5,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00002/2026",
+     "tipo": "Contrato",
+     "objeto": "AQUISIÇÃO DE VEÍCULO ADMINISTRATIVO SEDÃ 75 CV",
+     "vigencia_inicio": "2026-07-09",
+     "vigencia_fim": "2027-07-08",
+     "dias_para_vencer": 219,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 101000.0,
+     "situacao_api": "Ativo",
+     "id_api": 960619,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "09/07/2026",
+      "meses_total": 12,
+      "meses_corridos": 4,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "90002/2026",
+     "tipo": "Contrato",
+     "objeto": "OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE SERVIÇOS COMUNS DE ENGENHARIA (PREVENTIVA E\nCORRETIVA), POR DEMANDA, COM MAIOR PERCENTUAL DE DESCONTO SOBRE A TABELA SINAPI/RJ, COM FORNECIMENTO\nDE MA",
+     "vigencia_inicio": "2026-07-09",
+     "vigencia_fim": "2027-07-09",
+     "dias_para_vencer": 220,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 120012.0,
+     "situacao_api": "Ativo",
+     "id_api": 946933,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "09/07/2026",
+      "meses_total": 12,
+      "meses_corridos": 4,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 08/07/2036",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "90003/2026",
+     "tipo": "Contrato",
+     "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE SERVIÇOS COMUNS DE ENGENHARIA (PREVENTIVA E\nCORRETIVA), POR DEMANDA, COM MAIOR PERCENTUAL DE DESCONTO SOBRE A TABELA SINAPI/RJ, COM FORNECIMENTO\nDE ",
+     "vigencia_inicio": "2026-07-20",
+     "vigencia_fim": "2027-07-20",
+     "dias_para_vencer": 231,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 1112950.0,
+     "situacao_api": "Ativo",
+     "id_api": 954397,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "20/07/2026",
+      "meses_total": 12,
+      "meses_corridos": 4,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 19/07/2036",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00004/2026",
+     "tipo": "Contrato",
+     "objeto": "FORNECIMENTO DE ITENS DE UNIFORMES",
+     "vigencia_inicio": "2026-07-22",
+     "vigencia_fim": "2027-07-21",
+     "dias_para_vencer": 232,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 351114.0,
+     "situacao_api": "Ativo",
+     "id_api": 960627,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "22/07/2026",
+      "meses_total": 12,
+      "meses_corridos": 4,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00001/2022",
+     "tipo": "Contrato",
+     "objeto": "PRESTAÇÃO DE SERVIÇO DE MANUTENÇÃO PREVENTIVA E CORRETIVA DAS CÂMARAS FRIGORÍFICAS DO 1º DEPÓSITO DE SUPRIMENTO. FUNDAMENTO LEGAL: LEI Nº 8.666/93. VIGÊNCIA: 01/09/2022 A 31/08/2023. VALOR TOTAL: R$ 6",
+     "vigencia_inicio": "2022-09-01",
+     "vigencia_fim": "2027-08-19",
+     "dias_para_vencer": 261,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 739603.04,
+     "situacao_api": "Ativo",
+     "id_api": 162437,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 8.666/93",
+      "lei_como": "pregão (Lei 10.520); o contrato segue a 8.666",
+      "inicio": "01/09/2022",
+      "meses_total": 60,
+      "meses_corridos": 50,
+      "termo": "TA 00002/2026, de 19/08/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "60 meses em 31/08/2027 · excepcional até 31/08/2028",
+      "base": "Lei 8.666, art. 57, II e §4º; IN 5/2017, Anexo IX, itens 3 e 6",
+      "situacao": "60 meses ao fim deste termo: depois, só a excepcional (até 12 meses) ou contratação nova",
+      "acao": "excepcional",
+      "cor": "orange",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00005/2026",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DO FORNECIMENTO DE ITENS DE UNIFORMES, NAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA",
+     "vigencia_inicio": "2026-09-10",
+     "vigencia_fim": "2027-09-10",
+     "dias_para_vencer": 283,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 1142670.0,
+     "situacao_api": "Ativo",
+     "id_api": 1000672,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "10/09/2026",
+      "meses_total": 12,
+      "meses_corridos": 2,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00006/2026",
+     "tipo": "Contrato",
+     "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE SERVIÇOS COMUNS DE ENGENHARIA (PREVENTIVA E CORRETIVA), POR DEMANDA, COM MAIOR PERCENTUAL DE DESCONTO SOBRE A TABELA SINAPI/RJ, COM FORNECIMENTO DE ",
+     "vigencia_inicio": "2026-09-10",
+     "vigencia_fim": "2027-09-10",
+     "dias_para_vencer": 283,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 133900.0,
+     "situacao_api": "Ativo",
+     "id_api": 1000634,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "10/09/2026",
+      "meses_total": 12,
+      "meses_corridos": 2,
+      "termo": "contrato original",
+      "natureza": "escopo (presumida)",
+      "presumida": true,
+      "limite": "sem teto fixo",
+      "base": "Lei 14.133, art. 111",
+      "situacao": "prorrogação automática enquanto o objeto não for concluído",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00007/2026",
+     "tipo": "Contrato",
+     "objeto": "PRESTAÇÃO DE SERVIÇOS PÚBLICOS DE ABASTECIMENTO DE ÁGUA E DE ESGOTAMENTO SANITÁRIO",
+     "vigencia_inicio": "2026-09-10",
+     "vigencia_fim": "2027-09-10",
+     "dias_para_vencer": 283,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 900000.0,
+     "situacao_api": "Ativo",
+     "id_api": 1000683,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 74, II",
+      "inicio": "10/09/2026",
+      "meses_total": 12,
+      "meses_corridos": 2,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 09/09/2036",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00008/2026",
+     "tipo": "Contrato",
+     "objeto": "EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREDIAL, SOB DEMANDA, PARA ATENDER ÀS INSTALAÇÕES DO 1º DEPÓSITO DE SUPRIMENTO",
+     "vigencia_inicio": "2026-09-25",
+     "vigencia_fim": "2027-09-25",
+     "dias_para_vencer": 298,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 254445.1,
+     "situacao_api": "Ativo",
+     "id_api": 1023728,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "25/09/2026",
+      "meses_total": 12,
+      "meses_corridos": 2,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 24/09/2036",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "2026NE000399",
+     "tipo": "Empenho",
+     "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE SERVIÇOS COMUNS DE ENGENHARIA (PREVENTIVA E\nCORRETIVA), POR DEMANDA, COM MAIOR PERCENTUAL DE DESCONTO SOBRE A TABELA SINAPI/RJ, COM FORNECIMENTO\nDE ",
+     "vigencia_inicio": "2026-09-28",
+     "vigencia_fim": "2027-09-29",
+     "dias_para_vencer": 302,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 257000.0,
+     "situacao_api": "Ativo",
+     "id_api": 1021032,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "28/09/2026",
+      "meses_total": 12,
+      "meses_corridos": 2,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 27/09/2036",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00009/2026",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE SERVIÇOS COMUNS E CONTINUADOS DE IMPRESSÃO CORPORATIVA POR MEIO DE OUTSOURCING, CONTEMPLANDO O FORNECIMENTO DE IMPRESSORAS MULTIFUNCIONAIS, SOFTWARE DE GERENCIAMENTO DE IMPRESSÕES, ASSI",
+     "vigencia_inicio": "2026-11-17",
+     "vigencia_fim": "2027-11-16",
+     "dias_para_vencer": 350,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 42096.0,
+     "situacao_api": "Ativo",
+     "id_api": 1070384,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 75, II",
+      "inicio": "17/11/2026",
+      "meses_total": 12,
+      "meses_corridos": 0,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 16/11/2036",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00010/2026",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE SERVIÇOS COMUNS E CONTINUADOS DE COLETA, TRANSPORTE E DESTINAÇÃO FINAL AMBIENTALMENTE ADEQUADA DE RESÍDUOS SÓLIDOS GERADOS PELO 1º DEPÓSITO DE SUPRIMENTO",
+     "vigencia_inicio": "2026-11-18",
+     "vigencia_fim": "2027-11-18",
+     "dias_para_vencer": 352,
+     "faixa": "181 a 365 dias",
+     "valor_global_teto": 184500.0,
+     "situacao_api": "Ativo",
+     "id_api": 1072024,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo cadastrado sem artigo",
+      "inicio": "18/11/2026",
+      "meses_total": 12,
+      "meses_corridos": 0,
+      "termo": "contrato original",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 17/11/2036",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    },
+    {
+     "numero": "00008/2025",
+     "tipo": "Contrato",
+     "objeto": "CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE ÁGUA E TRATAMENTO DE ESGOTO",
+     "vigencia_inicio": "2025-07-10",
+     "vigencia_fim": "2031-07-01",
+     "dias_para_vencer": 1673,
+     "faixa": "mais de 365 dias",
+     "valor_global_teto": 700000.0,
+     "situacao_api": "Ativo",
+     "id_api": 591975,
+     "responsaveis": [
+      {
+       "papel": "Gestor",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal técnico",
+       "nome": null,
+       "falta": "red",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      },
+      {
+       "papel": "Fiscal administrativo",
+       "nome": null,
+       "falta": "grey",
+       "motivo": "não cadastrado",
+       "subst": [],
+       "bi": ""
+      }
+     ],
+     "alertas_resp": [
+      "Sem gestor nem fiscal cadastrado"
+     ],
+     "vigencia": {
+      "lei": "Lei 14.133/21",
+      "lei_como": "amparo: art. 74",
+      "inicio": "10/07/2025",
+      "meses_total": 72,
+      "meses_corridos": 16,
+      "termo": "TA 00001/2026, de 01/07/2026",
+      "natureza": "serviço contínuo (presumida)",
+      "presumida": true,
+      "limite": "10 anos em 09/07/2035",
+      "base": "Lei 14.133, arts. 106 e 107; IN 98/2022 c/c IN 5/2017",
+      "situacao": "cabe prorrogação ordinária",
+      "acao": null,
+      "cor": "",
+      "conferir": "natureza presumida pelo objeto, ainda fora da tabela; a rotina semanal propõe a confirmação"
+     }
+    }
+   ],
+   "quantidade": 18,
+   "teto_total": 8004051.14,
+   "vencem_90": 2,
+   "vencem_180": 3,
+   "vencem_365": 17,
+   "no_limite": 1
+  }
+ ],
+ "ressalvas": [],
+ "fonte": "API pública do Contratos.gov.br (/contrato/ug/{ug}), UG 160 de cada OMDS",
+ "regra": "vigente = fim da vigência na data da coleta ou depois; valor global como teto do instrumento; sem fornecedor nem CNPJ; empenhado da API não exibido (a execução vem do TG)"
+}
