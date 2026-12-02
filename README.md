@@ -304,6 +304,8 @@ python -m pytest tests -q
 <details>
 <summary><b>🔁 Replicar para outra OM (v2.3)</b></summary>
 
+> **Desde 01/12/2026 o código padrão dos painéis GOF é o do [`painel-gof-df`](https://github.com/marcelosaldanha-1978/painel-gof-df):** OM nova copia o código de lá, não daqui. Este repositório é espelho: recebe as mudanças de lá por PR, com teste de ouro que prova a saída da BaApLog idêntica. Os passos abaixo registram como a réplica foi feita a partir da v2.3.
+
 Desde a release `v2.3-replicavel`, o mesmo código serve a outra OM sem editar motor, portão, testes nem workflows:
 
 1. Copiar o código-fonte da release (não fazer fork) e trocar `config/om.json` pelo da OM (exemplo: `config/exemplos/df/om.json`); `python motor/verificar_config.py` tem de passar.
@@ -352,4 +354,4 @@ Dois blocos ligados pelo config (`blocos.rp_por_ano` e `blocos.contratos`). Na B
 
 ---
 
-<sub>Governança, decisões (D1 a D20) e plano vivem na pasta do projeto GOF-BaApLog (OneDrive); este repositório é a fonte única do <b>código</b> do painel. Segurança: <a href="SECURITY.md">SECURITY.md</a>. Fundamento: Lei nº 4.320/1964, Lei nº 14.133/2021 e Portaria SEF/C Ex nº 399/2026.</sub>
+<sub>Governança, decisões (D1 a D20) e plano vivem na pasta do projeto GOF-BaApLog (OneDrive); este repositório guarda o <b>código</b> do painel da BaApLog, espelho do código padrão dos painéis GOF, que desde 01/12/2026 fica no <a href="https://github.com/marcelosaldanha-1978/painel-gof-df">painel-gof-df</a>. Segurança: <a href="SECURITY.md">SECURITY.md</a>. Fundamento: Lei nº 4.320/1964, Lei nº 14.133/2021 e Portaria SEF/C Ex nº 399/2026.</sub>
