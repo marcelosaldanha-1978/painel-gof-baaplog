@@ -48,7 +48,8 @@ MAX_ITENS = 60  # NE por aviso no detalhe (as de maior saldo); o resto vira «e 
 
 
 def _fav(item, fonte):
-    """Favorecido só quando a lista de origem o traz (o config da OM liberou); sem ele, a chave nem aparece."""
+    """Favorecido só quando a lista de origem o traz (o config da OM liberou); sem ele, a chave nem aparece.
+    Com o favorecido desligado, a chave vazia reprovaria o portão 5 (verificar_saida: chave proibida pela presença)."""
     if fonte.get("favorecido"):
         item["favorecido"] = fonte["favorecido"]
     return item
