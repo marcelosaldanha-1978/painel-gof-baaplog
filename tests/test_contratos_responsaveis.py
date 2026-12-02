@@ -62,22 +62,8 @@ def test_montar_com_ler_resp_e_sem_favorecido_nao_le():
         lidos.append(i)
         return [r("Gestor", "x - A B")]
     base = C.cfg.carregar()
-    sem = dict(base, blocos=dict(base["blocos"], contratos_responsaveis=False))
-    out = C.montar(HOJE, ler=ler, ler_resp=ler_resp, config=dict(sem, dados_pessoais={"favorecido": False}))
+    out = C.montar(HOJE, ler=ler, ler_resp=ler_resp, config=dict(base, dados_pessoais={"favorecido": False}))
     assert lidos == [] and all("responsaveis" not in c for o in out["por_omds"] for c in o["contratos"])
     out = C.montar(HOJE, ler=ler, ler_resp=ler_resp, config=dict(base, dados_pessoais={"favorecido": True}))
     c = out["por_omds"][0]["contratos"][0]
     assert lidos and c["responsaveis"][0]["papel"] == "Gestor" and c["alertas_resp"] == ["Sem fiscal ativo"]
-
-
-def test_baaplog_le_responsaveis_sem_liberar_fornecedor(sem_favorecido):
-    """Bloco contratos_responsaveis (BaApLog, 01/12/2026): gestor e fiscais por nome mesmo com o favorecido desligado;
-    fornecedor e CNPJ seguem fora."""
-    def ler(ug):
-        return [{"id": 7, "numero": "1/2026", "receita_despesa": "Despesa", "vigencia_fim": "2027-01-31",
-                 "valor_global": "1.000,00", "objeto": "SERVICO", "fornecedor": {"nome": "EMPRESA", "cnpj_cpf_idgener": "00.000.000/0001-00"}}]
-    out = C.montar(HOJE, ler=ler, ler_resp=lambda i: [r("Gestor", "***.555.666-** - FULANO DE TAL")])
-    c = out["por_omds"][0]["contratos"][0]
-    assert c["responsaveis"][0]["nome"] == "Fulano de Tal"
-    s = json.dumps(out, ensure_ascii=False)
-    assert "EMPRESA" not in s and "0001-00" not in s and "555" not in s and "fornecedor" not in c

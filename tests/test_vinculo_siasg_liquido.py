@@ -82,3 +82,14 @@ def test_extrato_v1_declara_emissao_bruta():
     regs, _ = gp.ler_extrato(ext)
     b1 = gp.bloco_b1(regs, "2026-11-06", gp.base_do_extrato(ext))
     assert b1["base"] == "emissao" and "EMISSÃO BRUTA" in b1["fonte"] and "apoio" not in b1
+
+
+def test_extrato_recusa_ug_fora_da_om():
+    """UG de outra OM (aqui a 160336, da DF) aborta o extrato (espelho do teste do padrão, sincronização de 02/12/2026)."""
+    liq = {"160336000012026NE000001": _linha("160336000012026NE000001", "160336", "1,00", "1,00")}
+    try:
+        gx.gerar(liq, {"160336000012026NE000001": {"chave": "", "item23": 1.0}}, FICHAS, "2026-11-09", [])
+    except ValueError as e:
+        assert "UG fora" in str(e)
+    else:
+        raise AssertionError("deveria recusar UG fora da OM")

@@ -44,7 +44,6 @@ DADOS_DO_BLOCO = {
     "rp_por_ano": [],
     "contratos": [],
     "vedados_rpnp": [],
-    "contratos_responsaveis": [],  # gestor e fiscais (nome e BI, sem CPF) nos contratos; decisão de 01/12/2026
 }
 
 
