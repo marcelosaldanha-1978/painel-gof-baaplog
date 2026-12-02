@@ -28,6 +28,7 @@ def test_brasoes_da_baaplog_com_icone_e_extras():
     assert "BR._icone" in h and "BR._apple" in h
 
 
+@pytest.mark.dados_baaplog
 def test_sem_comparacao_com_a_1a_rm():
     assert cfg.referencia_regional() is None
     regua = json.loads((cfg.RAIZ / "dados" / "encerramento" / "regua.json").read_text(encoding="utf-8"))
