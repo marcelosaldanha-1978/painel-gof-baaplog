@@ -1,0 +1,235 @@
+{
+ "data_dado": "2026-12-01",
+ "por_ug": [
+  {
+   "ug": "160238",
+   "omds": "Cmdo BaApLog",
+   "n_ne": 7,
+   "valor": 154493.98,
+   "por_tipo": {
+    "diárias": {
+     "n_ne": 3,
+     "valor": 82270.32
+    },
+    "ajuda de custo": {
+     "n_ne": 2,
+     "valor": 53972.36
+    },
+    "indenização de transporte": {
+     "n_ne": 2,
+     "valor": 18251.3
+    }
+   },
+   "ne": [
+    {
+     "ne": "160238000012026NE000017",
+     "tipo": "diárias",
+     "valor": 79685.32
+    },
+    {
+     "ne": "160238000012026NE000265",
+     "tipo": "diárias",
+     "valor": 212.5
+    },
+    {
+     "ne": "160238000012026NE000437",
+     "tipo": "diárias",
+     "valor": 2372.5
+    },
+    {
+     "ne": "160238000012026NE000505",
+     "tipo": "ajuda de custo",
+     "valor": 21676.56
+    },
+    {
+     "ne": "160238000012026NE000506",
+     "tipo": "indenização de transporte",
+     "valor": 4492.68
+    },
+    {
+     "ne": "160238000012026NE000510",
+     "tipo": "ajuda de custo",
+     "valor": 32295.8
+    },
+    {
+     "ne": "160238000012026NE000511",
+     "tipo": "indenização de transporte",
+     "valor": 13758.62
+    }
+   ]
+  },
+  {
+   "ug": "160304",
+   "omds": "BMSA",
+   "n_ne": 1,
+   "valor": 285.0,
+   "por_tipo": {
+    "diárias": {
+     "n_ne": 1,
+     "valor": 285.0
+    }
+   },
+   "ne": [
+    {
+     "ne": "160304000012026NE000425",
+     "tipo": "diárias",
+     "valor": 285.0
+    }
+   ]
+  },
+  {
+   "ug": "160307",
+   "omds": "1º D Sup",
+   "n_ne": 2,
+   "valor": 2485.0,
+   "por_tipo": {
+    "ajuda de custo": {
+     "n_ne": 1,
+     "valor": 300.0
+    },
+    "diárias": {
+     "n_ne": 1,
+     "valor": 2185.0
+    }
+   },
+   "ne": [
+    {
+     "ne": "160307000012026NE000387",
+     "tipo": "ajuda de custo",
+     "valor": 300.0
+    },
+    {
+     "ne": "160307000012026NE000509",
+     "tipo": "diárias",
+     "valor": 2185.0
+    }
+   ]
+  },
+  {
+   "ug": "160321",
+   "omds": "ECT",
+   "n_ne": 8,
+   "valor": 263063.5,
+   "por_tipo": {
+    "diárias": {
+     "n_ne": 4,
+     "valor": 231063.5
+    },
+    "suprimento de fundos": {
+     "n_ne": 4,
+     "valor": 32000.0
+    }
+   },
+   "ne": [
+    {
+     "ne": "160321000012026NE000096",
+     "tipo": "diárias",
+     "valor": 14180.5
+    },
+    {
+     "ne": "160321000012026NE000153",
+     "tipo": "diárias",
+     "valor": 167.5
+    },
+    {
+     "ne": "160321000012026NE000226",
+     "tipo": "diárias",
+     "valor": 502.5
+    },
+    {
+     "ne": "160321000012026NE000227",
+     "tipo": "diárias",
+     "valor": 216213.0
+    },
+    {
+     "ne": "160321000012026NE000263",
+     "tipo": "suprimento de fundos",
+     "valor": 11272.56
+    },
+    {
+     "ne": "160321000012026NE000264",
+     "tipo": "suprimento de fundos",
+     "valor": 18649.04
+    },
+    {
+     "ne": "160321000012026NE000301",
+     "tipo": "suprimento de fundos",
+     "valor": 1350.96
+    },
+    {
+     "ne": "160321000012026NE000303",
+     "tipo": "suprimento de fundos",
+     "valor": 727.44
+    }
+   ]
+  },
+  {
+   "ug": "160329",
+   "omds": "BCMS",
+   "n_ne": 1,
+   "valor": 3615.0,
+   "por_tipo": {
+    "diárias": {
+     "n_ne": 1,
+     "valor": 3615.0
+    }
+   },
+   "ne": [
+    {
+     "ne": "160329000012026NE000034",
+     "tipo": "diárias",
+     "valor": 3615.0
+    }
+   ]
+  },
+  {
+   "ug": "167246",
+   "omds": "DC Mun",
+   "n_ne": 6,
+   "valor": 14775.5,
+   "por_tipo": {
+    "diárias": {
+     "n_ne": 6,
+     "valor": 14775.5
+    }
+   },
+   "ne": [
+    {
+     "ne": "167246000012026NE000027",
+     "tipo": "diárias",
+     "valor": 207.5
+    },
+    {
+     "ne": "167246000012026NE000039",
+     "tipo": "diárias",
+     "valor": 77.5
+    },
+    {
+     "ne": "167246000012026NE000040",
+     "tipo": "diárias",
+     "valor": 82.5
+    },
+    {
+     "ne": "167246000012026NE000041",
+     "tipo": "diárias",
+     "valor": 175.0
+    },
+    {
+     "ne": "167246000012026NE000042",
+     "tipo": "diárias",
+     "valor": 3000.0
+    },
+    {
+     "ne": "167246000012026NE000144",
+     "tipo": "diárias",
+     "valor": 11233.0
+    }
+   ]
+  }
+ ],
+ "n_ne": 25,
+ "total": 438717.98,
+ "conferencia": "Σ (622920101 + 622920102) por UG = item 24 da régua, mesma data, ao centavo",
+ "regra": "Diretriz 6.d.3 da Portaria SEF/C Ex nº 399/2026: vedada a inscrição em RPNP; liquidar ou anular",
+ "fonte": "TG, assinatura «GOF-BaApLog-CONF-A liquidar por NE e natureza detalhada» (2026-12-02_a_liquidar_natureza.csv, via ponte)"
+}
