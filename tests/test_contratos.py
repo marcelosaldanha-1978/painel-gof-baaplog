@@ -32,12 +32,20 @@ def test_faixas_teto_e_objeto_curto():
         "até 90 dias", "91 a 180 dias", "91 a 180 dias", "181 a 365 dias", "181 a 365 dias", "mais de 365 dias"]
 
 
-def test_sem_fornecedor_cnpj_nem_empenhado_na_saida():
-    r = C.montar(HOJE, ler=lambda ug: [reg("3/2025", "2027-12-31")])
+def test_fornecedor_sim_empenhado_nunca():
+    # regra dos painéis (BaApLog desde 02/12/2026): fornecedor e CNPJ como vêm, CPF mascarado; empenhado nunca sai
+    r = C.montar(HOJE, ler=lambda ug: [reg("3/2025", "2027-12-31")], ler_resp=lambda i: [])
+    chaves = {k for x in r["por_omds"] for c in x["contratos"] for k in c}
+    assert {"fornecedor", "documento"} <= chaves
+    assert not chaves & {"cnpj", "empenhado", "empenhado_ano", "links"}
+
+
+def test_sem_fornecedor_cnpj_nem_empenhado_se_o_config_desliga(sem_favorecido):
+    r = C.montar(HOJE, ler=lambda ug: [reg("3/2025", "2027-12-31")], ler_resp=lambda i: [])
     s = json.dumps(r, ensure_ascii=False)
     assert "EMPRESA FICTICIA" not in s and "0001-00" not in s
     chaves = {k for x in r["por_omds"] for c in x["contratos"] for k in c}
-    assert not chaves & {"fornecedor", "cnpj", "empenhado", "empenhado_ano", "links"}
+    assert not chaves & {"fornecedor", "cnpj", "documento", "empenhado", "empenhado_ano", "links"}
 
 
 def test_api_fora_numa_omds_vira_ressalva():

@@ -24,7 +24,6 @@
   "assinaturas_tg": {"prefixo_assunto": "PAINEL-DF-CONF-", "pasta_drive": "PONTE_TG_SEM_PESSOA_DF"}, "dados_pessoais": {"favorecido": true, "cpf": "mascarado"},
   "textos": {
     "titulo_pagina": "Painel GOF-DF",
-    "eyebrow": "DF · 3 UG executoras · UG 160 e 167",
     "titulo": "Encerramento do exercício de 2026",
     "b1_marco": "Marco de empenho da Tabela 2 da Diretriz 26-27 a conferir para a DF (exemplo)."
   }

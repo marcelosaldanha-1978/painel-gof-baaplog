@@ -51,6 +51,8 @@ flowchart TB
 
 **Onde o favorecido morre:** no Apps Script, dentro da conta Google do usuário, antes de gravar no Drive privado: a assinatura de emissão perde as colunas de favorecido (nome e CPF/CNPJ). As demais (informação complementar e crédito) não têm coluna de favorecido, mas levam **texto livre de NE e de NC**, que pode citar pessoas: esse texto fica só no Drive privado, o motor o usa apenas para o vínculo e para o prazo da NC, e ele nunca entra na saída, em artefato ou em log.
 
+> **02/12/2026 (padrão do `painel-gof-df`):** o config passa a liberar o favorecido (`dados_pessoais.favorecido: true`; CPF de pessoa física sempre mascarado), por decisão do usuário. O motor aceita os arquivos da ponte padrão (`<dia>_favorecido_por_ne.tsv`, `<dia>_rpnp_info.tsv`) e funciona sem eles; enquanto o `v2PonteTG` cortar, nada de pessoa chega. A troca da ponte é passo à parte.
+
 > **Ponto de atenção:** o corte é por posição de coluna. Se o Tesouro Gerencial mudar o layout da assinatura de emissão, o favorecido pode passar ao Drive privado (não ao GitHub, que continua protegido pelo verificador). Revisar `PonteTG.gs` a cada mudança de layout.
 >
 > **v2.4 (bloco `rp_por_ano`):** a assinatura «RPNP por NE» também traz o favorecido. Para ela, o acréscimo da ponte corta **pelo nome do cabeçalho** («Favorecido», «CPF», «CNPJ»), não pela posição, e não grava nada se não achar o cabeçalho das contas. O motor (`gof_rp_por_ano.py`, portão P-RP-4) recusa o arquivo se a coluna ainda estiver lá. A saída é só agregada por UG, OMDS e ano, sem NE.

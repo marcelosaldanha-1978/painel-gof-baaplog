@@ -348,23 +348,5 @@
  "posicao_siafi": "TG, assinaturas entregues em 02/12 (dados até 01/12)",
  "fonte": "TG, assinaturas «Execução Crédito e RPNP por UG», «Crédito por NC» e «Crédito por NC movimento 2026», pela ponte P-041",
  "regra_vencido": "vencido = saldo da célula coberto por NC de outra UG com prazo escrito anterior a 02/12; NC de «empenho imediato» conta como vencida; piso e teto porque o TG não dá saldo por NC; ajuste de ND da própria UG não é rastreado à NC de origem (piso conservador)",
- "atualizacao": "diária (assinaturas do TG, ponte P-041)",
- "referencia_1rm": {
-  "indices": [
-   {
-    "nome": "Ba Ap Log (6 OMDS)",
-    "indice": 92.13,
-    "destaque": true
-   },
-   {
-    "nome": "1ª RM",
-    "indice": 95.72
-   },
-   {
-    "nome": "12 RM",
-    "indice": 89.73
-   }
-  ],
-  "nota": "Índice = (liquidado + cancelado) / inscrito, critério do 1º CGCFEx. Planilha «RPNP por Região Militar» recebida do Cmt em 12/11: movimento até 09/11, só a ação 212B e com filtro de PI (subsistência à vista; água, esgoto e energia ocultos). As 51 linhas das 6 OMDS conferem ao centavo com o TG. Pendências do recorte: DC Mun (PASA, R$ 99.944,50) e 1º D Sup."
- }
+ "atualizacao": "diária (assinaturas do TG, ponte P-041)"
 }

@@ -29,7 +29,8 @@ v0.3 (PLANO v2.4, LOG-141): repositorio proprio `painel-gof-baaplog` (D8). Faixa
 Pendencias do coordenador com a data da ultima edicao (D20): o JSON e {"editado_em": "AAAA-MM-DD", "itens": [...]};
 a lista nua continua aceita (data desconhecida, marcada).
 
-Dado pessoal: nenhum. Contatos da planilha (colunas AF a AI), favorecido e texto da NE NAO entram no dados.json.
+Dado pessoal: contatos da planilha (colunas AF a AI) NAO entram no dados.json. Favorecido e objeto da NE so nas listas por
+NE e com o config liberando (`dados_pessoais`; regra dos paineis desde 02/12/2026, padrao do painel-gof-df), CPF mascarado.
 Uso:
   python gof_painel.py --execucao "<pasta>/TG_2026-11-06_PILOTO_*/*CSV_completo_ATRIBUTOS_NE_06nov2026.csv" \
       --data-execucao 2026-11-06 --carteira carteira.csv --kpis kpis.json --atas atas.json \
@@ -42,7 +43,9 @@ import glob
 import hashlib
 import html
 import json
+import os
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -51,6 +54,7 @@ import gcalc_transparencia as tr  # noqa: E402
 import gof_avisos  # noqa: E402
 import gof_config as cfg  # noqa: E402
 import gof_estado_tela  # noqa: E402
+import gof_rp_por_ano  # noqa: E402
 from vinculo_siasg import VERSAO_REGRA as VERSAO_VINCULO_SIASG  # noqa: E402
 
 VERSAO_MOTOR = "0.4"
@@ -395,6 +399,133 @@ def base_do_extrato(extrato):
     return "liquido" if extrato.get("versao") == 2 and extrato.get("base") == "liquido_6229201" else "emissao"
 
 
+# ------------------------------------------------------------------ apresentação (pedido do usuário, 02/12/2026)
+TOL = 0.005
+
+
+def ne_curta(ne):
+    """160336000012026NE000193 -> 160336…NE000193 (UG e o número da NE; o meio é o ano e a gestão)."""
+    ne = str(ne or "")
+    return "%s…%s" % (ne[:6], ne[-8:]) if len(ne) > 14 else ne
+
+
+def concentracao(liq, limiar=None):
+    """Nota dos cartões «Liquidado do empenhado» e «A liquidar há mais de 60 dias»: quando UMA NE responde por mais de
+    `limiar`% do empenhado (1º) ou do a liquidar há mais de 60 dias (2º), o cartão mostra o número sem ela.
+    1º: % liquidado sem a NE = (liquidado − liquidado da NE) ÷ (empenhado − empenhado da NE); empenhado da NE = a liquidar
+    + liquidado (contas 6229201xx). 2º: a liquidar há mais de 60 dias menos o a liquidar da NE.
+    Só olha `liquidacao.por_ne` (NE com saldo a liquidar). Sem caso, a chave vem None e a linha não aparece."""
+    limiar = cfg.limiar_concentracao() if limiar is None else float(limiar)
+    out = {"limiar_pct": limiar, "liquidado": None, "mais60": None}
+    L = (liq or {}).get("por_ne") or []
+    t = (liq or {}).get("total") or {}
+    if not L or not t:
+        return out
+
+    def base(x, valor, pct):
+        return {"ne": x["ne"], "ne_curta": ne_curta(x["ne"]), "omds": x.get("omds"), "ug": x.get("ug"),
+                "contrato": x.get("contrato"), "valor": round(valor, 2), "pct_do_total": round(pct, 2)}
+
+    emp = t.get("empenhado") or 0.0
+    if emp > TOL:
+        x = max(L, key=lambda r: ((r.get("a_liquidar") or 0) + (r.get("liquidado") or 0), r["ne"]))
+        e_ne = (x.get("a_liquidar") or 0) + (x.get("liquidado") or 0)
+        resto = emp - e_ne
+        if 100 * e_ne / emp > limiar and resto > TOL:
+            d = base(x, e_ne, 100 * e_ne / emp)
+            d["pct_liquidado_sem"] = round(100 * ((t.get("liquidado") or 0) - (x.get("liquidado") or 0)) / resto, 2)
+            out["liquidado"] = d
+    m60 = t.get("mais60_valor") or 0.0
+    M = [r for r in L if (r.get("dias") or 0) > 60 and (r.get("a_liquidar") or 0) > TOL]
+    if m60 > TOL and M:
+        x = max(M, key=lambda r: (r["a_liquidar"], r["ne"]))
+        if 100 * x["a_liquidar"] / m60 > limiar:
+            d = base(x, x["a_liquidar"], 100 * x["a_liquidar"] / m60)
+            d["mais60_sem"] = round(m60 - x["a_liquidar"], 2)
+            d["mais60_ne_sem"] = max(0, (t.get("mais60_ne") or 0) - 1)
+            out["mais60"] = d
+    return out
+
+
+def enriquecer_por_ne(liq, extrato):
+    """Completa `liquidacao.por_ne` com a modalidade do extrato do TG quando a ponte ainda não a trouxe (dados de antes
+    de 02/12/2026). Não muda valor nenhum."""
+    if not liq or not liq.get("por_ne") or not extrato:
+        return liq
+    mod = {x["documento"]: x.get("modalidade") or "" for x in extrato.get("ne") or []}
+    for x in liq["por_ne"]:
+        if not x.get("modalidade") and mod.get(x["ne"]):
+            x["modalidade"] = mod[x["ne"]]
+    return liq
+
+
+# ------------------------------------------------------------------ rodapé «Fontes e método» (P-021, 02/12/2026)
+# rótulo legível de cada fonte do meta.fontes: o nome do arquivo sozinho («ultimo.json») repetia e não dizia o bloco
+ROTULO_FONTE = {"execucao_tg": "execução (B1, TG)", "execucao_portal": "execução (B1, Portal da Transparência, reserva)",
+                "liquidacao": "liquidação", "regua": "régua (crédito em tela e RPNP)", "rp_por_ano": "restos a pagar por ano",
+                "contratos": "contratos", "vedados_rpnp": "aviso 8 (diárias, ajuda de custo e suprimento)",
+                # fontes só da BaApLog (carteira GCALC): dados.json, fora do desenho da página
+                "carteira": "carteira de licitações (planilha GCALC)", "kpis_painel": "KPI do painel GCALC",
+                "atas": "atas vigentes (PNCP)", "fichas_pncp": "fichas PNCP da carteira GCALC"}
+
+
+def caminho_legivel(caminho):
+    """Caminho da fonte relativo à raiz do repositório (dados/execucao/ultimo.json); fora dela, o caminho dado."""
+    p = Path(caminho)
+    try:
+        return p.resolve().relative_to(cfg.RAIZ).as_posix()
+    except ValueError:
+        return p.as_posix()
+
+
+def fonte(nome, caminho, data_dado, bloco=None, **extra):
+    """Entrada de meta.fontes: bloco (nome e rótulo), caminho legível, arquivo, sha256 e data do dado."""
+    d = {"nome": nome, "bloco": bloco or ROTULO_FONTE.get(nome, nome), "caminho": caminho_legivel(caminho),
+         "arquivo": Path(caminho).name, "sha256": sha256(caminho), "data_dado": data_dado}
+    d.update(extra)
+    return d
+
+
+def versao_codigo():
+    """Commit do código que montou a página: GITHUB_SHA na montagem; fora dela, `git rev-parse`. Sem nenhum: None
+    (o portão do rodapé reprova: a versão nunca é um texto parado)."""
+    sha = (os.environ.get("GITHUB_SHA") or "").strip()
+    if not re.fullmatch(r"[0-9a-f]{7,40}", sha):
+        try:
+            sha = subprocess.run(["git", "rev-parse", "HEAD"], cwd=cfg.RAIZ, capture_output=True, text=True,
+                                 timeout=10, check=True).stdout.strip()
+        except (OSError, subprocess.SubprocessError):
+            sha = ""
+    return sha[:12] if re.fullmatch(r"[0-9a-f]{7,40}", sha) else None
+
+
+def fonte_liquidacao(c=None):
+    """Fonte do bloco de liquidação com os nomes do config da OM (assinatura e ponte), nunca os do painel-mãe."""
+    nome, ponte = cfg.nome_assinatura("execucao_por_ne", c), cfg.nome_ponte(c)
+    return "TG, assinatura %s (contas 6229201xx), pela %s" % (
+        "«%s»" % nome if nome else "de emissão × execução por NE", "«%s»" % ponte if ponte else "ponte do TG")
+
+
+def rodape(dados, c=None):
+    """Texto do rodapé, gerado dos dados e do config; o navegador só desenha. Conferido por verificar_rodape.py."""
+    m = dados["meta"]
+    linhas = []
+    g, lq = dados.get("regua"), dados.get("liquidacao")
+    if g:
+        rv = g.get("regra_vencido") or ""
+        t = "Crédito em tela e RPNP: %s. %s." % (g.get("posicao_siafi") or "", rv[:1].upper() + rv[1:])
+        if g.get("regra_estado"):
+            t += " Etiqueta pela Portaria: %s." % g["regra_estado"]
+        linhas.append(t)
+    if lq:
+        linhas.append("Empenho e liquidação: %s; %s." % (lq.get("fonte") or "", lq.get("regra") or ""))
+    commit = m.get("commit")
+    return {"dado_pessoal": cfg.frase_dado_pessoal(c),
+            "fontes": [{k: f.get(k) for k in ("nome", "bloco", "caminho", "data_dado", "sha256")} for f in m.get("fontes") or []],
+            "linhas": linhas,
+            "versao": "Motor v%s · código %s" % (m.get("versao_motor"), commit or "sem commit")}
+
+
 # ------------------------------------------------------------------ montagem e HTML
 def montar(regs, data_execucao, processos, kpis, atas, fichas, pendencias, hoje, fontes, vinculos=None, conferencia=None,
            base="emissao", regra=None, gcalc=True):
@@ -418,9 +549,6 @@ def montar(regs, data_execucao, processos, kpis, atas, fichas, pendencias, hoje,
     return dados
 
 
-BLOCOS_V24 = ("rp_por_ano", "contratos")
-
-
 def json_canonico(dados):
     return json.dumps(dados, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
 
@@ -428,15 +556,15 @@ def json_canonico(dados):
 def render_html(dados):
     corpo = json_canonico(dados)
     h = hashlib.sha256(corpo.encode("utf-8")).hexdigest()
-    seguro = corpo.replace("</", "<\\/")  # nunca fechar o <script> por acidente
     # brasões das OM (config/brasoes_<om>.json: PNG 128 px em data URI); bloco próprio, fora do hash dos dados
     pb = cfg.brasoes_caminho()
     brasoes = pb.read_text(encoding="utf-8").replace("</", "<\\/") if pb and pb.exists() else "{}"
     ref = cfg.referencia_regional() or {}
     cal = cfg.calendario()
-    # textos e tabelas da OM injetados no modelo (antes fixos no HTML); grafia idêntica à da v2.1
+    # textos e tabelas da OM injetados no modelo (config/om.json e calendário)
     trocas = {"__NOME_JS__": cfg.js_objeto(cfg.rotulo_por_chave()), "__ORDEM_JS__": cfg.js_lista(cfg.ordem_rotulos()),
-              "__UGNOME_JS__": cfg.js_objeto(cfg.ug_nome()), "__EYEBROW__": html.escape(cfg.texto("eyebrow"), quote=False),
+              "__UGNOME_JS__": cfg.js_objeto(cfg.ug_nome()), "__EYEBROW__": html.escape(cfg.eyebrow(), quote=False),
+              "__EXTRAS_JS__": cfg.js_objeto(cfg.brasoes_extras()),
               "__TITULO_H1__": html.escape(cfg.texto("titulo"), quote=False),
               "__NORMA_CURTA__": html.escape(cal.get("diploma_curto", ""), quote=False),
               "__NORMA_RODAPE__": html.escape(cal.get("diploma_rodape", ""), quote=False),
@@ -444,18 +572,15 @@ def render_html(dados):
     modelo = Path(__file__).with_name("gof_painel_modelo.html").read_text(encoding="utf-8")
     for k, v in trocas.items():
         modelo = modelo.replace(k, v)
-    if any(k in dados for k in BLOCOS_V24) or (dados.get("liquidacao") or {}).get("por_ne") is not None:
-        # v2.4: sem bloco ligado nem favorecido, o modelo sai intacto (ouro da OM de origem)
-        js = Path(__file__).with_name("gof_painel_v24.js").read_text(encoding="utf-8")
-        fim = modelo.rindex("})();\n</script>")
-        modelo = modelo[:fim] + js + modelo[fim:]
-        # texto livre dos blocos novos (objeto de contrato) não pode casar com marcador nem abrir tag: os dados entram
-        # por último, numa passada só, com «<» escapado no JSON (só neste caminho; a saída da BaApLog não muda)
-        modelo = (modelo.replace("__BRASOES__", brasoes).replace("__HASH__", h)
-                  .replace("__TITULO__", html.escape(cfg.texto("titulo_pagina"))))
-        return modelo.replace("__DADOS__", corpo.replace("<", "\\u003c"))
-    return (modelo.replace("__DADOS__", seguro).replace("__BRASOES__", brasoes).replace("__HASH__", h)
-            .replace("__TITULO__", html.escape(cfg.texto("titulo_pagina"))))
+    # blocos do encerramento (restos a pagar por ano, contratos, liquidação por NE): JS próprio, antes do fim do script
+    js = Path(__file__).with_name("gof_painel_v24.js").read_text(encoding="utf-8")
+    fim = modelo.rindex("})();\n</script>")
+    modelo = modelo[:fim] + js + modelo[fim:]
+    # texto livre (objeto de contrato, favorecido) não pode casar com marcador nem abrir tag: os dados entram por último,
+    # numa passada só, com «<» escapado no JSON
+    modelo = (modelo.replace("__BRASOES__", brasoes).replace("__HASH__", h)
+              .replace("__TITULO__", html.escape(cfg.texto("titulo_pagina"))))
+    return modelo.replace("__DADOS__", corpo.replace("<", "\\u003c"))
 
 
 def ler_carteira_json(caminho):
@@ -525,14 +650,14 @@ def main(argv=None):
             print("extrato sem pessoa: %d NE -> %s" % (len(ext["ne"]), o.so_extrato))
             return 0
         vinculos, data_exec = None, o.data_execucao
-        f_exec = [{"nome": "execucao_tg", "arquivo": Path(c).name, "sha256": sha256(c), "data_dado": data_exec} for c in csvs]
+        f_exec = [fonte("execucao_tg", c, data_exec, bloco="execução (B1, TG) · %s" % Path(c).name) for c in csvs]
+        ext = None
     else:
         ext = json.load(open(o.extrato, encoding="utf-8"))
         regs, vinculos = ler_extrato(ext)
         data_exec = ext["data_execucao"]
         base, regra = base_do_extrato(ext), ext.get("regra_vinculo")
-        f_exec = [{"nome": "execucao_tg", "arquivo": Path(o.extrato).name, "sha256": sha256(o.extrato), "data_dado": data_exec,
-                   "nota": "extrato sem pessoa; vínculo v%s" % ext.get("regra_vinculo")}]
+        f_exec = [fonte("execucao_tg", o.extrato, data_exec, nota="extrato sem pessoa; vínculo v%s" % ext.get("regra_vinculo"))]
     # D17 revista: o Portal so substitui o TG parado ha mais de DIAS_UTEIS_FRESCO dias uteis E mais atual que ele
     if o.extrato_portal and Path(o.extrato_portal).exists():
         ext_p = json.load(open(o.extrato_portal, encoding="utf-8"))
@@ -542,8 +667,8 @@ def main(argv=None):
             regs, vinculos = ler_extrato(ext_p)
             fonte_b1, data_exec, base, regra = "portal", data_portal, "portal", ext_p.get("regra_vinculo")
             motivo_b1 = "TG parado ha %d dias uteis e Portal mais atual (%s > %s)" % (idade_tg, data_portal, ext["data_execucao"])
-            f_exec = [{"nome": "execucao_portal", "arquivo": Path(o.extrato_portal).name, "sha256": sha256(o.extrato_portal),
-                       "data_dado": data_exec, "nota": "RESERVA (D17): Portal da Transparencia, lacunas e atraso de ~7 dias; extrato sem pessoa"}]
+            f_exec = [fonte("execucao_portal", o.extrato_portal, data_exec,
+                            nota="RESERVA (D17): Portal da Transparencia, lacunas e atraso de ~7 dias; extrato sem pessoa")]
         else:
             motivo_b1 = "TG fresco (%d dias uteis)" % idade_tg if idade_tg <= DIAS_UTEIS_FRESCO else "TG parado, mas Portal nao e mais atual (%s <= %s)" % (data_portal, data_exec)
     for k in (("carteira", "kpis", "atas", "pendencias", "saida") if gcalc else ("saida",)):
@@ -559,11 +684,10 @@ def main(argv=None):
         atas_j = json.load(open(pa, encoding="utf-8"))
         pend = json.load(open(o.pendencias, encoding="utf-8"))
         fontes = (f_exec
-                  + [{"nome": "carteira", "arquivo": Path(o.carteira).name, "sha256": sha256(o.carteira),
-                      "data_dado": o.data_carteira or hoje.isoformat()},
-                     {"nome": "kpis_painel", "arquivo": Path(o.kpis).name, "sha256": sha256(o.kpis), "data_dado": kpis.get("lido_em")},
-                     {"nome": "atas", "arquivo": pa.name, "sha256": sha256(pa), "data_dado": atas_j.get("coletado_em")},
-                     {"nome": "fichas_pncp", "arquivo": Path(o.fichas).name, "sha256": sha256(o.fichas), "data_dado": data_fichas}])
+                  + [fonte("carteira", o.carteira, o.data_carteira or hoje.isoformat()),
+                     fonte("kpis_painel", o.kpis, kpis.get("lido_em")),
+                     fonte("atas", pa, atas_j.get("coletado_em")),
+                     fonte("fichas_pncp", o.fichas, data_fichas)])
     else:  # OM sem carteira GCALC (config): B3 e B4 desligados
         processos, kpis, atas_j, pend, fontes = [], {}, {"atas": []}, [], list(f_exec)
     conf = json.load(open(o.conferencia, encoding="utf-8")) if o.conferencia and Path(o.conferencia).exists() else None
@@ -586,8 +710,11 @@ def main(argv=None):
             gof_estado_tela.aplicar(dados[chave], hoje, MARCOS_ENCERRAMENTO,
                                     cfg.carregar().get("prorrogacoes_tela") or [])
         if dados[chave]:
-            dados["meta"]["fontes"].append({"nome": chave, "arquivo": Path(caminho).name, "sha256": sha256(caminho),
-                                            "data_dado": dados[chave].get("data_dado")})
+            dados["meta"]["fontes"].append(fonte(chave, caminho, dados[chave].get("data_dado")))
+            if chave == "liquidacao":  # nome da assinatura e da ponte do config da OM (P-021 da DF)
+                dados[chave]["fonte"] = fonte_liquidacao()
+    enriquecer_por_ne(dados.get("liquidacao"), ext)
+    dados["concentracao"] = concentracao(dados.get("liquidacao"))
     # v2.4: blocos opcionais; a chave só entra no dados.json com o bloco ligado (OM sem o bloco: saída idêntica à v2.3)
     for bloco, caminho, data_campo, ressalva in (
             ("rp_por_ano", o.rp_por_ano, "data_dado",
@@ -602,9 +729,10 @@ def main(argv=None):
         except (OSError, ValueError):
             lido = None  # arquivo ilegível: o bloco sai com ressalva e a página publica
         if isinstance(lido, dict):
+            if bloco == "rp_por_ano" and not lido.get("ausente"):  # mesmos anos e as duas UG em toda OMDS (02/12/2026)
+                lido = gof_rp_por_ano.completar_anos(lido, cfg.rp_ano_inicial())
             dados[bloco] = lido
-            dados["meta"]["fontes"].append({"nome": bloco, "arquivo": Path(caminho).name, "sha256": sha256(caminho),
-                                            "data_dado": lido.get(data_campo)})
+            dados["meta"]["fontes"].append(fonte(bloco, caminho, lido.get(data_campo)))
         else:
             dados[bloco] = {"ausente": True, "ressalva": ressalva}
     # avisos do encerramento por OMDS e UG, recalculados a cada montagem (função da DF de 26/11/2026, trazida em 01/12)
@@ -613,12 +741,13 @@ def main(argv=None):
     if cfg.bloco_ligado("vedados_rpnp") and o.vedados and Path(o.vedados).exists():
         try:
             ved = json.load(open(o.vedados, encoding="utf-8"))
-            dados["meta"]["fontes"].append({"nome": "vedados_rpnp", "arquivo": Path(o.vedados).name,
-                                            "sha256": sha256(o.vedados), "data_dado": ved.get("data_dado")})
+            dados["meta"]["fontes"].append(fonte("vedados_rpnp", o.vedados, ved.get("data_dado")))
         except (OSError, ValueError):
             ved = None  # ilegível: o aviso 8 não sai e a página publica
     dados["avisos"] = gof_avisos.montar(hoje, cfg.exercicio(), dados.get("regua"), dados.get("liquidacao"), rp_ok,
                                         cfg.calendario(), gof_estado_tela.data_recolhimento(MARCOS_ENCERRAMENTO), ved)
+    dados["meta"]["commit"] = versao_codigo()
+    dados["meta"]["rodape"] = rodape(dados)
     s = Path(o.saida)
     s.mkdir(parents=True, exist_ok=True)
     (s / "dados.json").write_text(json.dumps(dados, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -42,3 +42,15 @@ def pytest_collection_modifyitems(config, items):
     for item in items:
         if "dados_baaplog" in item.keywords:
             item.add_marker(pula)
+
+
+@pytest.fixture
+def sem_favorecido(tmp_path, monkeypatch):
+    """O config de referência com o favorecido desligado (padrão do painel-gof-df): prova que o motor corta pessoa
+    quando o config não libera."""
+    om = json.loads(CONFIG_REFERENCIA.read_text(encoding="utf-8"))
+    om["dados_pessoais"] = {"favorecido": False, "cpf": "mascarado"}
+    p = tmp_path / "om_sem_favorecido.json"  # calendário, metas e brasões resolvem pela pasta config/
+    p.write_text(json.dumps(om, ensure_ascii=False), encoding="utf-8")
+    monkeypatch.setenv("GOF_CONFIG", str(p))
+    return p

@@ -14,11 +14,6 @@ def rp(aliq=400.0):
     return {"data_dado": "2026-11-23", "por_ug": ug, "por_omds": om, "alertas": []}
 
 
-def test_sem_bloco_o_modelo_sai_intacto():
-    h = gp.render_html({"meta": {}})
-    assert "rpano" not in h and "Contratos vigentes" not in h
-
-
 def test_com_bloco_a_pagina_ganha_as_secoes():
     h = gp.render_html({"meta": {}, "rp_por_ano": {"ausente": True, "ressalva": "x"}})
     assert 'sec("rpano"' in h and h.rstrip().endswith("</html>")
@@ -36,14 +31,28 @@ def test_recalculo_v24_confere_e_acusa():
     assert any("inscrito" in f for f in ri.conferir_v24(D2))
 
 
-def test_recalculo_v24_contratos_sem_fornecedor():
-    c = {"numero": "1/2025", "objeto": "X", "vigencia_fim": "2027-01-01", "dias_para_vencer": 38, "valor_global_teto": 10.0}
+def _contrato(objeto="X"):
+    c = {"numero": "1/2025", "objeto": objeto, "vigencia_fim": "2027-01-01", "dias_para_vencer": 38, "valor_global_teto": 10.0}
     o = {"omds": "ECT", "indisponivel": False, "contratos": [c], "quantidade": 1, "teto_total": 10.0,
          "vencem_90": 1, "vencem_180": 1, "vencem_365": 1}
-    assert ri.conferir_v24({"contratos": {"por_omds": [o]}}) == []
-    c["fornecedor"] = "EMPRESA FICTICIA"
-    assert ri.conferir_v24({"contratos": {"por_omds": [o]}})
+    return c, {"contratos": {"por_omds": [o]}}
+
+
+def test_recalculo_v24_contratos_com_fornecedor():
+    c, d = _contrato()
+    assert ri.conferir_v24(d) == []
+    c.update(fornecedor="EMPRESA FICTICIA LTDA", documento="00.000.000/0001-00")
+    assert ri.conferir_v24(d) == []  # desde 02/12/2026 o config da BaApLog libera fornecedor e CNPJ (regra dos painéis)
+    c["empenhado"] = 1.0
+    assert any("campo vetado" in f for f in ri.conferir_v24(d))  # empenhado nunca sai
     assert ri.conferir_v24({"contratos": {"ausente": True}}) == []
+
+
+def test_recalculo_v24_contratos_sem_fornecedor_se_o_config_desliga(sem_favorecido):
+    c, d = _contrato()
+    assert ri.conferir_v24(d) == []
+    c["fornecedor"] = "EMPRESA FICTICIA"
+    assert any("campo vetado" in f for f in ri.conferir_v24(d))
 
 
 # ---- auditoria independente de 24/11 (itens 9 e 12)
@@ -58,9 +67,13 @@ def test_texto_de_bloco_nao_casa_com_marcador_nem_abre_tag():
     assert json.loads(m.group(1)) == dados and "<!--<script" not in m.group(1)
 
 
-def test_recalculo_v24_acusa_documento_no_objeto():
-    c = {"numero": "1/2025", "objeto": "CNPJ 00.000.000/0001-91", "vigencia_fim": "2027-01-01", "dias_para_vencer": 38,
-         "valor_global_teto": 10.0}
-    o = {"omds": "ECT", "indisponivel": False, "contratos": [c], "quantidade": 1, "teto_total": 10.0,
-         "vencem_90": 1, "vencem_180": 1, "vencem_365": 1}
-    assert any("CPF/CNPJ" in f for f in ri.conferir_v24({"contratos": {"por_omds": [o]}}))
+def test_recalculo_v24_acusa_cpf_inteiro_no_objeto():
+    _, d = _contrato("SERVICO DE 123.456.789-01")
+    assert any("CPF/CNPJ" in f for f in ri.conferir_v24(d))  # com o favorecido liberado: CPF inteiro reprova, CNPJ passa
+    _, d = _contrato("CNPJ 00.000.000/0001-91")
+    assert ri.conferir_v24(d) == []
+
+
+def test_recalculo_v24_acusa_cnpj_no_objeto_se_o_config_desliga(sem_favorecido):
+    _, d = _contrato("CNPJ 00.000.000/0001-91")
+    assert any("CPF/CNPJ" in f for f in ri.conferir_v24(d))

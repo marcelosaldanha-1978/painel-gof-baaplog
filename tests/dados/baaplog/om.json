@@ -19,15 +19,17 @@
   ],
   "ugs_alvo_extras": ["160253", "160290", "160317", "160501", "785340", "160311", "160315", "160279", "930147",
                       "160327", "160123", "160236", "765703", "160468"],
-  "referencia_regional": {"rotulo": "1ª RM", "resumo": "1ª RM (planilha de 10/11)", "fonte": "planilha da 1ª RM de 10/11/2026",
-                          "data": "2026-11-10"},
+  "referencia_regional": null,
+  "rp_ano_inicial": 2023,
+  "concentracao_limiar_pct": 40,
   "blocos": {"carteira_gcalc": true, "pncp_atas": true, "capacidade": true, "dispensa": true, "rp_por_ano": true, "contratos": true, "contratos_responsaveis": true, "vedados_rpnp": true},
   "janelas": {"execucao_desde": "2026-04-01", "portal_desde": "2026-09-28",
               "contratacoes": [["2025-09-01", "2025-12-31"], ["2026-01-01", "2026-06-30"], ["2026-07-01", null]]},
-  "assinaturas_tg": {"prefixo_assunto": "GOF-BaApLog-CONF-"},
+  "assinaturas_tg": {"prefixo_assunto": "GOF-BaApLog-CONF-", "ponte": "ponte do TG da BaApLog",
+                     "relatorios": {"execucao_por_ne": "Emissao 5229 x execucao 6229 por NE 2026"}},
+  "dados_pessoais": {"favorecido": true, "cpf": "mascarado"},
   "textos": {
     "titulo_pagina": "Painel GOF-BaApLog",
-    "eyebrow": "BaApLog · 6 OMDS · UG 160 e 167",
     "titulo": "Encerramento do exercício de 2026",
     "b1_marco": "O marco de empenho de 100% (OUT) da Tabela 2 venceu em 31/10/2026. O percentual sobre o crédito recebido só entra depois da P-034 (conferência do crédito por UG)."
   }
