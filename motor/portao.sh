@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# portao.sh <pasta_saida> [hoje] — monta o painel com os dados versionados e roda os portoes 3, 4 e 5 (PLANO v2.4, D12).
+# portao.sh <pasta_saida> [hoje] — monta o painel com os dados versionados e roda os portoes 0, 3, 4 e 5 e o do rodape (PLANO v2.4, D12).
 # Usado pelo CI (prova) e pela montagem diaria (antes de publicar). Sai com erro em qualquer portao reprovado.
 # Se existir dados/portal/extrato_portal.json, passa-o ao motor como reserva do B1 (D17); o recalculo confere contra a
 # fonte que o motor declarou em meta.fonte_b1.
@@ -45,3 +45,5 @@ echo "fonte do B1: $FONTE ($EXTRATO)"
 python motor/recalculo_independente.py --dados "$SAIDA/dados.json" --extrato "$EXTRATO" \
   "${RECALC_GCALC[@]}" --hoje "$HOJE"
 python motor/verificar_saida.py --saida "$SAIDA"
+# rodapé «Fontes e método» gerado dos dados: bloco, data e sha256 de cada fonte, versão do código, nomes do config (P-021 da DF)
+python motor/verificar_rodape.py --saida "$SAIDA"

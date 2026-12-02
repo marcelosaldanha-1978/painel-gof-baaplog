@@ -70,8 +70,9 @@ def test_montar_com_ler_resp_e_sem_favorecido_nao_le():
     assert lidos and c["responsaveis"][0]["papel"] == "Gestor" and c["alertas_resp"] == ["Sem fiscal ativo"]
 
 
-def test_baaplog_le_responsaveis_sem_liberar_fornecedor():
-    """BaApLog (01/12/2026): gestor e fiscais por nome, sem o favorecido liberado; fornecedor e CNPJ seguem fora."""
+def test_baaplog_le_responsaveis_sem_liberar_fornecedor(sem_favorecido):
+    """Bloco contratos_responsaveis (BaApLog, 01/12/2026): gestor e fiscais por nome mesmo com o favorecido desligado;
+    fornecedor e CNPJ seguem fora."""
     def ler(ug):
         return [{"id": 7, "numero": "1/2026", "receita_despesa": "Despesa", "vigencia_fim": "2027-01-31",
                  "valor_global": "1.000,00", "objeto": "SERVICO", "fornecedor": {"nome": "EMPRESA", "cnpj_cpf_idgener": "00.000.000/0001-00"}}]

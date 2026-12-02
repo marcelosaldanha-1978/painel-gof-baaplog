@@ -101,13 +101,16 @@ def carregar_favorecidos(arquivos, entrega, tok):
 
 
 OMDS_ROTULO = cfg.rotulo_por_chave()  # config/om.json
+UG_OMDS = cfg.ug_para_chave_160_depois_167()  # UG 160 e 167 -> OMDS
 
 
-def liquidacao(em, data_exec, favorecidos=None):
+def liquidacao(em, data_exec, favorecidos=None, info=None):
     """Liquidação por OMDS (Portaria 399-SEF, item 6.d; evento 27: liquidar até 29/12) a partir das contas 6229201xx.
     Com `favorecidos` (só na OM cujo config libera), publica também `por_ne`: cada NE com saldo a liquidar e o favorecido.
     a liquidar = 622920101 (a liquidar) + 622920102 (em liquidação); liquidado = 622920103 + 622920104 (pago);
-    idade = dias corridos da emissão até a data dos dados. Sem pessoa: só totais por OMDS."""
+    idade = dias corridos da emissão até a data dos dados. Sem pessoa: só totais por OMDS.
+    Com `info` (ler_info, 02/12/2026), cada NE de `por_ne` traz também o objeto (texto da NE, CPF mascarado), a chave
+    SIASG e a modalidade — o detalhe que abre no toque na página."""
     ref = dt.date.fromisoformat(data_exec)
     base = {"empenhado": 0.0, "liquidado": 0.0, "a_liquidar": 0.0, "ne_com_saldo": 0, "mais60_valor": 0.0, "mais60_ne": 0,
             "mais90_valor": 0.0, "mais90_ne": 0, "mais60_sem_nenhuma_liq_valor": 0.0, "mais60_sem_nenhuma_liq_ne": 0}
@@ -115,7 +118,7 @@ def liquidacao(em, data_exec, favorecidos=None):
     por_ug = {}
     por_ne = []
     for v in em.values():
-        o = OMDS_ROTULO.get(tr.UGS.get(v["ug"], ""))
+        o = OMDS_ROTULO.get(UG_OMDS.get(v["ug"], ""))
         if not o:
             continue
         aliq, liqd = round(v["c101"] + v["c102"], 2), round(v["c103"] + v["c104"], 2)
@@ -128,6 +131,10 @@ def liquidacao(em, data_exec, favorecidos=None):
                 por_ne.append({"ne": v["ne"], "omds": o, "ug": v["ug"], "dia": v["dia"], "dias": dias,
                                "favorecido": f.get("favorecido", ""), "documento": f.get("documento", ""),
                                "a_liquidar": round(aliq, 2), "liquidado": round(liqd, 2)})
+                i = (info or {}).get(v["ne"])
+                if i:
+                    por_ne[-1].update({"objeto": cfg.mascarar_cpf_dv(i.get("desc") or ""), "chave": i.get("chave") or "",
+                                       "modalidade": (i.get("mod") or "") + (" · " + i["mod_nome"] if i.get("mod_nome") else "")})
         for r in (por[o], por_ug.setdefault(o, {}).setdefault(v["ug"], dict(base))):  # OMDS e a UG (160xxx/167xxx)
             r["empenhado"] += v["liq"]
             r["liquidado"] += liqd
@@ -161,10 +168,12 @@ def liquidacao(em, data_exec, favorecidos=None):
             r["por_ug"][ug] = ru
     total = {k: round(v, 2) if isinstance(v, float) else v for k, v in total.items()}
     total["pct_liquidado"] = round(100 * total["liquidado"] / total["empenhado"], 2) if total["empenhado"] else 0.0
-    r = {"data_dado": data_exec, "fonte": "TG, assinatura «Emissão 5229 x execução 6229 por NE 2026» (contas 6229201xx), pela ponte P-041",
+    nome, ponte = cfg.nome_assinatura("execucao_por_ne"), cfg.nome_ponte()  # do config da OM (P-021 da DF, 02/12/2026)
+    r = {"data_dado": data_exec, "fonte": "TG, assinatura %s (contas 6229201xx), pela %s" % (
+             "«%s»" % nome if nome else "de emissão × execução por NE", "«%s»" % ponte if ponte else "ponte do TG"),
          "regra": "a liquidar = 622920101 + 622920102; liquidado = 622920103 + 622920104; idade em dias corridos desde a emissão",
          "por_omds": por, "total": total}
-    if favorecidos is not None:  # só na OM que mostra favorecido; a saída da BaApLog não muda
+    if favorecidos is not None:  # só com o favorecido liberado no config (regra dos painéis desde 01/12/2026)
         r["por_ne"] = sorted(por_ne, key=lambda x: (-x["a_liquidar"], x["ne"]))
         sem = sum(1 for x in por_ne if not x["favorecido"])
         if sem:
@@ -180,9 +189,10 @@ def ler_info(texto):
             ne = r[5].strip()
             if ne in out:
                 raise ValueError("NE repetida na informação complementar: %s" % ne)
-            # «Item Informação» é texto livre com CPF de pessoa física: máscara ao ler (espelho do painel-gof-df, P-022 da DF)
-            out[ne] = {"mod": r[3].strip(), "chave": r[6].strip(), "desc": cfg.mascarar_cpf(r[7].strip()),
-                       "item23": num(r[8])}
+            # «Item Informação» é texto livre com CPF de pessoa física: segunda barreira, além da ponte (só CPF de DV
+            # válido; código de 11 dígitos fica como veio do TG — padrão do painel-gof-df, ponte v1.4)
+            out[ne] = {"mod": r[3].strip(), "mod_nome": r[4].strip(), "chave": r[6].strip(),
+                       "desc": cfg.mascarar_cpf_dv(r[7].strip()), "item23": num(r[8])}
     return out
 
 
@@ -275,7 +285,8 @@ def main(argv=None):
         favs, fonte_fav = None, None
         if cfg.dados_pessoais()["favorecido"]:
             favs, fonte_fav = carregar_favorecidos(arquivos, entrega, tok)
-        liq_omds = liquidacao(agregar_emissao(brutos["emissao_sem_pessoa"].decode("utf-8")), data_exec, favorecidos=favs)
+        liq_omds = liquidacao(agregar_emissao(brutos["emissao_sem_pessoa"].decode("utf-8")), data_exec, favorecidos=favs,
+                              info=ler_info(brutos["info_complementar"].decode("utf-8")))
         if fonte_fav is not None:
             liq_omds["fonte_favorecido"] = fonte_fav
         fichas = tr.ficha_de_pncp(json.load(open(o.fichas, encoding="utf-8"))) if o.fichas else []

@@ -1,5 +1,6 @@
 """Ordem do usuário de 24/11/2026 (PAINEL GOF DF, LOG-033): na DF, a página mostra para quem os recursos vão.
-Só o config da OM libera (dados_pessoais); a BaApLog continua sem favorecido. CPF mascarado salvo «completo»."""
+Só o config da OM libera (dados_pessoais); desde 02/12/2026 a BaApLog também mostra (regra dos painéis), e com o
+favorecido desligado nada de pessoa sai. CPF mascarado salvo «completo»."""
 import copy
 import datetime as dt
 import json
@@ -18,6 +19,8 @@ RAIZ = Path(__file__).resolve().parent.parent
 REF = cfg.carregar(RAIZ / "tests" / "dados" / "baaplog" / "om.json")
 DF = RAIZ / "config" / "exemplos" / "df" / "om.json"
 REF_P = RAIZ / "tests" / "dados" / "baaplog" / "om.json"
+SEM_FAV = copy.deepcopy(REF)
+SEM_FAV["dados_pessoais"] = {"favorecido": False, "cpf": "mascarado"}  # o mesmo config com o favorecido desligado
 
 
 def _df_cfg(tmp_path, dados_pessoais, prefixo=None):
@@ -50,8 +53,12 @@ def test_mascara_cpf_e_preserva_cnpj():
     assert cfg.mascarar_cpf("123.456.789-01", "completo") == "123.456.789-01"
 
 
-def test_padrao_sem_favorecido_e_df_com():
-    assert cfg.dados_pessoais(REF) == {"favorecido": False, "cpf": "mascarado"}
+def test_regra_sem_campo_mostra_favorecido_e_df_com():
+    sem_chave = {k: v for k, v in SEM_FAV.items() if k != "dados_pessoais"}
+    # a regra (decisão do usuário, 01/12/2026; BaApLog desde 02/12): sem o campo, os dados seguem como vêm do TG, CPF mascarado
+    assert cfg.dados_pessoais(sem_chave) == {"favorecido": True, "cpf": "mascarado"}
+    assert cfg.dados_pessoais(REF) == {"favorecido": True, "cpf": "mascarado"}
+    assert cfg.dados_pessoais(SEM_FAV) == {"favorecido": False, "cpf": "mascarado"}
     assert cfg.dados_pessoais(DF) == {"favorecido": True, "cpf": "mascarado"}
 
 
@@ -97,7 +104,7 @@ def test_rp_por_ano_detalhe_por_ne_com_favorecido():
 
 def test_rp_por_ano_sem_permissao_recusa_favorecido():
     with pytest.raises(ValueError, match="P-RP-4"):
-        R.calcular(_com_favorecido(), REGUA, "2026-11-23", config=REF)
+        R.calcular(_com_favorecido(), REGUA, "2026-11-23", config=SEM_FAV)
 
 
 def _saida(tmp_path, dados):
@@ -114,9 +121,14 @@ def _saida(tmp_path, dados):
 @pytest.mark.parametrize("config,doc,ok", [
     (DF, "***.456.789-**", True),          # DF: favorecido e CPF mascarado passam
     (DF, "123.456.789-01", False),         # DF: CPF inteiro reprova
-    (None, "***.456.789-**", False),       # referência: nem mascarado
+    (None, "***.456.789-**", True),        # referência (BaApLog, desde 02/12/2026): favorecido e CPF mascarado passam
+    ("sem", "***.456.789-**", False),      # favorecido desligado: nem mascarado
 ])
 def test_verificar_saida_segue_o_config(tmp_path, monkeypatch, config, doc, ok):
+    if config == "sem":
+        config = tmp_path / "om_sem.json"
+        config.write_text(json.dumps(dict(json.loads(REF_P.read_text(encoding="utf-8")),
+                                          dados_pessoais={"favorecido": False}), ensure_ascii=False), encoding="utf-8")
     if config:
         monkeypatch.setenv("GOF_CONFIG", str(config))
     dados = {"liquidacao": {"por_ne": [{"favorecido": "PESSOA FICTICIA", "documento": doc}]}}

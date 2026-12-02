@@ -27,7 +27,7 @@
 <td width="25%" align="center"><h3>⏳</h3><b>Quanto falta?</b><br><sub>Dias úteis até cada marco do Calendário da Portaria 399</sub></td>
 <td width="25%" align="center"><h3>💰</h3><b>O que está em tela?</b><br><sub>Crédito disponível por UG e o que já venceu o prazo da NC</sub></td>
 <td width="25%" align="center"><h3>🧾</h3><b>O que falta liquidar?</b><br><sub>Empenhado × liquidado e o empenhado há mais de 60 dias ainda não liquidado</sub></td>
-<td width="25%" align="center"><h3>📦</h3><b>E os restos a pagar?</b><br><sub>RPNP a liquidar e bloqueado, por UG; índice da BaApLog contra o da 1ª RM</sub></td>
+<td width="25%" align="center"><h3>📦</h3><b>E os restos a pagar?</b><br><sub>RPNP a liquidar e bloqueado, por UG e por ano de inscrição desde 2023</sub></td>
 </tr>
 </table>
 
@@ -227,7 +227,6 @@ mindmap
     Crédito em tela
       por UG e por NC
       vencido piso e teto
-      1ª RM recolhível
     Liquidação
       empenhado × liquidado
       a liquidar há +60 dias
@@ -265,7 +264,8 @@ mindmap
 - **Vínculo NE → pregão (regra v2.0, chave SIASG da NE):** SIASG (a chave aponta para pregão da carteira; é o que conta); SEM_CHAVE_CITA, AMBÍGUO, CITADO SEM ATA e ALERTA vão ao B4 «a verificar» e ficam fora das somas. A v1.2 (texto + favorecido) ficou só como conferência.
 - **Fonte do B1:** Tesouro Gerencial; o Portal da Transparência entra como reserva declarada quando o TG parar mais de 2 dias úteis e o Portal estiver mais atual. No Portal, `modalidade` é a de aplicação, não a de licitação.
 - **Idade do dado em dias úteis** (seg a sex, sem feriados), na faixa de cada bloco; o selo de data fica laranja com 3 a 5 dias úteis sem dado novo e vermelho acima de 5.
-- **Sem dado pessoal por construção;** o verificador barra CPF formatado ou mascarado e as chaves `favorecido`, `codigoFavorecido`, `observacao`, `contato`, `telefone`, `email` e `cpf`.
+- **Favorecido (regra dos painéis, decisão do usuário de 02/12/2026; padrão do `painel-gof-df`):** o config declara `dados_pessoais.favorecido: true` — os dados seguem como vêm do TG, só com o CPF de pessoa física mascarado (***.456.789-**). As listas «Empenhos a liquidar por favorecido» e «Restos a pagar a liquidar por NE e favorecido» abrem NE a NE no toque. **Até a troca da ponte** (o `v2PonteTG` ainda corta o favorecido), as listas saem sem o nome, e a página não quebra. O verificador barra CPF inteiro e a chave `favorecido` fora dos detalhes por NE e dos contratos.
+- **Padrão do `painel-gof-df` (02/12/2026):** linha acima do título calculada do config; brasões nos atalhos, no topo, no ícone da aba e no resumo; valores abreviados nos cartões e nota de concentração (uma NE acima de `concentracao_limiar_pct`); restos a pagar com os anos desde `rp_ano_inicial` e as duas UG de cada OMDS; rodapé «Fontes e método» gerado dos dados e conferido por `verificar_rodape.py`. A comparação com a 1ª RM saiu da página (decisão do usuário).
 
 </details>
 

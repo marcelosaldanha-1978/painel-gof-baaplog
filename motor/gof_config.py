@@ -72,14 +72,16 @@ _RE_HASH = re.compile(r"(?<![0-9a-fA-F])[0-9a-fA-F]{32,}(?![0-9a-fA-F])")
 
 
 def dados_pessoais(caminho=None):
-    """O que a OM mostra de favorecido (campo `dados_pessoais` do config). Sem o campo (BaApLog): nada, o corte
-    histórico. `favorecido`: nome e documento de quem recebe; `cpf`: «mascarado» (***.456.789-**, padrão do Portal da
+    """O que a OM mostra de favorecido (campo `dados_pessoais` do config). REGRA (decisão do usuário, 01/12/2026, LOG-110
+    do PAINEL GOF DF; na BaApLog desde 02/12/2026): os dados seguem como vêm do TG, só com o CPF mascarado — o painel é
+    ferramenta de gestão de quem o opera. Sem o campo, vale a regra (favorecido mostrado); `"favorecido": false` é exceção
+    declarada no config. `favorecido`: nome e documento de quem recebe; `cpf`: «mascarado» (***.456.789-**, padrão do Portal da
     Transparência) ou «completo» (só com a página fora da internet aberta; decisão do usuário, LOG-033 do PAINEL GOF DF)."""
     om = caminho if isinstance(caminho, dict) else carregar(caminho)
     d = om.get("dados_pessoais") or {}
     # «completo» não vale enquanto a página for pública (decisão do usuário, LOG-034 do PAINEL GOF DF): o verificar_config
     # o reprova e, por segurança, aqui ele vira «mascarado» — nada publica CPF inteiro.
-    return {"favorecido": bool(d.get("favorecido")), "cpf": "mascarado"}
+    return {"favorecido": bool(d.get("favorecido", True)), "cpf": "mascarado"}
 
 
 def mascarar_cpf(texto, modo="mascarado"):
@@ -137,6 +139,35 @@ def pasta_ponte(caminho=None):
     as duas cadeias não se cruzem (verificar_config reprova o nome padrão fora da BaApLog)."""
     om = caminho if isinstance(caminho, dict) else carregar(caminho)
     return (om.get("assinaturas_tg") or {}).get("pasta_drive") or PASTA_PONTE_PADRAO
+
+
+def nome_ponte(cfg=None):
+    """Nome da ponte do TG da OM (Apps Script; `assinaturas_tg.ponte`), citado nas fontes do rodapé. Sem o campo: None."""
+    return ((cfg if isinstance(cfg, dict) else carregar(cfg)).get("assinaturas_tg") or {}).get("ponte")
+
+
+def nome_assinatura(chave, cfg=None):
+    """Nome completo da assinatura do TG (`prefixo_assunto` + `assinaturas_tg.relatorios[chave]`), como está no TG da OM.
+    Sem o relatório no config: None (o rodapé não cita nome que o config não tenha)."""
+    a = (cfg if isinstance(cfg, dict) else carregar(cfg)).get("assinaturas_tg") or {}
+    nome = (a.get("relatorios") or {}).get(chave)
+    return (a.get("prefixo_assunto") or "") + nome if nome else None
+
+
+def nomes_do_config(cfg=None):
+    """Todos os nomes de assinatura e de ponte que o config declara (o portão do rodapé só aceita estes)."""
+    a = (cfg if isinstance(cfg, dict) else carregar(cfg)).get("assinaturas_tg") or {}
+    out = {nome_assinatura(k, cfg) for k in (a.get("relatorios") or {})}
+    if a.get("ponte"):
+        out.add(a["ponte"])
+    return out
+
+
+def frase_dado_pessoal(cfg=None):
+    """Frase do rodapé sobre dado pessoal, gerada do config (`dados_pessoais`; padrão de todos os painéis, 02/12/2026)."""
+    if dados_pessoais(cfg)["favorecido"]:
+        return "Favorecido identificado; CPF de pessoa física mascarado."
+    return "Sem dado pessoal por construção."
 
 
 def omds(cfg=None):
@@ -225,6 +256,38 @@ def texto(nome, padrao="", cfg=None):
 
 def referencia_regional(cfg=None):
     return (cfg or carregar()).get("referencia_regional")
+
+
+def eyebrow(cfg=None):
+    """Linha acima do título, igual para toda OM (pedido do usuário, 02/12/2026): «<sigla> · <N> OMDS · <N> UG (160 e 167)».
+    Calculada do config (sigla, OMDS e UG); o antigo `textos.eyebrow` não é mais lido."""
+    c = cfg or carregar()
+    os_ = omds(c)
+    n_ug = len(ug_para_chave_intercalado(c))
+    tipos = "160 e 167" if any(o.get("ug167") for o in os_) else "160"
+    return "%s · %d OMDS · %d UG (%s)" % (c.get("sigla") or c.get("id", "").upper(), len(os_), n_ug, tipos)
+
+
+def rp_ano_inicial(cfg=None):
+    """Primeiro ano de inscrição que a tabela de restos a pagar mostra em toda OMDS, mesmo zerado (`rp_ano_inicial`).
+    Sem o campo: None (só os anos que vierem no dado)."""
+    v = (cfg or carregar()).get("rp_ano_inicial")
+    return int(v) if v is not None else None
+
+
+LIMIAR_CONCENTRACAO_PADRAO = 40.0
+
+
+def limiar_concentracao(cfg=None):
+    """% do total acima do qual uma única NE ganha a nota «sem a NE…» nos cartões do resumo (`concentracao_limiar_pct`)."""
+    v = (cfg or carregar()).get("concentracao_limiar_pct")
+    return float(v) if v is not None else LIMIAR_CONCENTRACAO_PADRAO
+
+
+def brasoes_extras(cfg=None):
+    """Brasões que acompanham a UG de uma OMDS sem serem OMDS (`omds[].brasoes_extras`; na BaApLog, Cia Cmdo e HCmp,
+    vinculados ao Cmdo BaApLog): {rótulo da OMDS: [nomes no arquivo de brasões]}. Sem o campo: {}."""
+    return {o["rotulo"]: list(o["brasoes_extras"]) for o in omds(cfg) if o.get("brasoes_extras")}
 
 
 def calendario(cfg=None):
