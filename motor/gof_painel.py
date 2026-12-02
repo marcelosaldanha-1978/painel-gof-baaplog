@@ -57,7 +57,8 @@ import gof_estado_tela  # noqa: E402
 import gof_rp_por_ano  # noqa: E402
 from vinculo_siasg import VERSAO_REGRA as VERSAO_VINCULO_SIASG  # noqa: E402
 
-VERSAO_MOTOR = "0.4"
+VERSAO_MOTOR = "0.5"  # gravada em meta; o rodapé mostra junto o commit do código (versao_codigo), nunca só este texto
+# o mesmo rótulo do padrão painel-gof-df: a base comum é a mesma; os blocos do GCALC são módulos a mais deste espelho (regra 5; P-097)
 DIAS_UTEIS_FRESCO = 2  # D17 revista: ate 2 dias uteis o dado e fresco
 DIAS_PENDENCIAS_AMARELO = 14  # D20
 # OMDS, rótulos, exercício e calendário vêm de config/om.json (Etapa A, v2.2): nada da OM fica fixo no código

@@ -3,6 +3,7 @@
   "id": "baaplog",
   "nome": "Base de Apoio Logístico do Exército",
   "sigla": "BaApLog",
+  "padrao_repo": "marcelosaldanha-1978/painel-gof-df",
   "coordenacao": "E10/EMG",
   "exercicio": 2026,
   "metas": "metas/dtz_esp_econ_fin_cmt_ex_2026_2027.json",
