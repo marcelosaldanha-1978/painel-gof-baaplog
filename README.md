@@ -304,7 +304,7 @@ python -m pytest tests -q
 <details>
 <summary><b>🔁 Replicar para outra OM (v2.3)</b></summary>
 
-> **Desde 01/12/2026 o código padrão dos painéis GOF é o do [`painel-gof-df`](https://github.com/marcelosaldanha-1978/painel-gof-df):** OM nova copia o código de lá, não daqui. Este repositório é espelho: recebe as mudanças de lá por PR, com teste de ouro que prova a saída da BaApLog idêntica. Os passos abaixo registram como a réplica foi feita a partir da v2.3.
+> **Desde 01/12/2026 o código padrão dos painéis GOF é o do [`painel-gof-df`](https://github.com/marcelosaldanha-1978/painel-gof-df):** OM nova copia o código de lá, não daqui. Este repositório é espelho: desde 02/12/2026, toda mudança no código comum de lá (motor, página, ponte, testes e CI) chega aqui **no mesmo trabalho, sem nova ordem**, por PR com a CI verde e um teste de ouro que prova que a página da BaApLog só mudou onde a mudança pretende. Ficam aqui, sem tocar o código comum, a configuração da BaApLog e os módulos próprios dela (planilha, capacidade de empenho). O espelho nunca fica à frente do padrão: correção achada aqui entra primeiro no `painel-gof-df`. Os passos abaixo registram como a réplica foi feita a partir da v2.3.
 
 Desde a release `v2.3-replicavel`, o mesmo código serve a outra OM sem editar motor, portão, testes nem workflows:
 
