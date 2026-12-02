@@ -120,7 +120,8 @@ def _saida(tmp_path, dados):
 
 @pytest.mark.parametrize("config,doc,ok", [
     (DF, "***.456.789-**", True),          # DF: favorecido e CPF mascarado passam
-    (DF, "123.456.789-01", False),         # DF: CPF inteiro reprova
+    (DF, "529.982.247-25", False),         # DF: CPF inteiro (DV válido) reprova
+    (DF, "123.456.789-01", True),          # DF: 11 dígitos com DV inválido não é CPF: fica como vem do TG
     (None, "***.456.789-**", True),        # referência (BaApLog, desde 02/12/2026): favorecido e CPF mascarado passam
     ("sem", "***.456.789-**", False),      # favorecido desligado: nem mascarado
 ])
@@ -159,7 +160,7 @@ def test_nome_de_mei_com_cpf_e_mascarado_no_contratado():
 
 def test_verificar_saida_df_reprova_cpf_sem_pontuacao_em_campo_de_pessoa(tmp_path, monkeypatch):
     monkeypatch.setenv("GOF_CONFIG", str(DF))
-    dados = {"x": [{"fornecedor": "NOME FICTICIO 12345678901"}]}
+    dados = {"x": [{"fornecedor": "NOME FICTICIO 52998224725"}]}
     assert VS.main(["--saida", _saida(tmp_path, dados)]) == 1
 
 
@@ -197,7 +198,7 @@ def test_favorecido_fora_do_lugar_reprova(tmp_path, monkeypatch):
 
 def test_cpf_sem_separador_em_ressalva_reprova(tmp_path, monkeypatch):
     monkeypatch.setenv("GOF_CONFIG", str(DF))
-    assert VS.main(["--saida", _saida(tmp_path, {"liquidacao": {"ressalva_favorecido": "PESSOA 12345678901"}})]) == 1
+    assert VS.main(["--saida", _saida(tmp_path, {"liquidacao": {"ressalva_favorecido": "PESSOA 52998224725"}})]) == 1
 
 
 def test_recalculo_confere_o_detalhe_do_b1(monkeypatch):
