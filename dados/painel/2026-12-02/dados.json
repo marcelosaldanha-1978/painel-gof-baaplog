@@ -8,6 +8,8 @@
   "fontes": [
    {
     "nome": "execucao_tg",
+    "bloco": "execução (B1, TG)",
+    "caminho": "dados/execucao/ultimo.json",
     "arquivo": "ultimo.json",
     "sha256": "da8b4d503d92d0c50e68512b94802596df7c29c0a6fca281160cd6b417f04c0d",
     "data_dado": "2026-12-01",
@@ -15,54 +17,72 @@
    },
    {
     "nome": "carteira",
+    "bloco": "carteira de licitações (planilha GCALC)",
+    "caminho": "dados/carteira_processos.json",
     "arquivo": "carteira_processos.json",
     "sha256": "b67f32e4a438853411eb2ffd42868f6dcf36f5094f6230a203f94c52fe664819",
     "data_dado": "2026-12-02"
    },
    {
     "nome": "kpis_painel",
+    "bloco": "KPI do painel GCALC",
+    "caminho": "dados/kpis_painel.json",
     "arquivo": "kpis_painel.json",
     "sha256": "a7119cc134fa24770efe9570eb6b718d9278b441c2ce8dcc284ec88db632552f",
     "data_dado": "2026-12-02"
    },
    {
     "nome": "atas",
+    "bloco": "atas vigentes (PNCP)",
+    "caminho": "saida/atas_pncp_2026-12-02.json",
     "arquivo": "atas_pncp_2026-12-02.json",
     "sha256": "d26349b139ae5ef4c679a37311315d4e93e98197c8ff2dbc424f2c2eb574bed2",
     "data_dado": "2026-12-02"
    },
    {
     "nome": "fichas_pncp",
+    "bloco": "fichas PNCP da carteira GCALC",
+    "caminho": "dados/pncp/ultimo.json",
     "arquivo": "ultimo.json",
     "sha256": "77d9f4f5eeefbdae057f1bb2a5d1d9bb62030e5cce2dcc0a6875c4bee5561c1d",
     "data_dado": "2026-12-02"
    },
    {
     "nome": "liquidacao",
+    "bloco": "liquidação",
+    "caminho": "dados/liquidacao/ultimo.json",
     "arquivo": "ultimo.json",
     "sha256": "229fb4c211b607171cbff3446433a68b2653128486192b20bb8025f7741d95a7",
     "data_dado": "2026-12-01"
    },
    {
     "nome": "regua",
+    "bloco": "régua (crédito em tela e RPNP)",
+    "caminho": "dados/encerramento/regua.json",
     "arquivo": "regua.json",
-    "sha256": "34c591da0e5e8eb02ad8fd9a418916658ab61e8cfdbfa6be4717464fbca05b6b",
+    "sha256": "a76a5088dce2cb398e97b0b032deec0c56d6b4904ebff54638a5949133a75cd6",
     "data_dado": "2026-12-01"
    },
    {
     "nome": "rp_por_ano",
+    "bloco": "restos a pagar por ano",
+    "caminho": "dados/encerramento/rp_por_ano.json",
     "arquivo": "rp_por_ano.json",
     "sha256": "c590e1aeec6b81352393228be8e6693b18feb379fb06ebe2d4a7c9c1eccdd157",
     "data_dado": "2026-12-01"
    },
    {
     "nome": "contratos",
+    "bloco": "contratos",
+    "caminho": "dados/contratos/contratos.json",
     "arquivo": "contratos.json",
-    "sha256": "05793d2e89719ffb13b7821bf4b8f30c822fb0e8e858e2c962c5b78176d66a8d",
+    "sha256": "d47c5eaaf08a92d49ea9270af30aa981faacb13bb8a78db244401a42314287ae",
     "data_dado": "2026-12-02"
    },
    {
     "nome": "vedados_rpnp",
+    "bloco": "aviso 8 (diárias, ajuda de custo e suprimento)",
+    "caminho": "dados/encerramento/vedados_rpnp.json",
     "arquivo": "vedados_rpnp.json",
     "sha256": "b9c411191d3e563c29406a6020839d0c445ccfb17eed009fc2eae5b66659b45b",
     "data_dado": "2026-12-01"
@@ -75,7 +95,88 @@
   "dias_pendencias_amarelo": 14,
   "fonte_b1_motivo": "TG fresco (1 dias uteis)",
   "data_portal": "2026-11-25",
-  "data_tg": "2026-12-01"
+  "data_tg": "2026-12-01",
+  "commit": "3453863cc7e8",
+  "rodape": {
+   "dado_pessoal": "Favorecido identificado; CPF de pessoa física mascarado.",
+   "fontes": [
+    {
+     "nome": "execucao_tg",
+     "bloco": "execução (B1, TG)",
+     "caminho": "dados/execucao/ultimo.json",
+     "data_dado": "2026-12-01",
+     "sha256": "da8b4d503d92d0c50e68512b94802596df7c29c0a6fca281160cd6b417f04c0d"
+    },
+    {
+     "nome": "carteira",
+     "bloco": "carteira de licitações (planilha GCALC)",
+     "caminho": "dados/carteira_processos.json",
+     "data_dado": "2026-12-02",
+     "sha256": "b67f32e4a438853411eb2ffd42868f6dcf36f5094f6230a203f94c52fe664819"
+    },
+    {
+     "nome": "kpis_painel",
+     "bloco": "KPI do painel GCALC",
+     "caminho": "dados/kpis_painel.json",
+     "data_dado": "2026-12-02",
+     "sha256": "a7119cc134fa24770efe9570eb6b718d9278b441c2ce8dcc284ec88db632552f"
+    },
+    {
+     "nome": "atas",
+     "bloco": "atas vigentes (PNCP)",
+     "caminho": "saida/atas_pncp_2026-12-02.json",
+     "data_dado": "2026-12-02",
+     "sha256": "d26349b139ae5ef4c679a37311315d4e93e98197c8ff2dbc424f2c2eb574bed2"
+    },
+    {
+     "nome": "fichas_pncp",
+     "bloco": "fichas PNCP da carteira GCALC",
+     "caminho": "dados/pncp/ultimo.json",
+     "data_dado": "2026-12-02",
+     "sha256": "77d9f4f5eeefbdae057f1bb2a5d1d9bb62030e5cce2dcc0a6875c4bee5561c1d"
+    },
+    {
+     "nome": "liquidacao",
+     "bloco": "liquidação",
+     "caminho": "dados/liquidacao/ultimo.json",
+     "data_dado": "2026-12-01",
+     "sha256": "229fb4c211b607171cbff3446433a68b2653128486192b20bb8025f7741d95a7"
+    },
+    {
+     "nome": "regua",
+     "bloco": "régua (crédito em tela e RPNP)",
+     "caminho": "dados/encerramento/regua.json",
+     "data_dado": "2026-12-01",
+     "sha256": "a76a5088dce2cb398e97b0b032deec0c56d6b4904ebff54638a5949133a75cd6"
+    },
+    {
+     "nome": "rp_por_ano",
+     "bloco": "restos a pagar por ano",
+     "caminho": "dados/encerramento/rp_por_ano.json",
+     "data_dado": "2026-12-01",
+     "sha256": "c590e1aeec6b81352393228be8e6693b18feb379fb06ebe2d4a7c9c1eccdd157"
+    },
+    {
+     "nome": "contratos",
+     "bloco": "contratos",
+     "caminho": "dados/contratos/contratos.json",
+     "data_dado": "2026-12-02",
+     "sha256": "d47c5eaaf08a92d49ea9270af30aa981faacb13bb8a78db244401a42314287ae"
+    },
+    {
+     "nome": "vedados_rpnp",
+     "bloco": "aviso 8 (diárias, ajuda de custo e suprimento)",
+     "caminho": "dados/encerramento/vedados_rpnp.json",
+     "data_dado": "2026-12-01",
+     "sha256": "b9c411191d3e563c29406a6020839d0c445ccfb17eed009fc2eae5b66659b45b"
+    }
+   ],
+   "linhas": [
+    "Crédito em tela e RPNP: TG, assinaturas entregues em 02/12 (dados até 01/12). Vencido = saldo da célula coberto por NC de outra UG com prazo escrito anterior a 02/12; NC de «empenho imediato» conta como vencida; piso e teto porque o TG não dá saldo por NC; ajuste de ND da própria UG não é rastreado à NC de origem (piso conservador). Etiqueta pela Portaria: a UGR recolhe todo o crédito em tela em 26/11; depois disso, saldo sem prazo escrito futuro (ou prorrogação registrada) fica «fora da Portaria»; menos de R$ 10 é resíduo.",
+    "Empenho e liquidação: TG, assinatura «GOF-BaApLog-CONF-Emissao 5229 x execucao 6229 por NE 2026» (contas 6229201xx), pela «ponte do TG da BaApLog»; a liquidar = 622920101 + 622920102; liquidado = 622920103 + 622920104; idade em dias corridos desde a emissão."
+   ],
+   "versao": "Motor v0.4 · código 3453863cc7e8"
+  }
  },
  "b1": {
   "fonte": "Tesouro Gerencial, empenhado LÍQUIDO (contas 6229201xx = item 23 «despesas empenhadas»: emissão + reforço − anulação), NE emitidas em 2026, UG 160xxx e 167xxx",
@@ -1163,8 +1264,8 @@
   }
  },
  "capacidade": {
-  "data_coleta": "2026-11-30",
-  "extrato_tg": "2026-11-27",
+  "data_coleta": "2026-12-02",
+  "extrato_tg": "2026-12-01",
   "versao_saldo": "0.2",
   "regra": "saldo = quantidade registrada para a UASG (API do Compras.gov.br) × valor unitário − empenhado líquido pela UASG naquele item (TG); as UG 160xxx e 167xxx contam juntas",
   "limites": [
@@ -1173,21 +1274,21 @@
    "carona aprovada em ata de outro órgão sem nenhuma NE não aparece (API pública não consulta por UASG aderente)"
   ],
   "total": {
-   "registrado": 99767004.68,
-   "empenhado_tg": 11948201.12,
-   "saldo": 87818803.56,
-   "por_quantidade": 50573461.11,
+   "registrado": 99521404.68,
+   "empenhado_tg": 11911451.12,
+   "saldo": 87609953.56,
+   "por_quantidade": 50364611.11,
    "por_valor": 37245342.45,
-   "vence_ate_31dez": 3349117.23
+   "vence_ate_31dez": 3140267.23
   },
   "por_omds": {
    "1º D Sup": {
-    "registrado": 11100018.52,
-    "empenhado_tg": 3159583.84,
-    "saldo": 7940434.68,
-    "por_quantidade": 7450713.87,
+    "registrado": 10854418.52,
+    "empenhado_tg": 3122833.84,
+    "saldo": 7731584.68,
+    "por_quantidade": 7241863.87,
     "por_valor": 489720.81,
-    "vence_ate_31dez": 217387.7,
+    "vence_ate_31dez": 8537.7,
     "maiores": [
      {
       "ata": "01203/2026",
@@ -1249,74 +1350,6 @@
      }
     ]
    },
-   "BMSA": {
-    "registrado": 5611725.24,
-    "empenhado_tg": 1803822.14,
-    "saldo": 3807903.1,
-    "por_quantidade": 3650545.45,
-    "por_valor": 157357.65,
-    "vence_ate_31dez": 141125.0,
-    "maiores": [
-     {
-      "ata": "00021/2026",
-      "compra": "90006/2025",
-      "gerenciadora": "160304",
-      "descricao": "AGENTE FOSFATIZANTE, COMPOSIÇÃO FOSFATO DE MANGANÊS, DENSIDADE DENSIDA",
-      "natureza": "POR_QUANTIDADE",
-      "saldo": 299998.0
-     },
-     {
-      "ata": "01212/2026",
-      "compra": "90013/2025",
-      "gerenciadora": "160307",
-      "descricao": "CONTROLE DE MOSCAS  Instalação de 15 armadilhas luminosas com placas a",
-      "natureza": "POR_QUANTIDADE",
-      "saldo": 132000.0
-     },
-     {
-      "ata": "00007/2026",
-      "compra": "90006/2025",
-      "gerenciadora": "160304",
-      "descricao": "TINTA, COR PRETA, APLICAÇÃO MATERIAL BÉLICO, ASPECTO FÍSICO PÓ, CARACT",
-      "natureza": "POR_QUANTIDADE",
-      "saldo": 88227.0
-     }
-    ]
-   },
-   "BCMS": {
-    "registrado": 29564746.41,
-    "empenhado_tg": 2945243.8,
-    "saldo": 26619502.61,
-    "por_quantidade": 21093752.95,
-    "por_valor": 5525749.66,
-    "vence_ate_31dez": 76449.07,
-    "maiores": [
-     {
-      "ata": "00002/2025",
-      "compra": "90010/2024",
-      "gerenciadora": "160263",
-      "descricao": "Serviço de locação de ônibus (intramunicipal), por quilômetro, executi",
-      "natureza": "POR_QUANTIDADE",
-      "saldo": 17884000.0
-     },
-     {
-      "ata": "00050/2026",
-      "compra": "90007/2026",
-      "gerenciadora": "160329",
-      "descricao": "ACESSÓRIO CARRO BLINDADO, TIPO CENTRAL ELETRÔNICA ABS E CÂMBIO, CARACT",
-      "natureza": "POR_VALOR",
-      "saldo": 3775235.27
-     },
-     {
-      "ata": "00005/2026",
-      "compra": "90001/2026",
-      "gerenciadora": "160274",
-      "descricao": "ÓLEO LUBRIFICANTE., APRESENTAÇÃO LÍQUIDO VISCOSO, ORIGEM MINERAL, VISC",
-      "natureza": "POR_QUANTIDADE",
-      "saldo": 566825.0
-     }
-    ]
-   },
    "DC Mun": {
     "registrado": 3653122.03,
     "empenhado_tg": 518442.94,
@@ -1348,6 +1381,40 @@
       "descricao": "Manutenção de Forro.",
       "natureza": "POR_QUANTIDADE",
       "saldo": 268000.0
+     }
+    ]
+   },
+   "BMSA": {
+    "registrado": 5611725.24,
+    "empenhado_tg": 1803822.14,
+    "saldo": 3807903.1,
+    "por_quantidade": 3650545.45,
+    "por_valor": 157357.65,
+    "vence_ate_31dez": 141125.0,
+    "maiores": [
+     {
+      "ata": "00021/2026",
+      "compra": "90006/2025",
+      "gerenciadora": "160304",
+      "descricao": "AGENTE FOSFATIZANTE, COMPOSIÇÃO FOSFATO DE MANGANÊS, DENSIDADE DENSIDA",
+      "natureza": "POR_QUANTIDADE",
+      "saldo": 299998.0
+     },
+     {
+      "ata": "01212/2026",
+      "compra": "90013/2025",
+      "gerenciadora": "160307",
+      "descricao": "CONTROLE DE MOSCAS  Instalação de 15 armadilhas luminosas com placas a",
+      "natureza": "POR_QUANTIDADE",
+      "saldo": 132000.0
+     },
+     {
+      "ata": "00007/2026",
+      "compra": "90006/2025",
+      "gerenciadora": "160304",
+      "descricao": "TINTA, COR PRETA, APLICAÇÃO MATERIAL BÉLICO, ASPECTO FÍSICO PÓ, CARACT",
+      "natureza": "POR_QUANTIDADE",
+      "saldo": 88227.0
      }
     ]
    },
@@ -1384,16 +1451,51 @@
       "saldo": 46000.0
      }
     ]
+   },
+   "BCMS": {
+    "registrado": 29564746.41,
+    "empenhado_tg": 2945243.8,
+    "saldo": 26619502.61,
+    "por_quantidade": 21093752.95,
+    "por_valor": 5525749.66,
+    "vence_ate_31dez": 76449.07,
+    "maiores": [
+     {
+      "ata": "00002/2025",
+      "compra": "90010/2024",
+      "gerenciadora": "160263",
+      "descricao": "Serviço de locação de ônibus (intramunicipal), por quilômetro, executi",
+      "natureza": "POR_QUANTIDADE",
+      "saldo": 17884000.0
+     },
+     {
+      "ata": "00050/2026",
+      "compra": "90007/2026",
+      "gerenciadora": "160329",
+      "descricao": "ACESSÓRIO CARRO BLINDADO, TIPO CENTRAL ELETRÔNICA ABS E CÂMBIO, CARACT",
+      "natureza": "POR_VALOR",
+      "saldo": 3775235.27
+     },
+     {
+      "ata": "00005/2026",
+      "compra": "90001/2026",
+      "gerenciadora": "160274",
+      "descricao": "ÓLEO LUBRIFICANTE., APRESENTAÇÃO LÍQUIDO VISCOSO, ORIGEM MINERAL, VISC",
+      "natureza": "POR_QUANTIDADE",
+      "saldo": 566825.0
+     }
+    ]
    }
   },
   "fora_da_coleta": {
-   "valor": 25710914.74,
-   "itens": 2389,
+   "valor": 25747664.74,
+   "itens": 2396,
    "por_classe": {
-    "COMPRA_DE_TERCEIRO_SEM_ATA_VIGENTE": 13974668.84,
-    "COMPRA_PROPRIA_SEM_ATA_VIGENTE": 5335851.55,
-    "MESMA_COMPRA_ITEM_FORA": 5916781.88,
-    "COMPRA_DE_OMDS_SEM_ATA_VIGENTE": 483612.47
+    "COMPRA_DE_TERCEIRO_SEM_ATA_VIGENTE": 9735211.97,
+    "COMPRA_PROPRIA_SEM_ATA_VIGENTE": 5247830.31,
+    "CONTRATO_ATIVO": 8725850.9,
+    "MESMA_COMPRA_ITEM_FORA": 1567943.09,
+    "COMPRA_DE_OMDS_SEM_ATA_VIGENTE": 470828.47
    }
   },
   "itens_nao_lidos": 0
@@ -1791,7 +1893,7 @@
  },
  "liquidacao": {
   "data_dado": "2026-12-01",
-  "fonte": "TG, assinatura «Emissão 5229 x execução 6229 por NE 2026» (contas 6229201xx), pela ponte P-041",
+  "fonte": "TG, assinatura «GOF-BaApLog-CONF-Emissao 5229 x execucao 6229 por NE 2026» (contas 6229201xx), pela «ponte do TG da BaApLog»",
   "regra": "a liquidar = 622920101 + 622920102; liquidado = 622920103 + 622920104; idade em dias corridos desde a emissão",
   "por_omds": {
    "Cmdo BaApLog": {
@@ -2581,28 +2683,31 @@
   "fonte": "TG, assinaturas «Execução Crédito e RPNP por UG», «Crédito por NC» e «Crédito por NC movimento 2026», pela ponte P-041",
   "regra_vencido": "vencido = saldo da célula coberto por NC de outra UG com prazo escrito anterior a 02/12; NC de «empenho imediato» conta como vencida; piso e teto porque o TG não dá saldo por NC; ajuste de ND da própria UG não é rastreado à NC de origem (piso conservador)",
   "atualizacao": "diária (assinaturas do TG, ponte P-041)",
-  "referencia_1rm": {
-   "indices": [
-    {
-     "nome": "Ba Ap Log (6 OMDS)",
-     "indice": 92.13,
-     "destaque": true
-    },
-    {
-     "nome": "1ª RM",
-     "indice": 95.72
-    },
-    {
-     "nome": "12 RM",
-     "indice": 89.73
-    }
-   ],
-   "nota": "Índice = (liquidado + cancelado) / inscrito, critério do 1º CGCFEx. Planilha «RPNP por Região Militar» recebida do Cmt em 12/11: movimento até 09/11, só a ação 212B e com filtro de PI (subsistência à vista; água, esgoto e energia ocultos). As 51 linhas das 6 OMDS conferem ao centavo com o TG. Pendências do recorte: DC Mun (PASA, R$ 99.944,50) e 1º D Sup."
-  },
-  "regra_estado": "etiqueta pela Portaria: a UGR recolhe todo o crédito em tela em 26/11; depois disso, saldo sem prazo escrito futuro (ou prorrogação registrada) fica «fora da Portaria»; menos de R$ 10 é resíduo"
+  "regra_estado": "a UGR recolhe todo o crédito em tela em 26/11; depois disso, saldo sem prazo escrito futuro (ou prorrogação registrada) fica «fora da Portaria»; menos de R$ 10 é resíduo"
+ },
+ "concentracao": {
+  "limiar_pct": 40.0,
+  "liquidado": null,
+  "mais60": null
  },
  "rp_por_ano": {
   "por_ug": [
+   {
+    "omds": "BaApLog",
+    "ug": "160238",
+    "ano": 2023,
+    "bloqueio": "2025-06-30",
+    "cancelamento": "2026-12-31",
+    "inscrito": 0.0,
+    "liquidado": 0.0,
+    "cancelado": 0.0,
+    "a_liquidar": 0.0,
+    "em_liquidacao": 0.0,
+    "bloqueado": 0.0,
+    "excetuado": 0.0,
+    "a_classificar": 0.0,
+    "indice": null
+   },
    {
     "omds": "BaApLog",
     "ug": "160238",
@@ -2638,6 +2743,38 @@
    {
     "omds": "BaApLog",
     "ug": "167238",
+    "ano": 2023,
+    "bloqueio": "2025-06-30",
+    "cancelamento": "2026-12-31",
+    "inscrito": 0.0,
+    "liquidado": 0.0,
+    "cancelado": 0.0,
+    "a_liquidar": 0.0,
+    "em_liquidacao": 0.0,
+    "bloqueado": 0.0,
+    "excetuado": 0.0,
+    "a_classificar": 0.0,
+    "indice": null
+   },
+   {
+    "omds": "BaApLog",
+    "ug": "167238",
+    "ano": 2024,
+    "bloqueio": "2026-06-30",
+    "cancelamento": "2027-12-31",
+    "inscrito": 0.0,
+    "liquidado": 0.0,
+    "cancelado": 0.0,
+    "a_liquidar": 0.0,
+    "em_liquidacao": 0.0,
+    "bloqueado": 0.0,
+    "excetuado": 0.0,
+    "a_classificar": 0.0,
+    "indice": null
+   },
+   {
+    "omds": "BaApLog",
+    "ug": "167238",
     "ano": 2025,
     "bloqueio": "2027-06-30",
     "cancelamento": "2028-12-31",
@@ -2650,6 +2787,22 @@
     "excetuado": 0.0,
     "a_classificar": 0.0,
     "indice": 100.0
+   },
+   {
+    "omds": "BCMS",
+    "ug": "160329",
+    "ano": 2023,
+    "bloqueio": "2025-06-30",
+    "cancelamento": "2026-12-31",
+    "inscrito": 0.0,
+    "liquidado": 0.0,
+    "cancelado": 0.0,
+    "a_liquidar": 0.0,
+    "em_liquidacao": 0.0,
+    "bloqueado": 0.0,
+    "excetuado": 0.0,
+    "a_classificar": 0.0,
+    "indice": null
    },
    {
     "omds": "BCMS",
@@ -2686,6 +2839,38 @@
    {
     "omds": "BCMS",
     "ug": "167329",
+    "ano": 2023,
+    "bloqueio": "2025-06-30",
+    "cancelamento": "2026-12-31",
+    "inscrito": 0.0,
+    "liquidado": 0.0,
+    "cancelado": 0.0,
+    "a_liquidar": 0.0,
+    "em_liquidacao": 0.0,
+    "bloqueado": 0.0,
+    "excetuado": 0.0,
+    "a_classificar": 0.0,
+    "indice": null
+   },
+   {
+    "omds": "BCMS",
+    "ug": "167329",
+    "ano": 2024,
+    "bloqueio": "2026-06-30",
+    "cancelamento": "2027-12-31",
+    "inscrito": 0.0,
+    "liquidado": 0.0,
+    "cancelado": 0.0,
+    "a_liquidar": 0.0,
+    "em_liquidacao": 0.0,
+    "bloqueado": 0.0,
+    "excetuado": 0.0,
+    "a_classificar": 0.0,
+    "indice": null
+   },
+   {
+    "omds": "BCMS",
+    "ug": "167329",
     "ano": 2025,
     "bloqueio": "2027-06-30",
     "cancelamento": "2028-12-31",
@@ -2698,6 +2883,22 @@
     "excetuado": 0.0,
     "a_classificar": 0.0,
     "indice": 100.0
+   },
+   {
+    "omds": "BMSA",
+    "ug": "160304",
+    "ano": 2023,
+    "bloqueio": "2025-06-30",
+    "cancelamento": "2026-12-31",
+    "inscrito": 0.0,
+    "liquidado": 0.0,
+    "cancelado": 0.0,
+    "a_liquidar": 0.0,
+    "em_liquidacao": 0.0,
+    "bloqueado": 0.0,
+    "excetuado": 0.0,
+    "a_classificar": 0.0,
+    "indice": null
    },
    {
     "omds": "BMSA",
@@ -2734,6 +2935,38 @@
    {
     "omds": "BMSA",
     "ug": "167304",
+    "ano": 2023,
+    "bloqueio": "2025-06-30",
+    "cancelamento": "2026-12-31",
+    "inscrito": 0.0,
+    "liquidado": 0.0,
+    "cancelado": 0.0,
+    "a_liquidar": 0.0,
+    "em_liquidacao": 0.0,
+    "bloqueado": 0.0,
+    "excetuado": 0.0,
+    "a_classificar": 0.0,
+    "indice": null
+   },
+   {
+    "omds": "BMSA",
+    "ug": "167304",
+    "ano": 2024,
+    "bloqueio": "2026-06-30",
+    "cancelamento": "2027-12-31",
+    "inscrito": 0.0,
+    "liquidado": 0.0,
+    "cancelado": 0.0,
+    "a_liquidar": 0.0,
+    "em_liquidacao": 0.0,
+    "bloqueado": 0.0,
+    "excetuado": 0.0,
+    "a_classificar": 0.0,
+    "indice": null
+   },
+   {
+    "omds": "BMSA",
+    "ug": "167304",
     "ano": 2025,
     "bloqueio": "2027-06-30",
     "cancelamento": "2028-12-31",
@@ -2746,6 +2979,22 @@
     "excetuado": 0.0,
     "a_classificar": 0.0,
     "indice": 100.0
+   },
+   {
+    "omds": "ECT",
+    "ug": "160321",
+    "ano": 2023,
+    "bloqueio": "2025-06-30",
+    "cancelamento": "2026-12-31",
+    "inscrito": 0.0,
+    "liquidado": 0.0,
+    "cancelado": 0.0,
+    "a_liquidar": 0.0,
+    "em_liquidacao": 0.0,
+    "bloqueado": 0.0,
+    "excetuado": 0.0,
+    "a_classificar": 0.0,
+    "indice": null
    },
    {
     "omds": "ECT",
@@ -2778,6 +3027,38 @@
     "excetuado": 0.0,
     "a_classificar": 0.0,
     "indice": 96.5
+   },
+   {
+    "omds": "ECT",
+    "ug": "167321",
+    "ano": 2023,
+    "bloqueio": "2025-06-30",
+    "cancelamento": "2026-12-31",
+    "inscrito": 0.0,
+    "liquidado": 0.0,
+    "cancelado": 0.0,
+    "a_liquidar": 0.0,
+    "em_liquidacao": 0.0,
+    "bloqueado": 0.0,
+    "excetuado": 0.0,
+    "a_classificar": 0.0,
+    "indice": null
+   },
+   {
+    "omds": "ECT",
+    "ug": "167321",
+    "ano": 2024,
+    "bloqueio": "2026-06-30",
+    "cancelamento": "2027-12-31",
+    "inscrito": 0.0,
+    "liquidado": 0.0,
+    "cancelado": 0.0,
+    "a_liquidar": 0.0,
+    "em_liquidacao": 0.0,
+    "bloqueado": 0.0,
+    "excetuado": 0.0,
+    "a_classificar": 0.0,
+    "indice": null
    },
    {
     "omds": "ECT",
@@ -2842,6 +3123,22 @@
     "excetuado": 0.0,
     "a_classificar": 0.0,
     "indice": 90.61
+   },
+   {
+    "omds": "DCMun",
+    "ug": "167246",
+    "ano": 2023,
+    "bloqueio": "2025-06-30",
+    "cancelamento": "2026-12-31",
+    "inscrito": 0.0,
+    "liquidado": 0.0,
+    "cancelado": 0.0,
+    "a_liquidar": 0.0,
+    "em_liquidacao": 0.0,
+    "bloqueado": 0.0,
+    "excetuado": 0.0,
+    "a_classificar": 0.0,
+    "indice": null
    },
    {
     "omds": "DCMun",
@@ -2922,9 +3219,73 @@
     "excetuado": 0.0,
     "a_classificar": 0.0,
     "indice": 95.54
+   },
+   {
+    "omds": "1oDSup",
+    "ug": "167307",
+    "ano": 2023,
+    "bloqueio": "2025-06-30",
+    "cancelamento": "2026-12-31",
+    "inscrito": 0.0,
+    "liquidado": 0.0,
+    "cancelado": 0.0,
+    "a_liquidar": 0.0,
+    "em_liquidacao": 0.0,
+    "bloqueado": 0.0,
+    "excetuado": 0.0,
+    "a_classificar": 0.0,
+    "indice": null
+   },
+   {
+    "omds": "1oDSup",
+    "ug": "167307",
+    "ano": 2024,
+    "bloqueio": "2026-06-30",
+    "cancelamento": "2027-12-31",
+    "inscrito": 0.0,
+    "liquidado": 0.0,
+    "cancelado": 0.0,
+    "a_liquidar": 0.0,
+    "em_liquidacao": 0.0,
+    "bloqueado": 0.0,
+    "excetuado": 0.0,
+    "a_classificar": 0.0,
+    "indice": null
+   },
+   {
+    "omds": "1oDSup",
+    "ug": "167307",
+    "ano": 2025,
+    "bloqueio": "2027-06-30",
+    "cancelamento": "2028-12-31",
+    "inscrito": 0.0,
+    "liquidado": 0.0,
+    "cancelado": 0.0,
+    "a_liquidar": 0.0,
+    "em_liquidacao": 0.0,
+    "bloqueado": 0.0,
+    "excetuado": 0.0,
+    "a_classificar": 0.0,
+    "indice": null
    }
   ],
   "por_omds": [
+   {
+    "omds": "BaApLog",
+    "rotulo": "Cmdo BaApLog",
+    "ano": 2023,
+    "bloqueio": "2025-06-30",
+    "cancelamento": "2026-12-31",
+    "inscrito": 0.0,
+    "liquidado": 0.0,
+    "cancelado": 0.0,
+    "a_liquidar": 0.0,
+    "em_liquidacao": 0.0,
+    "bloqueado": 0.0,
+    "excetuado": 0.0,
+    "a_classificar": 0.0,
+    "indice": null
+   },
    {
     "omds": "BaApLog",
     "rotulo": "Cmdo BaApLog",
@@ -2970,6 +3331,22 @@
     "excetuado": 0.0,
     "a_classificar": 0.0,
     "indice": 93.93
+   },
+   {
+    "omds": "BCMS",
+    "rotulo": "BCMS",
+    "ano": 2023,
+    "bloqueio": "2025-06-30",
+    "cancelamento": "2026-12-31",
+    "inscrito": 0.0,
+    "liquidado": 0.0,
+    "cancelado": 0.0,
+    "a_liquidar": 0.0,
+    "em_liquidacao": 0.0,
+    "bloqueado": 0.0,
+    "excetuado": 0.0,
+    "a_classificar": 0.0,
+    "indice": null
    },
    {
     "omds": "BCMS",
@@ -3020,6 +3397,22 @@
    {
     "omds": "BMSA",
     "rotulo": "BMSA",
+    "ano": 2023,
+    "bloqueio": "2025-06-30",
+    "cancelamento": "2026-12-31",
+    "inscrito": 0.0,
+    "liquidado": 0.0,
+    "cancelado": 0.0,
+    "a_liquidar": 0.0,
+    "em_liquidacao": 0.0,
+    "bloqueado": 0.0,
+    "excetuado": 0.0,
+    "a_classificar": 0.0,
+    "indice": null
+   },
+   {
+    "omds": "BMSA",
+    "rotulo": "BMSA",
     "ano": 2024,
     "bloqueio": "2026-06-30",
     "cancelamento": "2027-12-31",
@@ -3062,6 +3455,22 @@
     "excetuado": 0.0,
     "a_classificar": 0.0,
     "indice": 96.26
+   },
+   {
+    "omds": "ECT",
+    "rotulo": "ECT",
+    "ano": 2023,
+    "bloqueio": "2025-06-30",
+    "cancelamento": "2026-12-31",
+    "inscrito": 0.0,
+    "liquidado": 0.0,
+    "cancelado": 0.0,
+    "a_liquidar": 0.0,
+    "em_liquidacao": 0.0,
+    "bloqueado": 0.0,
+    "excetuado": 0.0,
+    "a_classificar": 0.0,
+    "indice": null
    },
    {
     "omds": "ECT",
@@ -3250,7 +3659,13 @@
   "nes": 604,
   "conferencia": "Σ 631100000 por NE = item 43 da régua em todas as UG; Σ531 = Σ631 em cada NE",
   "criterio_indice": "(liquidado + cancelado) ÷ (inscrito + reinscrito), Diretriz 26-27",
-  "fonte": "TG, assinatura «GOF-BaApLog-CONF-RPNP por NE» (2026-12-02_rpnp_por_ne.csv (assinatura do TG via ponte))"
+  "fonte": "TG, assinatura «GOF-BaApLog-CONF-RPNP por NE» (2026-12-02_rpnp_por_ne.csv (assinatura do TG via ponte))",
+  "anos": [
+   2023,
+   2024,
+   2025
+  ],
+  "ano_inicial": 2023
  },
  "contratos": {
   "data_coleta": "2026-12-02",
@@ -3272,6 +3687,8 @@
       "valor_global_teto": 7500000.0,
       "situacao_api": "Ativo",
       "id_api": 481995,
+      "fornecedor": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
+      "documento": "34.028.316/0002-94",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -3329,6 +3746,8 @@
       "valor_global_teto": 2613336.0,
       "situacao_api": "Ativo",
       "id_api": 818234,
+      "fornecedor": "AIRPHOENIX SERVICOS INTERNACIONAIS LTDA",
+      "documento": "04.254.554/0001-76",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -3386,6 +3805,8 @@
       "valor_global_teto": 175000.12,
       "situacao_api": "Ativo",
       "id_api": 496066,
+      "fornecedor": "AIRES TURISMO LTDA",
+      "documento": "06.064.175/0001-49",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -3443,6 +3864,8 @@
       "valor_global_teto": 135405.0,
       "situacao_api": "Ativo",
       "id_api": 490519,
+      "fornecedor": "I P DE C REZENDE - INSTITUTO EXATA CONCURSO E ASSESORIA LTDA",
+      "documento": "22.948.160/0001-08",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -3500,6 +3923,8 @@
       "valor_global_teto": 10788.0,
       "situacao_api": "Ativo",
       "id_api": 204349,
+      "fornecedor": "GLOBALSTAR DO BRASIL LTDA",
+      "documento": "02.231.030/0001-34",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -3557,6 +3982,8 @@
       "valor_global_teto": 8878.8,
       "situacao_api": "Ativo",
       "id_api": 594655,
+      "fornecedor": "FEDERAL TELECOM E SERVICOS LTDA",
+      "documento": "11.655.954/0001-59",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -3614,6 +4041,8 @@
       "valor_global_teto": 22080.0,
       "situacao_api": "Ativo",
       "id_api": 634499,
+      "fornecedor": "MAQLIDER RIO SERVICOS E COMERCIO EM GERAL LTDA",
+      "documento": "08.312.567/0001-05",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -3671,6 +4100,8 @@
       "valor_global_teto": 7200024.0,
       "situacao_api": "Ativo",
       "id_api": 312506,
+      "fornecedor": "IDEIAS TURISMO LTDA",
+      "documento": "02.676.310/0001-56",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -3726,6 +4157,8 @@
       "valor_global_teto": 1712660.4,
       "situacao_api": "Ativo",
       "id_api": 1069251,
+      "fornecedor": "TRIANGULO CONSTRUTORA E SERVICOS LTDA",
+      "documento": "21.219.926/0001-42",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -3783,6 +4216,8 @@
       "valor_global_teto": 10771.2,
       "situacao_api": "Ativo",
       "id_api": 490212,
+      "fornecedor": "EMPRESA BRASIL DE COMUNICACAO S.A. - EBC",
+      "documento": "09.168.704/0001-42",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -3840,6 +4275,8 @@
       "valor_global_teto": 1934184.0,
       "situacao_api": "Ativo",
       "id_api": 502072,
+      "fornecedor": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
+      "documento": "17.858.631/0001-49",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -3897,6 +4334,8 @@
       "valor_global_teto": 2000.0,
       "situacao_api": "Ativo",
       "id_api": 73898,
+      "fornecedor": "IMPRENSA NACIONAL",
+      "documento": "04.196.645/0001-00",
       "responsaveis": [
        {
         "nome": "Cristiano Gentil Araujo da Silva",
@@ -3954,6 +4393,8 @@
       "valor_global_teto": 8000.0,
       "situacao_api": "Ativo",
       "id_api": 74026,
+      "fornecedor": "COMPANHIA ESTADUAL DE AGUAS E ESGOTOS CEDAE",
+      "documento": "33.352.394/0001-04",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -4023,6 +4464,8 @@
       "valor_global_teto": 455188.0,
       "situacao_api": "Ativo",
       "id_api": 799635,
+      "fornecedor": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
+      "documento": "33.739.848/0001-96",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -4078,6 +4521,8 @@
       "valor_global_teto": 299999.82,
       "situacao_api": "Ativo",
       "id_api": 799787,
+      "fornecedor": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
+      "documento": "33.739.848/0001-96",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -4133,6 +4578,8 @@
       "valor_global_teto": 159999.56,
       "situacao_api": "Ativo",
       "id_api": 799804,
+      "fornecedor": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
+      "documento": "33.739.848/0001-96",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -4188,6 +4635,8 @@
       "valor_global_teto": 69893.0,
       "situacao_api": "Ativo",
       "id_api": 799842,
+      "fornecedor": "MECANICA NOVA WGD LTDA",
+      "documento": "07.582.357/0001-74",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -4243,6 +4692,8 @@
       "valor_global_teto": 19840.0,
       "situacao_api": "Ativo",
       "id_api": 449390,
+      "fornecedor": "CHADA COMERCIO E SERVICOS LTDA",
+      "documento": "02.478.800/0001-48",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -4298,6 +4749,8 @@
       "valor_global_teto": 80943.42,
       "situacao_api": "Ativo",
       "id_api": 476735,
+      "fornecedor": "R L P COMERCIO E SERVICOS LTDA",
+      "documento": "14.892.351/0001-69",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -4355,6 +4808,8 @@
       "valor_global_teto": 6192.0,
       "situacao_api": "Ativo",
       "id_api": 257656,
+      "fornecedor": "IVM TELECOMUNICACOES LTDA",
+      "documento": "10.285.037/0001-67",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -4412,6 +4867,8 @@
       "valor_global_teto": 85066.89,
       "situacao_api": "Ativo",
       "id_api": 844957,
+      "fornecedor": "GELAR DA VILA REFRIGERACAO E SERVICOS LTDA",
+      "documento": "07.493.769/0001-38",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -4467,6 +4924,8 @@
       "valor_global_teto": 3587.95,
       "situacao_api": "Ativo",
       "id_api": 262453,
+      "fornecedor": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
+      "documento": "34.028.316/0002-94",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -4524,6 +4983,8 @@
       "valor_global_teto": 14013.84,
       "situacao_api": "Ativo",
       "id_api": 271434,
+      "fornecedor": "EMPRESA BRASIL DE COMUNICACAO S.A. - EBC",
+      "documento": "09.168.704/0001-42",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -4579,6 +5040,8 @@
       "valor_global_teto": 9000.0,
       "situacao_api": "Ativo",
       "id_api": 543596,
+      "fornecedor": "MSIS INFORMATICA LTDA",
+      "documento": "13.605.918/0001-06",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -4636,6 +5099,8 @@
       "valor_global_teto": 500000.56,
       "situacao_api": "Ativo",
       "id_api": 907563,
+      "fornecedor": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
+      "documento": "33.739.848/0001-96",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -4693,6 +5158,8 @@
       "valor_global_teto": 500702.32,
       "situacao_api": "Ativo",
       "id_api": 908283,
+      "fornecedor": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
+      "documento": "33.739.848/0001-96",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -4750,6 +5217,8 @@
       "valor_global_teto": 399999.87,
       "situacao_api": "Ativo",
       "id_api": 908580,
+      "fornecedor": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
+      "documento": "33.739.848/0001-96",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -4807,6 +5276,8 @@
       "valor_global_teto": 120006.0,
       "situacao_api": "Ativo",
       "id_api": 149076,
+      "fornecedor": "ECOS TURISMO LTDA",
+      "documento": "06.157.430/0001-06",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -4864,6 +5335,8 @@
       "valor_global_teto": 196108.8,
       "situacao_api": "Ativo",
       "id_api": 150436,
+      "fornecedor": "DELURB AMBIENTAL LTDA",
+      "documento": "24.219.106/0001-49",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -4921,6 +5394,8 @@
       "valor_global_teto": 1149999.74,
       "situacao_api": "Ativo",
       "id_api": 993721,
+      "fornecedor": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
+      "documento": "33.739.848/0001-96",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -4978,6 +5453,8 @@
       "valor_global_teto": 3888.0,
       "situacao_api": "Ativo",
       "id_api": 310423,
+      "fornecedor": "ASAE SERVICOS ELETRICOS LTDA",
+      "documento": "45.502.808/0001-05",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -5033,6 +5510,8 @@
       "valor_global_teto": 1176235.0,
       "situacao_api": "Ativo",
       "id_api": 1057690,
+      "fornecedor": "STELLANTIS AUTOMOVEIS BRASIL LTDA.",
+      "documento": "16.701.716/0001-56",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -5088,6 +5567,8 @@
       "valor_global_teto": 650000.0,
       "situacao_api": "Ativo",
       "id_api": 1064534,
+      "fornecedor": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
+      "documento": "33.739.848/0001-96",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -5145,6 +5626,8 @@
       "valor_global_teto": 199532.2,
       "situacao_api": "Ativo",
       "id_api": 573074,
+      "fornecedor": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
+      "documento": "17.858.631/0001-49",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -5202,6 +5685,8 @@
       "valor_global_teto": 921975.48,
       "situacao_api": "Ativo",
       "id_api": 89497,
+      "fornecedor": "LIGHT SERVICOS DE ELETRICIDADE S A",
+      "documento": "60.444.437/0001-46",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -5259,6 +5744,8 @@
       "valor_global_teto": 836079.12,
       "situacao_api": "Ativo",
       "id_api": 476215,
+      "fornecedor": "F.AB. ZONA OESTE S.A.",
+      "documento": "14.863.079/0001-99",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -5328,6 +5815,8 @@
       "valor_global_teto": 4000.01,
       "situacao_api": "Ativo",
       "id_api": 955621,
+      "fornecedor": "AJAX R2 COMERCIO DE MATERIAS E SERVICOS LTDA",
+      "documento": "46.143.523/0001-98",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -5385,6 +5874,8 @@
       "valor_global_teto": 4999.89,
       "situacao_api": "Ativo",
       "id_api": 955623,
+      "fornecedor": "SANTOS & LIMA SOLUCOES LTDA",
+      "documento": "55.755.189/0001-14",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -5442,6 +5933,8 @@
       "valor_global_teto": 10988.32,
       "situacao_api": "Ativo",
       "id_api": 955632,
+      "fornecedor": "AJAX R2 COMERCIO DE MATERIAS E SERVICOS LTDA",
+      "documento": "46.143.523/0001-98",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -5499,6 +5992,8 @@
       "valor_global_teto": 800.94,
       "situacao_api": "Ativo",
       "id_api": 955651,
+      "fornecedor": "MAVAN EQUIPAMENTOS E SERVICOS CONTRA INCENDIO LTDA",
+      "documento": "46.777.870/0001-72",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -5556,6 +6051,8 @@
       "valor_global_teto": 2522.5,
       "situacao_api": "Ativo",
       "id_api": 955667,
+      "fornecedor": "BONANZA SOLUCOES AMBIENTAIS LTDA",
+      "documento": "03.912.365/0001-80",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -5613,6 +6110,8 @@
       "valor_global_teto": 407.05,
       "situacao_api": "Ativo",
       "id_api": 955689,
+      "fornecedor": "BONANZA SOLUCOES AMBIENTAIS LTDA",
+      "documento": "03.912.365/0001-80",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -5670,6 +6169,8 @@
       "valor_global_teto": 255.55,
       "situacao_api": "Ativo",
       "id_api": 955713,
+      "fornecedor": "BONANZA SOLUCOES AMBIENTAIS LTDA",
+      "documento": "03.912.365/0001-80",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -5727,6 +6228,8 @@
       "valor_global_teto": 537.58,
       "situacao_api": "Ativo",
       "id_api": 247823,
+      "fornecedor": "FEDERAL TELECOM E SERVICOS LTDA",
+      "documento": "11.655.954/0001-59",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -5782,6 +6285,8 @@
       "valor_global_teto": 2400.0,
       "situacao_api": "Ativo",
       "id_api": 848313,
+      "fornecedor": "AM21 AUTO PECAS E MOTORES LTDA",
+      "documento": "29.381.249/0001-76",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -5842,6 +6347,8 @@
       "valor_global_teto": 27343.0,
       "situacao_api": "Ativo",
       "id_api": 848351,
+      "fornecedor": "P.S.T. GAZ COMERCIO E TRANSPORTES LTDA",
+      "documento": "02.763.978/0001-30",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -5902,6 +6409,8 @@
       "valor_global_teto": 4800.0,
       "situacao_api": "Ativo",
       "id_api": 848383,
+      "fornecedor": "FIEIS DA TERRA ATACADISTA LTDA",
+      "documento": "04.906.377/0001-65",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -5962,6 +6471,8 @@
       "valor_global_teto": 5690.2,
       "situacao_api": "Ativo",
       "id_api": 848398,
+      "fornecedor": "VISIONARIA COMERCIO E SERVICOS EM GERAL LTDA",
+      "documento": "09.211.999/0001-92",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -6019,6 +6530,8 @@
       "valor_global_teto": 9613.0,
       "situacao_api": "Ativo",
       "id_api": 848407,
+      "fornecedor": "COMALTA COMERCIO DE ALIMENTOS LTDA",
+      "documento": "10.787.920/0001-55",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -6079,6 +6592,8 @@
       "valor_global_teto": 197.0,
       "situacao_api": "Ativo",
       "id_api": 848424,
+      "fornecedor": "FRISMAR LTDA",
+      "documento": "10.863.930/0001-22",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -6139,6 +6654,8 @@
       "valor_global_teto": 27818.66,
       "situacao_api": "Ativo",
       "id_api": 647073,
+      "fornecedor": "SANIPLAN ENGENHARIA E SERVICOS AMBIENTAIS LTDA",
+      "documento": "42.168.781/0001-78",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -6196,6 +6713,8 @@
       "valor_global_teto": 117061.6,
       "situacao_api": "Ativo",
       "id_api": 649479,
+      "fornecedor": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
+      "documento": "33.739.848/0001-96",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -6253,6 +6772,8 @@
       "valor_global_teto": 9656.8,
       "situacao_api": "Ativo",
       "id_api": 649484,
+      "fornecedor": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
+      "documento": "33.739.848/0001-96",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -6310,6 +6831,8 @@
       "valor_global_teto": 112816.8,
       "situacao_api": "Ativo",
       "id_api": 649500,
+      "fornecedor": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
+      "documento": "33.739.848/0001-96",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -6367,6 +6890,8 @@
       "valor_global_teto": 2418848.45,
       "situacao_api": "Ativo",
       "id_api": 615660,
+      "fornecedor": "GENAP EMPREENDIMENTOS LTDA",
+      "documento": "33.323.653/0001-60",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -6424,6 +6949,8 @@
       "valor_global_teto": 650218.47,
       "situacao_api": "Ativo",
       "id_api": 318941,
+      "fornecedor": "DF TURISMO E EVENTOS LTDA",
+      "documento": "07.832.586/0001-08",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -6481,6 +7008,8 @@
       "valor_global_teto": 2000.0,
       "situacao_api": "Ativo",
       "id_api": 227814,
+      "fornecedor": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
+      "documento": "34.028.316/0002-94",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -6538,6 +7067,8 @@
       "valor_global_teto": 82461.12,
       "situacao_api": "Ativo",
       "id_api": 232276,
+      "fornecedor": "DELURB AMBIENTAL LTDA",
+      "documento": "24.219.106/0001-49",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -6593,6 +7124,8 @@
       "valor_global_teto": 11617.2,
       "situacao_api": "Ativo",
       "id_api": 342438,
+      "fornecedor": "CS E CS COMERCIO E SERVICOS LTDA",
+      "documento": "01.165.267/0001-00",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -6650,6 +7183,8 @@
       "valor_global_teto": 73459.06,
       "situacao_api": "Ativo",
       "id_api": 908197,
+      "fornecedor": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
+      "documento": "17.858.631/0001-49",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -6707,6 +7242,8 @@
       "valor_global_teto": 8000.0,
       "situacao_api": "Ativo",
       "id_api": 74196,
+      "fornecedor": "LIGHT SERVICOS DE ELETRICIDADE S A",
+      "documento": "60.444.437/0001-46",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -6776,6 +7313,8 @@
       "valor_global_teto": 110043.92,
       "situacao_api": "Ativo",
       "id_api": 289519,
+      "fornecedor": "MERU VIAGENS LTDA",
+      "documento": "09.215.207/0001-58",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -6834,6 +7373,8 @@
       "valor_global_teto": 1790475.7,
       "situacao_api": "Ativo",
       "id_api": 155297,
+      "fornecedor": "PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA",
+      "documento": "05.340.639/0001-30",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -6891,6 +7432,8 @@
       "valor_global_teto": 5160.0,
       "situacao_api": "Ativo",
       "id_api": 586653,
+      "fornecedor": "EMPRESA BRASIL DE COMUNICACAO S.A. - EBC",
+      "documento": "09.168.704/0001-42",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -6946,6 +7489,8 @@
       "valor_global_teto": 13757.0,
       "situacao_api": "Ativo",
       "id_api": 193787,
+      "fornecedor": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
+      "documento": "34.028.316/0002-94",
       "responsaveis": [
        {
         "nome": "Thiago Felipe dos Santos Siqueira",
@@ -7001,6 +7546,8 @@
       "valor_global_teto": 267183.0,
       "situacao_api": "Ativo",
       "id_api": 125106,
+      "fornecedor": "AGUAS DO RIO 4 SPE S.A",
+      "documento": "42.644.220/0001-06",
       "responsaveis": [
        {
         "nome": "Thiago Felipe dos Santos Siqueira",
@@ -7070,6 +7617,8 @@
       "valor_global_teto": 4787.64,
       "situacao_api": "Ativo",
       "id_api": 264901,
+      "fornecedor": "DESCNET TELECOMUNICACOES LTDA",
+      "documento": "22.366.517/0001-31",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -7128,6 +7677,8 @@
       "valor_global_teto": 360000.0,
       "situacao_api": "Ativo",
       "id_api": 147795,
+      "fornecedor": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
+      "documento": "34.028.316/0007-07",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -7188,6 +7739,8 @@
       "valor_global_teto": 360000.0,
       "situacao_api": "Ativo",
       "id_api": 147993,
+      "fornecedor": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
+      "documento": "34.028.316/0007-07",
       "responsaveis": [
        {
         "nome": "Jose Vinicius de Morais Parente",
@@ -7243,6 +7796,8 @@
       "valor_global_teto": 125379.21,
       "situacao_api": "Ativo",
       "id_api": 1023067,
+      "fornecedor": "FORTIX ENGENHARIA E SOLUCOES LTDA",
+      "documento": "59.761.132/0001-89",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -7300,6 +7855,8 @@
       "valor_global_teto": 657506.88,
       "situacao_api": "Ativo",
       "id_api": 303289,
+      "fornecedor": "RIO+ SANEAMENTO BL3 S.A",
+      "documento": "42.292.007/0001-74",
       "responsaveis": [
        {
         "nome": "Jose Vinicius de Morais Parente",
@@ -7353,6 +7910,8 @@
       "valor_global_teto": 423200.16,
       "situacao_api": "Ativo",
       "id_api": 329307,
+      "fornecedor": "LIGHT SERVICOS DE ELETRICIDADE S A",
+      "documento": "60.444.437/0001-46",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -7410,6 +7969,8 @@
       "valor_global_teto": 100000.0,
       "situacao_api": "Ativo",
       "id_api": 581564,
+      "fornecedor": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
+      "documento": "17.858.631/0001-49",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -7467,6 +8028,8 @@
       "valor_global_teto": 44860.0,
       "situacao_api": "Ativo",
       "id_api": 839104,
+      "fornecedor": "EMPRESA BRASIL DE COMUNICACAO S.A. - EBC",
+      "documento": "09.168.704/0001-42",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -7524,6 +8087,8 @@
       "valor_global_teto": 27600.0,
       "situacao_api": "Ativo",
       "id_api": 1017563,
+      "fornecedor": "VICMA COMERCIO DE EQUIPAMENTOS PARA ESCRITORIO LTDA",
+      "documento": "05.630.085/0001-05",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -7581,6 +8146,8 @@
       "valor_global_teto": 6074.0,
       "situacao_api": "Ativo",
       "id_api": 74158,
+      "fornecedor": "IMPRENSA NACIONAL",
+      "documento": "04.196.645/0001-00",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -7655,6 +8222,8 @@
       "valor_global_teto": 800000.0,
       "situacao_api": "Ativo",
       "id_api": 735825,
+      "fornecedor": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
+      "documento": "17.858.631/0001-49",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -7712,6 +8281,8 @@
       "valor_global_teto": 10000.0,
       "situacao_api": "Ativo",
       "id_api": 397139,
+      "fornecedor": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
+      "documento": "34.028.316/0002-94",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -7770,6 +8341,8 @@
       "valor_global_teto": 239991.0,
       "situacao_api": "Ativo",
       "id_api": 908627,
+      "fornecedor": "GENAP EMPREENDIMENTOS LTDA",
+      "documento": "33.323.653/0001-60",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -7827,6 +8400,8 @@
       "valor_global_teto": 369900.0,
       "situacao_api": "Ativo",
       "id_api": 932401,
+      "fornecedor": "DOHLER S.A.",
+      "documento": "84.683.408/0001-03",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -7884,6 +8459,8 @@
       "valor_global_teto": 544870.0,
       "situacao_api": "Ativo",
       "id_api": 932358,
+      "fornecedor": "MEIAS LUCKSON LTDA",
+      "documento": "22.183.594/0001-56",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -7941,6 +8518,8 @@
       "valor_global_teto": 101000.0,
       "situacao_api": "Ativo",
       "id_api": 960619,
+      "fornecedor": "GENERAL MOTORS DO BRASIL LTDA",
+      "documento": "59.275.792/0001-50",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -7998,6 +8577,8 @@
       "valor_global_teto": 120012.0,
       "situacao_api": "Ativo",
       "id_api": 946933,
+      "fornecedor": "ADRIMATH COMERCIO E SERVICOS LTDA",
+      "documento": "49.236.713/0001-48",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -8055,6 +8636,8 @@
       "valor_global_teto": 1112950.0,
       "situacao_api": "Ativo",
       "id_api": 954397,
+      "fornecedor": "MANUTECOM - MANUTENCAO DE INFRAESTRUTURAS LTDA",
+      "documento": "35.818.372/0001-04",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -8112,6 +8695,8 @@
       "valor_global_teto": 351114.0,
       "situacao_api": "Ativo",
       "id_api": 960627,
+      "fornecedor": "GIANCARLO PERES BOLDARINE LTDA",
+      "documento": "09.479.822/0001-71",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -8169,6 +8754,8 @@
       "valor_global_teto": 739603.04,
       "situacao_api": "Ativo",
       "id_api": 162437,
+      "fornecedor": "REFRIRIO INSTALACOES FRIGORIFICAS LTDA",
+      "documento": "02.563.753/0001-30",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -8226,6 +8813,8 @@
       "valor_global_teto": 1142670.0,
       "situacao_api": "Ativo",
       "id_api": 1000672,
+      "fornecedor": "RLH INDUSTRIA E COMERCIO LTDA",
+      "documento": "82.122.342/0001-49",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -8283,6 +8872,8 @@
       "valor_global_teto": 133900.0,
       "situacao_api": "Ativo",
       "id_api": 1000634,
+      "fornecedor": "THB ENGENHARIA E CONSTRUCOES LTDA",
+      "documento": "31.197.715/0001-00",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -8340,6 +8931,8 @@
       "valor_global_teto": 900000.0,
       "situacao_api": "Ativo",
       "id_api": 1000683,
+      "fornecedor": "AGUAS DO RIO 4 SPE S.A",
+      "documento": "42.644.220/0001-06",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -8397,6 +8990,8 @@
       "valor_global_teto": 254445.1,
       "situacao_api": "Ativo",
       "id_api": 1023728,
+      "fornecedor": "TECNOELETRICA ARPEMON LTDA",
+      "documento": "33.930.108/0001-32",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -8454,6 +9049,8 @@
       "valor_global_teto": 257000.0,
       "situacao_api": "Ativo",
       "id_api": 1021032,
+      "fornecedor": "DX2 ENGENHARIA LTDA",
+      "documento": "33.493.603/0001-21",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -8511,6 +9108,8 @@
       "valor_global_teto": 42096.0,
       "situacao_api": "Ativo",
       "id_api": 1070384,
+      "fornecedor": "MAQLIDER RIO SERVICOS E COMERCIO EM GERAL LTDA",
+      "documento": "08.312.567/0001-05",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -8568,6 +9167,8 @@
       "valor_global_teto": 184500.0,
       "situacao_api": "Ativo",
       "id_api": 1072024,
+      "fornecedor": "DELURB AMBIENTAL LTDA",
+      "documento": "24.219.106/0001-49",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -8625,6 +9226,8 @@
       "valor_global_teto": 700000.0,
       "situacao_api": "Ativo",
       "id_api": 591975,
+      "fornecedor": "AGUAS DO RIO 4 SPE S.A",
+      "documento": "42.644.220/0001-06",
       "responsaveis": [
        {
         "papel": "Gestor",
@@ -8682,7 +9285,7 @@
   ],
   "ressalvas": [],
   "fonte": "API pública do Contratos.gov.br (/contrato/ug/{ug}), UG 160 de cada OMDS",
-  "regra": "vigente = fim da vigência na data da coleta ou depois; valor global como teto do instrumento; sem fornecedor nem CNPJ; empenhado da API não exibido (a execução vem do TG)"
+  "regra": "vigente = fim da vigência na data da coleta ou depois; valor global como teto do instrumento; com fornecedor e documento (CPF mascarado); empenhado da API não exibido (a execução vem do TG)"
  },
  "avisos": {
   "por_omds": {
