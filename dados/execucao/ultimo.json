@@ -4,11 +4,11 @@
 "origem": [
 {
 "arquivo": "2026-12-02_emissao_sem_pessoa.tsv (assinatura do TG via ponte)",
-"sha256": "229f042ca4d9c344a03535cf52f3f004ce4a30c7f56dc957016df0c11389d8b5"
+"sha256": "589e6c7d2c754146c26df8f166196c146c6758a4613e4042c4ef1f9cd7d64d3a"
 },
 {
 "arquivo": "2026-12-02_info_complementar.tsv (assinatura do TG via ponte)",
-"sha256": "e199fe19106003477df6f738a6292f9b559b703717174b7c3f2a8bc210c2ec3e"
+"sha256": "7b9d265022c6ae0e8e36946f243e86d6a6c5dd44861a69083c026a4a7304bef6"
 }
 ],
 "regra_vinculo": "2.0",
