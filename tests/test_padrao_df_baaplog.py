@@ -77,6 +77,8 @@ def test_pagina_sem_favorecido_nao_quebra(tmp_path):
                 b.click()
                 det = pg.locator("#" + b.get_attribute("aria-controls")).inner_text()
                 assert not erros
+                # brasão no título de cada tabela de restos a pagar, também com chave ≠ rótulo (1oDSup, DCMun, BaApLog)
+                assert pg.evaluate("document.querySelectorAll('#rpano h3.cb img.brm').length") == 6
                 assert "objeto não disponível" in det and "Favorecido" in det and "—" in det
                 sw, cw = pg.evaluate("[document.documentElement.scrollWidth, document.documentElement.clientWidth]")
                 assert sw <= cw
