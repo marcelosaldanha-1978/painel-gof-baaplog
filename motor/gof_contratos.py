@@ -9,10 +9,10 @@ Regras (especificação P-003 v0.1; responsáveis e vigência trazidos do painel
   - vigente = `vigencia_fim` >= hoje (não `situacao == "Ativo"`: «ativo» não é «vigente»);
   - só despesa; campos exibidos: número, tipo, objeto (200 car.), vigência, dias para vencer, faixa, valor global
     «como teto» (o valor do instrumento, não o que foi executado);
-  - fornecedor e CNPJ só com o favorecido liberado no config (na BaApLog, não liberado); sem a liberação, CPF/CNPJ
+  - fornecedor e CNPJ só com o favorecido liberado no config (regra dos painéis: liberado, CPF de pessoa física mascarado); sem a liberação, CPF/CNPJ
     no texto do objeto é apagado e, se o contratado for pessoa física, o objeto inteiro é omitido;
-  - gestor e fiscais (Dec. 11.246, arts. 21 a 24): nome e BI de designação, NUNCA o CPF, com o favorecido liberado ou
-    com o bloco `contratos_responsaveis` ligado (decisão do usuário de 01/12/2026 para a BaApLog);
+  - gestor e fiscais (Dec. 11.246, arts. 21 a 24): nome e BI de designação, NUNCA o CPF, só com o favorecido liberado
+    (o bloco `contratos_responsaveis` saiu em 02/12/2026: sincronização inicial com o padrão);
   - o empenhado que a API informa NÃO é exibido (indício; diverge do TG). Contratos × execução virá do TG.
 Falha da API numa OMDS -> a OMDS sai com `indisponivel` e ressalva; as demais seguem. Falha em todas -> nada escrito.
 """
@@ -189,14 +189,13 @@ def coletar_hist(id_api):
 
 def montar(hoje, ler=coletar, config=None, ler_resp=None, ler_hist=None):
     """-> dict de contratos.json; `ler(ug)` devolve a lista da API (trocável nos testes).
-    Responsáveis (gestor e fiscais, sem CPF) com o favorecido liberado ou o bloco `contratos_responsaveis` ligado;
-    `ler_resp(id)` trocável nos testes."""
+    Responsáveis (gestor e fiscais, sem CPF) só com o favorecido liberado no config; `ler_resp(id)` trocável nos testes."""
     if ler_resp is None and ler is coletar:
         ler_resp = coletar_resp
     if ler_hist is None and ler is coletar:
         ler_hist = coletar_hist
     tab = vig.tabela()
-    if not (cfg.dados_pessoais(config)["favorecido"] or cfg.bloco_ligado("contratos_responsaveis", config)):
+    if not cfg.dados_pessoais(config)["favorecido"]:
         ler_resp = None
     por_omds, ressalvas = [], []
     for o in cfg.omds(config):

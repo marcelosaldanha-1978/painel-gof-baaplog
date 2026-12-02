@@ -100,3 +100,11 @@ def test_numero_e_chave_com_cpf():
     assert vs.cpf_inteiro_em_json({"x": 52998224725}) == ["/x"]
     assert vs.cpf_inteiro_em_json({"52998224725": 1}) == ["/(chave)"]
     assert vs.cpf_inteiro_em_json({"x": 12345678900, "v": 1234.5, "b": True}) == []
+
+
+def test_recalcular_so_com_a_variavel(monkeypatch):
+    """Disparo manual «recalcular»: só com GOF_RECALCULAR=1 (espelho do teste do padrão, sincronização de 02/12/2026)."""
+    monkeypatch.delenv("GOF_RECALCULAR", raising=False)
+    assert not cfg.recalcular()
+    monkeypatch.setenv("GOF_RECALCULAR", "1")
+    assert cfg.recalcular()

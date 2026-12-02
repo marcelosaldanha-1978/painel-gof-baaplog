@@ -22,7 +22,7 @@
   "referencia_regional": null,
   "rp_ano_inicial": 2023,
   "concentracao_limiar_pct": 40,
-  "blocos": {"carteira_gcalc": true, "pncp_atas": true, "capacidade": true, "dispensa": true, "rp_por_ano": true, "contratos": true, "contratos_responsaveis": true, "vedados_rpnp": true},
+  "blocos": {"carteira_gcalc": true, "pncp_atas": true, "capacidade": true, "dispensa": true, "rp_por_ano": true, "contratos": true, "vedados_rpnp": true},
   "janelas": {"execucao_desde": "2026-04-01", "portal_desde": "2026-09-28",
               "contratacoes": [["2025-09-01", "2025-12-31"], ["2026-01-01", "2026-06-30"], ["2026-07-01", null]]},
   "assinaturas_tg": {"prefixo_assunto": "GOF-BaApLog-CONF-", "ponte": "ponte do TG da BaApLog",
