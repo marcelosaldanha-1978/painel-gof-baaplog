@@ -3,6 +3,7 @@ sem os blocos do GCALC, com dados FICTÍCIOS marcados (tests/dados/exemplo_df)."
 import datetime as dt
 import json
 import os
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -88,7 +89,8 @@ def test_exemplo_df_monta_sem_blocos_do_gcalc(tmp_path):
     assert "<title>Painel GOF-DF</title>" in pagina
     assert 'var NOME={DF:"DF",AGR:"AGR",AGSP:"AGSP"};' in pagina
     assert '<p class="eyebrow">DF · 3 OMDS · 6 UG (160 e 167)</p>' in pagina  # calculada do config (02/12/2026)
-    assert "1ª RM" not in pagina  # sem referência regional no exemplo da DF
+    # sem referência regional gerada pela página no exemplo da DF (o texto das NE, que vem do TG, pode citar a 1ª RM)
+    assert "1ª RM" not in re.sub(r'<script type="application/json" id="dados">.*?</script>', "", pagina, flags=re.S)
     _rodar([str(MOTOR / "recalculo_independente.py"), "--dados", str(saida / "dados.json"), "--extrato", str(EXTRATO_DF),
             "--hoje", HOJE.isoformat()], env)
     _rodar([str(MOTOR / "verificar_saida.py"), "--saida", str(saida)], env)
