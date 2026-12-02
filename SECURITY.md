@@ -70,12 +70,12 @@ flowchart TB
 
 | | |
 |---|---|
-| **O quê** | token *fine-grained* do GitHub «Painel 21EM - ponte Apps Script», ampliado para este repositório |
+| **O quê** | token *fine-grained* do GitHub «painel-gof-baaplog-disparo» (até 01/12/2026 chamado «Painel 21EM - ponte Apps Script») |
 | **Onde fica** | **fora do GitHub**: na propriedade `GITHUB_DISPATCH_TOKEN` do Apps Script do GOF (conta Google do usuário); nunca no código nem no git |
-| **Alcance** | só `painel-gof-baaplog` e `painel-21em-catrimani`; permissões *Contents: read and write* e *Metadata: read* |
+| **Alcance** | só `painel-gof-baaplog` (desde 01/12/2026; antes também o `painel-21em-catrimani`, arquivado); permissões *Contents: read and write* e *Metadata: read* |
 | **Para quê** | `v2PonteTG` aciona a montagem (`repository_dispatch`, tipo `csv-chegou`) assim que grava arquivo novo, em vez de esperar a agenda do GitHub, que atrasa horas |
 | **Validade** | **04/01/2027** (expira sozinho); revogar antes se o painel for arquivado |
-| **Risco aceito** | quem obtiver o token pode alterar o código deste repositório (e, por ele, a página); mitigado por ficar só na conta Google do usuário, pelo alcance de dois repositórios e pela validade curta |
+| **Risco aceito** | quem obtiver o token pode alterar o código deste repositório (e, por ele, a página); mitigado por ficar só na conta Google do usuário, pelo alcance de um só repositório e pela validade curta |
 | **Sem o token** | nada quebra: `v2PonteTG` registra «sem token, fica a agenda» e a montagem sai pela agenda |
 
 ---
