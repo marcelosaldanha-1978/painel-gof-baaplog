@@ -65,6 +65,10 @@ MODOS_CPF = ("mascarado", "completo")
 SEP_CPF = r"[\s.\u2013\u2014]?"          # espaço, ponto ou travessão entre os grupos
 SEP_DV = r"[\s.\-\u2013\u2014/]?"        # antes do dígito verificador, também hífen e barra
 _RE_CPF = re.compile(r"(?<![\d*])(\d{3})" + SEP_CPF + r"(\d{3})" + SEP_CPF + r"(\d{3})" + SEP_DV + r"(\d{2})(?![\d*])")
+# texto de fora (PNCP, contratos): também hífen entre os grupos; só vale com o DV de CPF conferido (mascarar_cpf_dv)
+_RE_CPF_LARGO = re.compile(r"(?<![\d*])(\d{3})[\s.\-–—]?(\d{3})[\s.\-–—]?(\d{3})" + SEP_DV + r"(\d{2})(?![\d*])")
+# hash (sha256, md5) guardado como texto: nunca é CPF e não pode ser alterado
+_RE_HASH = re.compile(r"(?<![0-9a-fA-F])[0-9a-fA-F]{32,}(?![0-9a-fA-F])")
 
 
 def dados_pessoais(caminho=None):
@@ -83,6 +87,47 @@ def mascarar_cpf(texto, modo="mascarado"):
     if modo == "completo":
         return texto
     return _RE_CPF.sub(lambda m: "***.%s.%s-**" % (m.group(2), m.group(3)), str(texto))
+
+
+def cpf_valido(digitos):
+    """11 dígitos com os dois dígitos verificadores de CPF certos (sequência repetida não conta)."""
+    d = [int(c) for c in re.sub(r"\D", "", str(digitos))]
+    if len(d) != 11 or len(set(d)) == 1:
+        return False
+    for n in (9, 10):
+        if (sum(d[i] * (n + 1 - i) for i in range(n)) * 10) % 11 % 10 != d[n]:
+            return False
+    return True
+
+
+def mascarar_cpf_dv(texto):
+    """Só os 11 dígitos com DV de CPF válido viram ***.ddd.ddd-** — para texto vindo de fora (PNCP, contratos), onde
+    outros números de 11 dígitos (códigos, catálogos) não podem ser tocados. CPF de MEI vem no próprio nome do fornecedor."""
+    def troca(m):
+        return "***.%s.%s-**" % (m.group(2), m.group(3)) if cpf_valido(m.group(0)) else m.group(0)
+    # trechos de hash (sha256 etc.), inteiros ou no meio do texto, ficam como estão
+    partes = _RE_HASH.split(str(texto))
+    hashes = _RE_HASH.findall(str(texto))
+    out = [_RE_CPF_LARGO.sub(troca, partes[0])]
+    for h, resto in zip(hashes, partes[1:], strict=True):
+        out += [h, _RE_CPF_LARGO.sub(troca, resto)]
+    return "".join(out)
+
+
+def tem_cpf_inteiro(texto):
+    """True se o texto tem 11 dígitos com DV de CPF válido fora de trecho de hash."""
+    return any(cpf_valido(m.group(0)) for parte in _RE_HASH.split(str(texto)) for m in _RE_CPF_LARGO.finditer(parte))
+
+
+def mascarar_cpf_json(obj):
+    """Cópia do objeto JSON com mascarar_cpf_dv em todo texto (chaves ficam). Números não são tocados."""
+    if isinstance(obj, dict):
+        return {k: mascarar_cpf_json(v) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [mascarar_cpf_json(v) for v in obj]
+    if isinstance(obj, str):
+        return mascarar_cpf_dv(obj)
+    return obj
 
 
 def pasta_ponte(caminho=None):

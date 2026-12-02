@@ -353,7 +353,7 @@ def main(argv=None):
              "resumo": resumo, "itens": linhas, "itens_nao_lidos": nao_lidos, "contratos": ctr}
     log["itens_nao_lidos"] = len(nao_lidos)
     with open(a.saida, "w", encoding="utf-8") as f:
-        json.dump(saida, f, ensure_ascii=False, indent=1)
+        json.dump(cfg.mascarar_cpf_json(saida), f, ensure_ascii=False, indent=1)  # CPF de MEI no nome do fornecedor (P-096)
     print(json.dumps({"coleta": log, "resumo": resumo}, ensure_ascii=False, indent=1))
 
 

@@ -70,6 +70,8 @@ jobs:
           cp saida/capacidade.json dados/capacidade/ultimo.json
           (cd "dados/capacidade/$dia" && sha256sum capacidade.json > SHA256SUMS)
           git add dados/capacidade
+          # portão: nenhum CPF inteiro (DV válido) no JSON público (P-096, 02/12/2026)
+          git diff --cached --name-only -z -- '*.json' | xargs -0 -r python motor/verificar_saida.py --json
           if git diff --cached --quiet; then echo "sem mudanca"; exit 0; fi
           git commit --quiet -m "capacidade: $dia (run ${GITHUB_RUN_ID})"
           git pull --quiet --rebase origin main

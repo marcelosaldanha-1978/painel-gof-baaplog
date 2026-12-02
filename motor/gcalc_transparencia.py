@@ -72,7 +72,9 @@ def so_digitos(s):
 def norm_nome(s):
     """Nome de favorecido normalizado (sem acento, so letras e digitos, maiusculas) para casar com a ficha quando nao ha CNPJ."""
     import unicodedata
-    t = unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode().upper()
+    # CPF (inteiro ou mascarado) no nome de MEI sai antes de comparar: a ficha guarda o nome mascarado (P-096)
+    s = re.sub(r"(?<![\d*])(?:\d{3}[\s.]?\d{3}[\s.]?\d{3}[\s.\-/]?\d{2}|\*{3}\.\d{3}\.\d{3}-\*{2})(?![\d*])", "", str(s or ""))
+    t = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().upper()
     return re.sub(r"[^A-Z0-9]", "", t)
 
 

@@ -23,6 +23,7 @@ from pathlib import Path
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import gof_config as cfg  # noqa: E402
 import gof_painel as gp  # noqa: E402
 
 UA = {"Accept": "application/json", "User-Agent": "GOF-BaApLog fichas-pncp"}
@@ -97,7 +98,8 @@ def main(argv=None):
               "| atas", len(((r or {}).get("atas") or {}).get("data") or []), flush=True)
     out = {"coletado_em": dt.datetime.now().isoformat(timespec="seconds"), "fonte": "PNCP, API de consulta e API pncp/v1",
            "carteira": Path(o.carteira).name, "processos": procs, "dados": dados}
-    Path(o.saida).write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
+    # CPF de MEI vem no nome do fornecedor e o PF vencedor no niFornecedor: máscara por DV antes de gravar (P-096)
+    Path(o.saida).write_text(json.dumps(cfg.mascarar_cpf_json(out), ensure_ascii=False), encoding="utf-8")
     print("gravado:", o.saida)
     return 0
 

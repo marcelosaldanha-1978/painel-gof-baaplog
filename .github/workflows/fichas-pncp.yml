@@ -63,6 +63,8 @@ jobs:
           cp saida/pncp_12_processos.json dados/pncp/ultimo.json
           (cd "dados/pncp/$dia" && sha256sum pncp_12_processos.json > SHA256SUMS)
           git add dados/pncp
+          # portão: nenhum CPF inteiro (DV válido) no JSON público (P-096, 02/12/2026)
+          git diff --cached --name-only -z -- '*.json' | xargs -0 -r python motor/verificar_saida.py --json
           if git diff --cached --quiet; then echo "sem mudanca"; exit 0; fi
           git commit --quiet -m "fichas PNCP: $dia (run ${GITHUB_RUN_ID})"
           git pull --quiet --rebase origin main  # um push feito durante a gravacao nao derruba o registro (porta da DF, 26/11)
