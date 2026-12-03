@@ -13,7 +13,7 @@
 
 ---
 
-<p align="center"><img src="docs/img/credenciais.svg" alt="Quadro de credenciais: dois segredos de leitura, um token de disparo que expira em 04/01/2027, main protegida e vigia" width="100%"></p>
+<p align="center"><img src="docs/img/credenciais.svg" alt="Quadro de credenciais: dois segredos de leitura, um token de disparo que expira em 04/01/2027, main protegida e vigia (o vigia mora na ponte do Apps Script desde 03/12/2026)" width="100%"></p>
 
 ---
 
@@ -36,7 +36,7 @@ flowchart TB
     I["🌐 Página pública + histórico no git"]
     subgraph C5["5 · Depois de publicar — guardas"]
       K["🛡️ main: sem force push<br/>e sem exclusão (ruleset)"]
-      L["👁️ vigia v2: montagem, B1, régua<br/>e disparo por evento"]
+      L["👁️ vigia na ponte (Apps Script):<br/>TG, ponte, disparo, montagem e blocos"]
     end
     I --> C5
     B --> D --> E
@@ -86,9 +86,9 @@ flowchart TB
 
 | Regra | Estado conferido |
 |---|---|
-| Actions fixadas por SHA de 40 caracteres | **16 de 16** |
+| Actions fixadas por SHA de 40 caracteres | **21 de 21** |
 | `permissions: contents: read` no topo | **6 de 6** workflows |
-| Escrita só no job que grava | `contents: write` nos jobs que gravam histórico (montagem, fichas, conferência, capacidade); `pages: write` e `id-token: write` (OIDC do deploy) só na publicação; `issues: write` só no vigia |
+| Escrita só no job que grava | `contents: write` nos jobs que gravam histórico (montagem, fichas, conferência, capacidade); `pages: write` e `id-token: write` (OIDC do deploy) só na publicação |
 | `persist-credentials: false` no checkout | **6 de 6** |
 | Entradas externas só por `env` (sem `${{ }}` em `run`) | auditado pelo zizmor |
 | `zizmor` a cada push (severidade e confiança mínimas «low») | portão 7: no CI e de novo na montagem; zizmor reprovado **impede a publicação** (o push em si não exige o CI) |

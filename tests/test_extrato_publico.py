@@ -3,7 +3,8 @@
 Recalculo contra o EXTRATO PUBLICO (sem pessoa) de 06/11/2026 e as fichas PNCP de 07/11 — versionados em dados/.
 Substitui, na nuvem, os testes que dependiam dos CSV com pessoa do OneDrive (esses continuam, pulados fora do PC).
 Travas: LOG-120 (3.032 NE, R$ 63.990.398,67 nas 6 OMDS) e LOG-131 (vinculo v1.2: 85/1/83/34/196).
-Tambem: dias uteis (D17 revista), pendencias com data (D20), vigia (D18) e verificador de saida (portoes 4 e 5).
+Tambem: dias uteis (D17 revista), pendencias com data (D20) e verificador de saida (portoes 4 e 5). O teste do vigia
+v2 (D18) saiu com o gof_vigia.py em 03/12/2026: o vigia mora na ponte do TG (PonteTG.gs v1.5, repositorio padrao).
 """
 import collections
 import datetime as dt
@@ -13,7 +14,6 @@ import sys
 from pathlib import Path
 
 import gof_painel as gp
-import gof_vigia as vg
 import pytest
 
 RAIZ = Path(__file__).resolve().parents[1]
@@ -135,15 +135,6 @@ def test_verificador_de_saida_aprova_e_reprova(saida, tmp_path):
     (tmp_path / "index.html").write_text((saida / "index.html").read_text(encoding="utf-8").replace("Painel", "CPF 123.456.789-09"), encoding="utf-8")
     r = _run("verificar_saida.py", "--saida", str(tmp_path))
     assert r.returncode == 1 and "CPF" in r.stdout
-
-
-# ----------------------------------------------------------------- D18: vigia
-@pytest.mark.dados_baaplog
-def test_vigia_em_dias_uteis(saida):
-    d = json.load(open(saida / "dados.json", encoding="utf-8"))
-    assert vg.avaliar(d, dt.date(2026, 11, 9), 2)["ok"]  # segunda: montagem de sabado (1 util), B1 de sexta (1 util)
-    r = vg.avaliar(d, dt.date(2026, 11, 12), 2)  # quinta: 4 e 4 dias uteis
-    assert not r["ok"] and not r["b1_ok"] and not r["montagem_ok"]
 
 
 # ----------------------------------------------------------------- D17 revista: Portal como reserva (so quando parado E mais atual)

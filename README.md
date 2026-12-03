@@ -5,7 +5,6 @@
 <p align="center">
   <a href="https://github.com/marcelosaldanha-1978/painel-gof-baaplog/actions/workflows/montagem.yml"><img alt="Montagem e publicação" src="https://github.com/marcelosaldanha-1978/painel-gof-baaplog/actions/workflows/montagem.yml/badge.svg"></a>
   <a href="https://github.com/marcelosaldanha-1978/painel-gof-baaplog/actions/workflows/ci.yml"><img alt="CI (portão)" src="https://github.com/marcelosaldanha-1978/painel-gof-baaplog/actions/workflows/ci.yml/badge.svg"></a>
-  <a href="https://github.com/marcelosaldanha-1978/painel-gof-baaplog/actions/workflows/vigia.yml"><img alt="Vigia" src="https://github.com/marcelosaldanha-1978/painel-gof-baaplog/actions/workflows/vigia.yml/badge.svg"></a>
   <img alt="Dado pessoal: zero por construção" src="https://img.shields.io/badge/dado%20pessoal-zero%20por%20constru%C3%A7%C3%A3o-30d158">
   <img alt="Dado novo: todo dia útil" src="https://img.shields.io/badge/dado%20novo-todo%20dia%20%C3%BAtil-0a84ff">
 </p>
@@ -114,7 +113,7 @@ flowchart TB
     GA --> X["🌐 <b>Página pública</b> + dados.json<br/>GitHub Pages"]
     style P fill:#0a84ff,color:#fff,stroke:#0a84ff
     style D fill:#1d1d1f,color:#fff,stroke:#1d1d1f
-    V["👁️ vigia v2"] -.->|confere a cadeia| GA
+    V["👁️ vigia na ponte<br/>(Apps Script)"] -.->|confere a cadeia| GA
     style X fill:#30d158,color:#fff,stroke:#30d158
     style V fill:#ff9f0a,color:#fff,stroke:#ff9f0a
 ```
@@ -147,7 +146,7 @@ sequenceDiagram
 <table>
 <tr>
 <td width="33%" valign="top"><h3>📋 Resumo da execução</h3>Cada montagem deixa, na própria página da execução do Actions, uma tabela com a <b>origem</b> (evento da ponte ou agenda), se <b>publicou</b>, a <b>data dos dados</b> do B1 e da régua e o resultado da ponte, da régua e de cada portão. Sem abrir log.</td>
-<td width="33%" valign="top"><h3>👁️ Vigia v2</h3>Segunda e quinta, abre ou comenta a issue <b>VIGIA</b> se a montagem, o B1 ou a régua pararem mais de 2 dias úteis, ou se <b>chegou dado novo e a ponte não acionou</b> a montagem por evento — sinal de token vencido ou Apps Script sem autorização.</td>
+<td width="33%" valign="top"><h3>👁️ Vigia</h3>Desde 03/12/2026 mora na ponte do TG (Apps Script, <code>PonteTG.gs</code> v1.5 do repositório padrão <code>painel-gof-df</code>), fora do GitHub: de hora em hora, das 05h às 13h, confere o Gmail, a pasta da ponte e o <code>dados.json</code> desta página e manda e-mail ao responsável só quando o estado muda (TG não entregou, ponte não gravou, <b>disparo recusado</b> — token vencido —, montagem atrasada, bloco parado, fonte parada), quando volta ao normal e um «OK» por dia útil. O rodapé da página mostra a hora da última conferência do vigia.</td>
 <td width="33%" valign="top"><h3>🏷️ Faixa de status</h3>No topo da página, a data de cada fonte com a cor da idade: verde até 2 dias úteis, laranja de 3 a 5, vermelho acima de 5. Dado velho nunca se passa por novo.</td>
 </tr>
 </table>
@@ -156,8 +155,8 @@ sequenceDiagram
 flowchart LR
     M["⚙️ montagem"] --> R["📋 resumo da execução<br/>origem · datas · portões"]
     M --> P["🌐 página<br/>faixa de status por fonte"]
-    V["👁️ vigia v2<br/>seg e qui"] -->|montagem, B1 ou régua parados| I["🔔 issue VIGIA"]
-    V -->|dado novo sem disparo por evento| I
+    V["👁️ vigia na ponte<br/>05h às 13h"] -->|mudança de estado| I["✉️ e-mail ao responsável"]
+    V -->|batimento| P
     style I fill:#ff9f0a,color:#fff,stroke:#ff9f0a
     style P fill:#30d158,color:#fff,stroke:#30d158
 ```
@@ -215,7 +214,7 @@ Datas marcadas como «estimadas» no Calendário podem mudar por mensagem da D C
 | 🔵 | `ci.yml` | a cada push | portões de código |
 | 🟣 | `fichas-pncp.yml` | segunda 07:17 | pregões, atas e fornecedores (PNCP e Compras.gov) |
 | 🟠 | `conferencia.yml` | segunda 08:03 | confronto planilha × portais (só leitura) |
-| 🟡 | `vigia.yml` | segunda e quinta 08:41 | abre issue se a montagem, o B1 ou a régua pararem, ou se dado novo chegou e a ponte não acionou a montagem por evento (token vencido, Apps Script sem autorização); lembrete anual do TG |
+| 🟡 | vigia dentro da ponte (Apps Script, `PonteTG.gs` v1.5 do padrão) | de hora em hora, 05h às 13h | e-mail ao responsável na mudança de estado (TG, ponte, disparo, montagem, bloco ou fonte parados) e um «OK» por dia útil; batimento no rodapé; lembrete anual do TG |
 | ⚪ | `capacidade.yml` | segunda 02:17 | capacidade imediata de empenho em atas (no `dados.json`, fora da página) |
 
 ```mermaid
