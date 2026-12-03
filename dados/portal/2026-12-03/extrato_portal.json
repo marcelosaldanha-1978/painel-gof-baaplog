@@ -1,6 +1,6 @@
 {
 "versao": 1,
-"data_execucao": "2026-11-25",
+"data_execucao": "2026-11-27",
 "origem": "Portal da Transparência, API despesas/documentos fase 1, coleta de 2026-11-19 a 2026-12-03 em 2026-12-03",
 "regra_vinculo": "1.2",
 "campos": [
@@ -14703,16 +14703,6 @@
 "candidatos": []
 },
 {
-"documento": "160321000012026NE000153",
-"ug": "160321",
-"data": "09/07/2026",
-"valor": 134224.32,
-"modalidade": "",
-"nivel": null,
-"pregao": null,
-"candidatos": []
-},
-{
 "documento": "160329000012026NE000170",
 "ug": "160329",
 "data": "09/07/2026",
@@ -21821,16 +21811,6 @@
 ]
 },
 {
-"documento": "160321000012026NE000208",
-"ug": "160321",
-"data": "08/09/2026",
-"valor": 3195.0,
-"modalidade": "",
-"nivel": null,
-"pregao": null,
-"candidatos": []
-},
-{
 "documento": "160321000012026NE000209",
 "ug": "160321",
 "data": "08/09/2026",
@@ -23955,16 +23935,6 @@
 "ug": "160321",
 "data": "29/09/2026",
 "valor": 330.0,
-"modalidade": "",
-"nivel": null,
-"pregao": null,
-"candidatos": []
-},
-{
-"documento": "160321000012026NE000226",
-"ug": "160321",
-"data": "29/09/2026",
-"valor": 86214.0,
 "modalidade": "",
 "nivel": null,
 "pregao": null,
@@ -30738,16 +30708,6 @@
 "candidatos": []
 },
 {
-"documento": "160307000012026NE000532",
-"ug": "160307",
-"data": "25/11/2026",
-"valor": 14000.0,
-"modalidade": "",
-"nivel": null,
-"pregao": null,
-"candidatos": []
-},
-{
 "documento": "160307000012026NE000533",
 "ug": "160307",
 "data": "25/11/2026",
@@ -30866,6 +30826,218 @@
 "nivel": null,
 "pregao": null,
 "candidatos": []
+},
+{
+"documento": "160238000012026NE000487",
+"ug": "160238",
+"data": "26/11/2026",
+"valor": 2640.0,
+"modalidade": "",
+"nivel": null,
+"pregao": null,
+"candidatos": []
+},
+{
+"documento": "160238000012026NE000488",
+"ug": "160238",
+"data": "26/11/2026",
+"valor": 2118.0,
+"modalidade": "",
+"nivel": "CONFIRMADO",
+"pregao": "PE 90008/2025",
+"candidatos": [
+"PE 90008/2025"
+]
+},
+{
+"documento": "160238000012026NE000489",
+"ug": "160238",
+"data": "26/11/2026",
+"valor": 2600.0,
+"modalidade": "",
+"nivel": "CONFIRMADO",
+"pregao": "PE 90008/2025",
+"candidatos": [
+"PE 90008/2025"
+]
+},
+{
+"documento": "160238000012026NE000490",
+"ug": "160238",
+"data": "26/11/2026",
+"valor": 1940.0,
+"modalidade": "",
+"nivel": "PROVAVEL",
+"pregao": "PE 90012/2026",
+"candidatos": [
+"PE 90012/2026"
+]
+},
+{
+"documento": "160238000012026NE000491",
+"ug": "160238",
+"data": "26/11/2026",
+"valor": 1517.0,
+"modalidade": "",
+"nivel": "PROVAVEL",
+"pregao": "PE 90012/2026",
+"candidatos": [
+"PE 90012/2026"
+]
+},
+{
+"documento": "160238000012026NE000492",
+"ug": "160238",
+"data": "26/11/2026",
+"valor": 922.0,
+"modalidade": "",
+"nivel": "PROVAVEL",
+"pregao": "PE 90008/2025",
+"candidatos": [
+"PE 90008/2025"
+]
+},
+{
+"documento": "160238000012026NE000493",
+"ug": "160238",
+"data": "26/11/2026",
+"valor": 10191.81,
+"modalidade": "",
+"nivel": "CONFIRMADO",
+"pregao": "PE 90008/2025",
+"candidatos": [
+"PE 90008/2025"
+]
+},
+{
+"documento": "160238000012026NE000494",
+"ug": "160238",
+"data": "26/11/2026",
+"valor": 42707.5,
+"modalidade": "",
+"nivel": null,
+"pregao": null,
+"candidatos": []
+},
+{
+"documento": "160246000012026NE000408",
+"ug": "160246",
+"data": "26/11/2026",
+"valor": 6650.0,
+"modalidade": "",
+"nivel": null,
+"pregao": null,
+"candidatos": []
+},
+{
+"documento": "160246000012026NE000409",
+"ug": "160246",
+"data": "26/11/2026",
+"valor": 2830.31,
+"modalidade": "",
+"nivel": null,
+"pregao": null,
+"candidatos": []
+},
+{
+"documento": "160321000012026NE000153",
+"ug": "160321",
+"data": "26/11/2026",
+"valor": 133697.5,
+"modalidade": "",
+"nivel": null,
+"pregao": null,
+"candidatos": []
+},
+{
+"documento": "160321000012026NE000208",
+"ug": "160321",
+"data": "26/11/2026",
+"valor": 2007.5,
+"modalidade": "",
+"nivel": null,
+"pregao": null,
+"candidatos": []
+},
+{
+"documento": "160321000012026NE000226",
+"ug": "160321",
+"data": "26/11/2026",
+"valor": 86040.0,
+"modalidade": "",
+"nivel": null,
+"pregao": null,
+"candidatos": []
+},
+{
+"documento": "167329000012026NE000121",
+"ug": "167329",
+"data": "26/11/2026",
+"valor": 946.9,
+"modalidade": "",
+"nivel": null,
+"pregao": null,
+"candidatos": []
+},
+{
+"documento": "160321000012026NE000299",
+"ug": "160321",
+"data": "27/11/2026",
+"valor": 600000.0,
+"modalidade": "",
+"nivel": null,
+"pregao": null,
+"candidatos": []
+},
+{
+"documento": "160329000012026NE000367",
+"ug": "160329",
+"data": "27/11/2026",
+"valor": 9600.0,
+"modalidade": "",
+"nivel": null,
+"pregao": null,
+"candidatos": []
+},
+{
+"documento": "167329000012026NE000122",
+"ug": "167329",
+"data": "27/11/2026",
+"valor": 450000.0,
+"modalidade": "",
+"nivel": null,
+"pregao": null,
+"candidatos": []
+},
+{
+"documento": "167329000012026NE000123",
+"ug": "167329",
+"data": "27/11/2026",
+"valor": 75188.94,
+"modalidade": "",
+"nivel": null,
+"pregao": null,
+"candidatos": []
+},
+{
+"documento": "167329000012026NE000124",
+"ug": "167329",
+"data": "27/11/2026",
+"valor": 74811.06,
+"modalidade": "",
+"nivel": null,
+"pregao": null,
+"candidatos": []
+},
+{
+"documento": "167329000012026NE000125",
+"ug": "167329",
+"data": "27/11/2026",
+"valor": 1677.0,
+"modalidade": "",
+"nivel": null,
+"pregao": null,
+"candidatos": []
 }
 ],
 "meta": {
@@ -30873,10 +31045,10 @@
 "2026-11-19",
 "2026-12-03"
 ],
-"ne_na_janela": 28,
-"ne_zero_retiradas": 0,
+"ne_na_janela": 47,
+"ne_zero_retiradas": 3,
 "ne_fora_da_janela_mantidas": 2975,
 "pares_falhos": [],
-"coletado_em": "2026-12-03T09:32:00"
+"coletado_em": "2026-12-03T12:55:56"
 }
 }
