@@ -23,14 +23,14 @@
    "bloqueio": "2027-06-30",
    "cancelamento": "2028-12-31",
    "inscrito": 2000931.99,
-   "liquidado": 1827274.94,
+   "liquidado": 1842089.51,
    "cancelado": 40379.28,
-   "a_liquidar": 133277.77,
+   "a_liquidar": 118463.2,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 93.34
+   "indice": 94.08
   },
   {
    "omds": "BaApLog",
@@ -345,28 +345,28 @@
    "bloqueio": "2027-06-30",
    "cancelamento": "2028-12-31",
    "inscrito": 2196154.62,
-   "liquidado": 2021190.47,
+   "liquidado": 2036005.04,
    "cancelado": 41686.38,
-   "a_liquidar": 133277.77,
+   "a_liquidar": 118463.2,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 93.93
+   "indice": 94.61
   },
   {
    "omds": "BaApLog",
    "rotulo": "Cmdo BaApLog",
    "ano": "total",
    "inscrito": 2196269.42,
-   "liquidado": 2021305.27,
+   "liquidado": 2036119.84,
    "cancelado": 41686.38,
-   "a_liquidar": 133277.77,
+   "a_liquidar": 118463.2,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 93.93
+   "indice": 94.61
   },
   {
    "omds": "BCMS",
@@ -694,22 +694,6 @@
   {
    "omds": "BaApLog",
    "ug": "160238",
-   "ne": "160238000012025NE000349",
-   "ano": 2025,
-   "favorecido": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
-   "a_liquidar": 68471.27,
-   "inscrito": 172461.9,
-   "liquidado": 103990.63,
-   "cancelado": 0.0,
-   "bloqueado": 0.0,
-   "em_liquidacao": 0.0,
-   "objeto": "2025NC020295 - DGO, DE 07 DE NOVEMBRO DE 2025. CONTRATO 07/2025 - 160238 (BAAPLOG) DISP DE ENERGIA ELETRICA EXCL. CONTRATO MERCADO LIVRE ENERGIA, CONFORME DOC REQ Nº 78/2025- FA/DA/BAAPLOG, DE 12 DE NOVEMBRO DE 2025. DOC REQ RCB EM 13 DE NOVEMBRO DE 2025.",
-   "chave": "16023805000072025 - UASG MINUTA: 160238",
-   "modalidade": "12 · PREGAO"
-  },
-  {
-   "omds": "BaApLog",
-   "ug": "160238",
    "ne": "160238000012025NE000177",
    "ano": 2025,
    "favorecido": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
@@ -754,6 +738,22 @@
    "objeto": "VISA ATENDER DESPESAS COM SERVICO DE FORNECIMENTO DE AGUA E TRATAMENTO DE ESGOTO (SI:44) 2025NC004764 - 18FEV25 - DGO - REQUISICAO NR 01 FISC_CONTRATO/ECT CONTRATO:08/2021 - INXG:02/2021 - UASG:160321",
    "chave": "16032107000082021 - UASG MINUTA: 160321",
    "modalidade": "07 · INEXIGIBILIDADE"
+  },
+  {
+   "omds": "BaApLog",
+   "ug": "160238",
+   "ne": "160238000012025NE000349",
+   "ano": 2025,
+   "favorecido": "MATRIX COMERCIALIZADORA DE ENERGIA ELETRICA S/A",
+   "a_liquidar": 53656.7,
+   "inscrito": 172461.9,
+   "liquidado": 118805.2,
+   "cancelado": 0.0,
+   "bloqueado": 0.0,
+   "em_liquidacao": 0.0,
+   "objeto": "2025NC020295 - DGO, DE 07 DE NOVEMBRO DE 2025. CONTRATO 07/2025 - 160238 (BAAPLOG) DISP DE ENERGIA ELETRICA EXCL. CONTRATO MERCADO LIVRE ENERGIA, CONFORME DOC REQ Nº 78/2025- FA/DA/BAAPLOG, DE 12 DE NOVEMBRO DE 2025. DOC REQ RCB EM 13 DE NOVEMBRO DE 2025.",
+   "chave": "16023805000072025 - UASG MINUTA: 160238",
+   "modalidade": "12 · PREGAO"
   },
   {
    "omds": "BMSA",
@@ -964,10 +964,10 @@
    "modalidade": "06 · DISPENSA DE LICITACAO"
   }
  ],
- "data_dado": "2026-12-02",
+ "data_dado": "2026-12-03",
  "avisos": {},
  "nes": 604,
  "conferencia": "Σ 631100000 por NE = item 43 da régua em todas as UG; Σ531 = Σ631 em cada NE",
  "criterio_indice": "(liquidado + cancelado) ÷ (inscrito + reinscrito), Diretriz 26-27",
- "fonte": "TG, assinatura «GOF-BaApLog-CONF-RPNP por NE» (2026-12-03_rpnp_por_ne.csv (assinatura do TG via ponte))"
+ "fonte": "TG, assinatura «GOF-BaApLog-CONF-RPNP por NE» (2026-12-04_rpnp_por_ne.csv (assinatura do TG via ponte))"
 }

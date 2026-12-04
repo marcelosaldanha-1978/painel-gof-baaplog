@@ -1,19 +1,19 @@
 {
 "versao": 2,
-"data_execucao": "2026-12-02",
+"data_execucao": "2026-12-03",
 "origem": [
 {
-"arquivo": "2026-12-03_emissao_sem_pessoa.tsv (assinatura do TG via ponte)",
-"sha256": "268717a05cdb5164462ef294b74fc5012fb85033a141856a03466b40b83c42fb"
+"arquivo": "2026-12-04_emissao_sem_pessoa.tsv (assinatura do TG via ponte)",
+"sha256": "a97bcad37cb66fec8d6ee2a97a4fe212ea38431bfa113933290806fbf407b5a5"
 },
 {
-"arquivo": "2026-12-03_info_complementar.tsv (assinatura do TG via ponte)",
-"sha256": "8f16cac305558a3ff1b6e3bf9d2153e35d37d719e4d7e046ee5d8b6b29c20113"
+"arquivo": "2026-12-04_info_complementar.tsv (assinatura do TG via ponte)",
+"sha256": "a18fc32f847f71b27500209ae2d108ec9755123591d897c504ddc0d4bd161577"
 }
 ],
 "regra_vinculo": "2.0",
 "base": "liquido_6229201",
-"total_item23": 55872119.13,
+"total_item23": 55889976.17,
 "campos": [
 "documento",
 "ug",
@@ -5815,7 +5815,7 @@
 "documento": "160238000012026NE000475",
 "ug": "160238",
 "data": "16/11/2026",
-"valor": 17857.04,
+"valor": 35714.08,
 "valor_emitido": 17857.04,
 "modalidade": "08",
 "nivel": null,
