@@ -20,16 +20,16 @@
     "bloco": "carteira de licitações (planilha GCALC)",
     "caminho": "dados/carteira_processos.json",
     "arquivo": "carteira_processos.json",
-    "sha256": "029dfad8baef83b3a4c4e24b70afccce88004dd3db28e6f37a2bea6a85b8a974",
-    "data_dado": "2026-12-03"
+    "sha256": "13b31a371c244788bb8e24160f60c8b8bdac55f0323dc1271eedea7482033a54",
+    "data_dado": "2026-12-04"
    },
    {
     "nome": "kpis_painel",
     "bloco": "KPI do painel GCALC",
     "caminho": "dados/kpis_painel.json",
     "arquivo": "kpis_painel.json",
-    "sha256": "82a851882771440de2f414a3494ec5d7e687ac355b49dd5da9c01572dff62990",
-    "data_dado": "2026-12-03"
+    "sha256": "1710e3bbcf0935802bd67ac942a2e83ff8990591b5ce404e91f7b00710455f02",
+    "data_dado": "2026-12-04"
    },
    {
     "nome": "atas",
@@ -96,7 +96,13 @@
   "fonte_b1_motivo": "TG fresco (1 dias uteis)",
   "data_portal": "2026-11-27",
   "data_tg": "2026-12-02",
-  "commit": "a6ba392b06f5",
+  "vigia": {
+   "hora": "2026-12-03 15:56",
+   "estado": "OK",
+   "nivel": "OK",
+   "atrasado": false
+  },
+  "commit": "a190b7e0ad95",
   "rodape": {
    "dado_pessoal": "Favorecido identificado; CPF de pessoa física mascarado.",
    "fontes": [
@@ -111,15 +117,15 @@
      "nome": "carteira",
      "bloco": "carteira de licitações (planilha GCALC)",
      "caminho": "dados/carteira_processos.json",
-     "data_dado": "2026-12-03",
-     "sha256": "029dfad8baef83b3a4c4e24b70afccce88004dd3db28e6f37a2bea6a85b8a974"
+     "data_dado": "2026-12-04",
+     "sha256": "13b31a371c244788bb8e24160f60c8b8bdac55f0323dc1271eedea7482033a54"
     },
     {
      "nome": "kpis_painel",
      "bloco": "KPI do painel GCALC",
      "caminho": "dados/kpis_painel.json",
-     "data_dado": "2026-12-03",
-     "sha256": "82a851882771440de2f414a3494ec5d7e687ac355b49dd5da9c01572dff62990"
+     "data_dado": "2026-12-04",
+     "sha256": "1710e3bbcf0935802bd67ac942a2e83ff8990591b5ce404e91f7b00710455f02"
     },
     {
      "nome": "atas",
@@ -175,7 +181,9 @@
     "Crédito em tela e RPNP: TG, assinaturas entregues em 03/12 (dados até 02/12). Vencido = saldo da célula coberto por NC de outra UG com prazo escrito anterior a 03/12; NC de «empenho imediato» conta como vencida; piso e teto porque o TG não dá saldo por NC; ajuste de ND da própria UG não é rastreado à NC de origem (piso conservador). Etiqueta pela Portaria: a UGR recolhe todo o crédito em tela em 26/11; depois disso, saldo sem prazo escrito futuro (ou prorrogação registrada) fica «fora da Portaria»; menos de R$ 10 é resíduo.",
     "Empenho e liquidação: TG, assinatura «GOF-BaApLog-CONF-Emissao 5229 x execucao 6229 por NE 2026» (contas 6229201xx), pela «ponte do TG da BaApLog»; a liquidar = 622920101 + 622920102; liquidado = 622920103 + 622920104; idade em dias corridos desde a emissão."
    ],
-   "versao": "Motor v0.5 · código a6ba392b06f5"
+   "vigia": "Vigia da ponte: última conferência em 03/12/2026 às 15h56 (OK).",
+   "vigia_atrasado": false,
+   "versao": "Motor v0.5 · código a190b7e0ad95"
   }
  },
  "b1": {
@@ -625,8 +633,8 @@
    "nao_publicados": 2
   },
   "kpis_painel": {
-   "lido_em": "2026-12-03",
-   "origem": "Planilha GCALC_BAAPLOG_-_VF, lida em 2026-12-03 pela conta de serviço só de leitura (gof-painel-leitura@claude-workspace-mcp-486219.iam.gserviceaccount.com); aba Painel, linha 5 (A5:E5)",
+   "lido_em": "2026-12-04",
+   "origem": "Planilha GCALC_BAAPLOG_-_VF, lida em 2026-12-04 pela conta de serviço só de leitura (gof-painel-leitura@claude-workspace-mcp-486219.iam.gserviceaccount.com); aba Painel, linha 5 (A5:E5)",
    "processos": "12",
    "valor_estimado": "R$ 75.312.730,52",
    "score_bsc": "66,9%",
