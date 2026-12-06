@@ -119,9 +119,9 @@
    "bloqueio": "2027-06-30",
    "cancelamento": "2028-12-31",
    "inscrito": 2895629.07,
-   "liquidado": 2744950.86,
+   "liquidado": 2745032.94,
    "cancelado": 41474.38,
-   "a_liquidar": 109203.83,
+   "a_liquidar": 109121.75,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
@@ -437,9 +437,9 @@
    "bloqueio": "2027-06-30",
    "cancelamento": "2028-12-31",
    "inscrito": 2910036.7,
-   "liquidado": 2759358.49,
+   "liquidado": 2759440.57,
    "cancelado": 41474.38,
-   "a_liquidar": 109203.83,
+   "a_liquidar": 109121.75,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
@@ -451,9 +451,9 @@
    "rotulo": "BMSA",
    "ano": "total",
    "inscrito": 2918728.86,
-   "liquidado": 2763070.65,
+   "liquidado": 2763152.73,
    "cancelado": 46454.38,
-   "a_liquidar": 109203.83,
+   "a_liquidar": 109121.75,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
@@ -932,22 +932,6 @@
    "modalidade": "07 · INEXIGIBILIDADE"
   },
   {
-   "omds": "BMSA",
-   "ug": "160304",
-   "ne": "160304000012025NE000006",
-   "ano": 2025,
-   "favorecido": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
-   "a_liquidar": 82.08,
-   "inscrito": 2839.54,
-   "liquidado": 2757.46,
-   "cancelado": 0.0,
-   "bloqueado": 0.0,
-   "em_liquidacao": 0.0,
-   "objeto": "CONTRATACAO DE SERVICOS DE CORREIOS E TELEGRAFOS PARA O BMSA // CONTRATO 75/2023 // 2024NC001666 - DGO // ATENDE A REQ 01 - FISCAL DE CONTRATOS.",
-   "chave": "16030407000752023 - UASG MINUTA: 160304",
-   "modalidade": "07 · INEXIGIBILIDADE"
-  },
-  {
    "omds": "ECT",
    "ug": "160321",
    "ne": "160321000012025NE000067",
@@ -964,10 +948,10 @@
    "modalidade": "06 · DISPENSA DE LICITACAO"
   }
  ],
- "data_dado": "2026-12-03",
+ "data_dado": "2026-12-04",
  "avisos": {},
  "nes": 604,
  "conferencia": "Σ 631100000 por NE = item 43 da régua em todas as UG; Σ531 = Σ631 em cada NE",
  "criterio_indice": "(liquidado + cancelado) ÷ (inscrito + reinscrito), Diretriz 26-27",
- "fonte": "TG, assinatura «GOF-BaApLog-CONF-RPNP por NE» (2026-12-04_rpnp_por_ne.csv (assinatura do TG via ponte))"
+ "fonte": "TG, assinatura «GOF-BaApLog-CONF-RPNP por NE» (2026-12-06_rpnp_por_ne.csv (assinatura do TG via ponte))"
 }
