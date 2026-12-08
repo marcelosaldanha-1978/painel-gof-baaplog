@@ -3,7 +3,7 @@
   "versao_motor": "0.5",
   "regra_vinculo": "2.0",
   "base_b1": "liquido",
-  "hoje": "2026-12-06",
+  "hoje": "2026-12-07",
   "fase": "A",
   "fontes": [
    {
@@ -20,32 +20,32 @@
     "bloco": "carteira de licitações (planilha GCALC)",
     "caminho": "dados/carteira_processos.json",
     "arquivo": "carteira_processos.json",
-    "sha256": "c73500fe26ad40e110ffdb6289c24235059a39fadb3cc4a51b7ddec1b258b549",
-    "data_dado": "2026-12-06"
+    "sha256": "ce3cb422219a4ed7e4a10a5781d08cb0a93ecc135c38765de81eea4d692ee6c0",
+    "data_dado": "2026-12-08"
    },
    {
     "nome": "kpis_painel",
     "bloco": "KPI do painel GCALC",
     "caminho": "dados/kpis_painel.json",
     "arquivo": "kpis_painel.json",
-    "sha256": "e99159f9f39fe5c6603e96582074316012b0075eb1ae67d72210c291ecadf015",
-    "data_dado": "2026-12-06"
+    "sha256": "68b98cf6ce07d42bc6e39a3cfccd02c45a4c1b729b04dbe02e53797999fbd819",
+    "data_dado": "2026-12-08"
    },
    {
     "nome": "atas",
     "bloco": "atas vigentes (PNCP)",
-    "caminho": "saida/atas_pncp_2026-12-06.json",
-    "arquivo": "atas_pncp_2026-12-06.json",
-    "sha256": "8a1315f422931e92afa3aef4795825b5bc177a66d5b1ad41839f4818738a5c42",
-    "data_dado": "2026-12-06"
+    "caminho": "saida/atas_pncp_2026-12-07.json",
+    "arquivo": "atas_pncp_2026-12-07.json",
+    "sha256": "a2ec89426ade05e9e8307155c6a1075c406373007641424344e13643172c5116",
+    "data_dado": "2026-12-07"
    },
    {
     "nome": "fichas_pncp",
     "bloco": "fichas PNCP da carteira GCALC",
     "caminho": "dados/pncp/ultimo.json",
     "arquivo": "ultimo.json",
-    "sha256": "77d9f4f5eeefbdae057f1bb2a5d1d9bb62030e5cce2dcc0a6875c4bee5561c1d",
-    "data_dado": "2026-12-02"
+    "sha256": "5e355d51938527f395807af13f2812b0caafbc186bede252c1964c4500a8bce1",
+    "data_dado": "2026-12-08"
    },
    {
     "nome": "liquidacao",
@@ -76,8 +76,8 @@
     "bloco": "contratos",
     "caminho": "dados/contratos/contratos.json",
     "arquivo": "contratos.json",
-    "sha256": "f78c085af8d326b8230b9bb68ad57e5f900c98a7c89796456e31bd7c72eaf9f2",
-    "data_dado": "2026-12-06"
+    "sha256": "057ebb1c4a447c20adb7a6d95a81a3e8a1e49cace98310affc3e2142e975e4d5",
+    "data_dado": "2026-12-07"
    },
    {
     "nome": "vedados_rpnp",
@@ -89,20 +89,20 @@
    }
   ],
   "fonte_b1": "tg",
-  "idade_b1_dias_uteis": 0,
+  "idade_b1_dias_uteis": 1,
   "b1_fresco": true,
   "dias_uteis_fresco": 2,
   "dias_pendencias_amarelo": 14,
-  "fonte_b1_motivo": "TG fresco (0 dias uteis)",
-  "data_portal": "2026-11-27",
+  "fonte_b1_motivo": "TG fresco (1 dias uteis)",
+  "data_portal": "2026-11-30",
   "data_tg": "2026-12-04",
   "vigia": {
-   "hora": "2026-12-06 13:40",
+   "hora": "2026-12-07 13:40",
    "estado": "OK",
    "nivel": "OK",
    "atrasado": false
   },
-  "commit": "bee80c7f330e",
+  "commit": "28820c8ddcd6",
   "rodape": {
    "dado_pessoal": "Favorecido identificado; CPF de pessoa física mascarado.",
    "fontes": [
@@ -117,29 +117,29 @@
      "nome": "carteira",
      "bloco": "carteira de licitações (planilha GCALC)",
      "caminho": "dados/carteira_processos.json",
-     "data_dado": "2026-12-06",
-     "sha256": "c73500fe26ad40e110ffdb6289c24235059a39fadb3cc4a51b7ddec1b258b549"
+     "data_dado": "2026-12-08",
+     "sha256": "ce3cb422219a4ed7e4a10a5781d08cb0a93ecc135c38765de81eea4d692ee6c0"
     },
     {
      "nome": "kpis_painel",
      "bloco": "KPI do painel GCALC",
      "caminho": "dados/kpis_painel.json",
-     "data_dado": "2026-12-06",
-     "sha256": "e99159f9f39fe5c6603e96582074316012b0075eb1ae67d72210c291ecadf015"
+     "data_dado": "2026-12-08",
+     "sha256": "68b98cf6ce07d42bc6e39a3cfccd02c45a4c1b729b04dbe02e53797999fbd819"
     },
     {
      "nome": "atas",
      "bloco": "atas vigentes (PNCP)",
-     "caminho": "saida/atas_pncp_2026-12-06.json",
-     "data_dado": "2026-12-06",
-     "sha256": "8a1315f422931e92afa3aef4795825b5bc177a66d5b1ad41839f4818738a5c42"
+     "caminho": "saida/atas_pncp_2026-12-07.json",
+     "data_dado": "2026-12-07",
+     "sha256": "a2ec89426ade05e9e8307155c6a1075c406373007641424344e13643172c5116"
     },
     {
      "nome": "fichas_pncp",
      "bloco": "fichas PNCP da carteira GCALC",
      "caminho": "dados/pncp/ultimo.json",
-     "data_dado": "2026-12-02",
-     "sha256": "77d9f4f5eeefbdae057f1bb2a5d1d9bb62030e5cce2dcc0a6875c4bee5561c1d"
+     "data_dado": "2026-12-08",
+     "sha256": "5e355d51938527f395807af13f2812b0caafbc186bede252c1964c4500a8bce1"
     },
     {
      "nome": "liquidacao",
@@ -166,8 +166,8 @@
      "nome": "contratos",
      "bloco": "contratos",
      "caminho": "dados/contratos/contratos.json",
-     "data_dado": "2026-12-06",
-     "sha256": "f78c085af8d326b8230b9bb68ad57e5f900c98a7c89796456e31bd7c72eaf9f2"
+     "data_dado": "2026-12-07",
+     "sha256": "057ebb1c4a447c20adb7a6d95a81a3e8a1e49cace98310affc3e2142e975e4d5"
     },
     {
      "nome": "vedados_rpnp",
@@ -181,9 +181,9 @@
     "Crédito em tela e RPNP: TG, assinaturas entregues em 06/12 (dados até 04/12). Vencido = saldo da célula coberto por NC de outra UG com prazo escrito anterior a 06/12; NC de «empenho imediato» conta como vencida; piso e teto porque o TG não dá saldo por NC; ajuste de ND da própria UG não é rastreado à NC de origem (piso conservador). Etiqueta pela Portaria: a UGR recolhe todo o crédito em tela em 26/11; depois disso, saldo sem prazo escrito futuro (ou prorrogação registrada) fica «fora da Portaria»; menos de R$ 10 é resíduo.",
     "Empenho e liquidação: TG, assinatura «GOF-BaApLog-CONF-Emissao 5229 x execucao 6229 por NE 2026» (contas 6229201xx), pela «ponte do TG da BaApLog»; a liquidar = 622920101 + 622920102; liquidado = 622920103 + 622920104; idade em dias corridos desde a emissão."
    ],
-   "vigia": "Vigia da ponte: última conferência em 06/12/2026 às 13h40 (OK).",
+   "vigia": "Vigia da ponte: última conferência em 07/12/2026 às 13h40 (OK).",
    "vigia_atrasado": false,
-   "versao": "Motor v0.5 · código bee80c7f330e"
+   "versao": "Motor v0.5 · código 28820c8ddcd6"
   }
  },
  "b1": {
@@ -633,8 +633,8 @@
    "nao_publicados": 2
   },
   "kpis_painel": {
-   "lido_em": "2026-12-06",
-   "origem": "Planilha GCALC_BAAPLOG_-_VF, lida em 2026-12-06 pela conta de serviço só de leitura (gof-painel-leitura@claude-workspace-mcp-486219.iam.gserviceaccount.com); aba Painel, linha 5 (A5:E5)",
+   "lido_em": "2026-12-08",
+   "origem": "Planilha GCALC_BAAPLOG_-_VF, lida em 2026-12-08 pela conta de serviço só de leitura (gof-painel-leitura@claude-workspace-mcp-486219.iam.gserviceaccount.com); aba Painel, linha 5 (A5:E5)",
    "processos": "12",
    "valor_estimado": "R$ 75.312.730,52",
    "score_bsc": "66,9%",
@@ -654,7 +654,7 @@
     "processo": "PE 90315/2026",
     "ata": "00014/2026",
     "vigencia_fim": "2027-05-17",
-    "dias": 162
+    "dias": 161
    }
   },
   "processos": [
@@ -820,7 +820,7 @@
      "desde": "2026-11-04"
     }
    ],
-   "dias": 29
+   "dias": 30
   },
   "conferencia": {
    "data": "2026-11-30",
@@ -870,7 +870,7 @@
    ],
    "fonte": "confronto semanal planilha x PNCP/Compras.gov no runner (D19 parte 1); a gravacao do provado e sessao do Claude"
   },
-  "data_dado_atas": "2026-12-06"
+  "data_dado_atas": "2026-12-07"
  },
  "encerramento": {
   "norma": "Portaria SEF/C Ex nº 399, de 24/09/2026 (EB90-D-08.001)",
@@ -881,7 +881,7 @@
     "texto": "Data-limite para a UGE emitir NE (a UGR pode prorrogar, em caráter excepcional) e nomear em BI quem indica RPNP",
     "vencido": true,
     "dias_uteis": 0,
-    "dias_corridos": -11
+    "dias_corridos": -12
    },
    {
     "data": "2026-11-26",
@@ -889,7 +889,7 @@
     "texto": "A UGR recolhe todo o crédito que restar em tela",
     "vencido": true,
     "dias_uteis": 0,
-    "dias_corridos": -10
+    "dias_corridos": -11
    },
    {
     "data": "2026-12-03",
@@ -897,7 +897,7 @@
     "texto": "Data-limite de NE dos créditos remanejados",
     "vencido": true,
     "dias_uteis": 0,
-    "dias_corridos": -3
+    "dias_corridos": -4
    },
    {
     "data": "2026-12-04",
@@ -905,31 +905,31 @@
     "texto": "Última NC do EME ou da UGR",
     "vencido": true,
     "dias_uteis": 0,
-    "dias_corridos": -2
+    "dias_corridos": -3
    },
    {
     "data": "2026-12-15",
     "evento": "ev. 16",
     "texto": "Fase interna das demandas do PCA 2027 concluída",
     "vencido": false,
-    "dias_uteis": 7,
-    "dias_corridos": 9
+    "dias_uteis": 6,
+    "dias_corridos": 8
    },
    {
     "data": "2026-12-23",
     "evento": "ev. 19 e 20",
     "texto": "Fim da indicação no SIAFI das NE a inscrever em RPNP (início em 01/12) e desbloqueio de RPNP de 2024",
     "vencido": false,
-    "dias_uteis": 13,
-    "dias_corridos": 17
+    "dias_uteis": 12,
+    "dias_corridos": 16
    },
    {
     "data": "2026-12-30",
     "evento": "ev. 26, 28 e 32",
     "texto": "Liquidar RPNP inscrito até 2023; ordens bancárias até 14h; anular NE não indicadas",
     "vencido": false,
-    "dias_uteis": 17,
-    "dias_corridos": 24
+    "dias_uteis": 16,
+    "dias_corridos": 23
    }
   ],
   "feriados_considerados": [
@@ -1272,8 +1272,8 @@
   }
  },
  "capacidade": {
-  "data_coleta": "2026-12-02",
-  "extrato_tg": "2026-12-01",
+  "data_coleta": "2026-12-07",
+  "extrato_tg": "2026-12-04",
   "versao_saldo": "0.2",
   "regra": "saldo = quantidade registrada para a UASG (API do Compras.gov.br) × valor unitário − empenhado líquido pela UASG naquele item (TG); as UG 160xxx e 167xxx contam juntas",
   "limites": [
@@ -1282,17 +1282,17 @@
    "carona aprovada em ata de outro órgão sem nenhuma NE não aparece (API pública não consulta por UASG aderente)"
   ],
   "total": {
-   "registrado": 99521404.68,
-   "empenhado_tg": 11911451.12,
-   "saldo": 87609953.56,
-   "por_quantidade": 50364611.11,
+   "registrado": 98897733.34,
+   "empenhado_tg": 11744129.0,
+   "saldo": 87153604.34,
+   "por_quantidade": 49908261.89,
    "por_valor": 37245342.45,
-   "vence_ate_31dez": 3140267.23
+   "vence_ate_31dez": 2840334.23
   },
   "por_omds": {
    "1º D Sup": {
-    "registrado": 10854418.52,
-    "empenhado_tg": 3122833.84,
+    "registrado": 10765045.28,
+    "empenhado_tg": 3033460.6,
     "saldo": 7731584.68,
     "por_quantidade": 7241863.87,
     "por_valor": 489720.81,
@@ -1325,12 +1325,12 @@
     ]
    },
    "Cmdo BaApLog": {
-    "registrado": 46408223.14,
-    "empenhado_tg": 464871.27,
-    "saldo": 45943351.87,
-    "por_quantidade": 14887528.14,
+    "registrado": 46229233.14,
+    "empenhado_tg": 463781.27,
+    "saldo": 45765451.87,
+    "por_quantidade": 14709628.14,
     "por_valor": 31055823.73,
-    "vence_ate_31dez": 2880596.26,
+    "vence_ate_31dez": 2702696.26,
     "maiores": [
      {
       "ata": "00002/2025",
@@ -1355,6 +1355,74 @@
       "descricao": "PEÇA MECÂNICA/ELÉTRICA - VEÍCULO AUTOMOTIVO, TIPO FILTRO COMBUSTÍVEL, ",
       "natureza": "POR_VALOR",
       "saldo": 3190077.98
+     }
+    ]
+   },
+   "BMSA": {
+    "registrado": 5300334.14,
+    "empenhado_tg": 1760022.26,
+    "saldo": 3540311.88,
+    "por_quantidade": 3382954.23,
+    "por_valor": 157357.65,
+    "vence_ate_31dez": 29950.0,
+    "maiores": [
+     {
+      "ata": "00021/2026",
+      "compra": "90006/2025",
+      "gerenciadora": "160304",
+      "descricao": "AGENTE FOSFATIZANTE, COMPOSIÇÃO FOSFATO DE MANGANÊS, DENSIDADE DENSIDA",
+      "natureza": "POR_QUANTIDADE",
+      "saldo": 299998.0
+     },
+     {
+      "ata": "01212/2026",
+      "compra": "90013/2025",
+      "gerenciadora": "160307",
+      "descricao": "CONTROLE DE MOSCAS  Instalação de 15 armadilhas luminosas com placas a",
+      "natureza": "POR_QUANTIDADE",
+      "saldo": 132000.0
+     },
+     {
+      "ata": "00007/2026",
+      "compra": "90006/2025",
+      "gerenciadora": "160304",
+      "descricao": "TINTA, COR PRETA, APLICAÇÃO MATERIAL BÉLICO, ASPECTO FÍSICO PÓ, CARACT",
+      "natureza": "POR_QUANTIDADE",
+      "saldo": 88227.0
+     }
+    ]
+   },
+   "BCMS": {
+    "registrado": 29520829.41,
+    "empenhado_tg": 2912184.8,
+    "saldo": 26608644.61,
+    "por_quantidade": 21082894.95,
+    "por_valor": 5525749.66,
+    "vence_ate_31dez": 65591.07,
+    "maiores": [
+     {
+      "ata": "00002/2025",
+      "compra": "90010/2024",
+      "gerenciadora": "160263",
+      "descricao": "Serviço de locação de ônibus (intramunicipal), por quilômetro, executi",
+      "natureza": "POR_QUANTIDADE",
+      "saldo": 17884000.0
+     },
+     {
+      "ata": "00050/2026",
+      "compra": "90007/2026",
+      "gerenciadora": "160329",
+      "descricao": "ACESSÓRIO CARRO BLINDADO, TIPO CENTRAL ELETRÔNICA ABS E CÂMBIO, CARACT",
+      "natureza": "POR_VALOR",
+      "saldo": 3775235.27
+     },
+     {
+      "ata": "00005/2026",
+      "compra": "90001/2026",
+      "gerenciadora": "160274",
+      "descricao": "ÓLEO LUBRIFICANTE., APRESENTAÇÃO LÍQUIDO VISCOSO, ORIGEM MINERAL, VISC",
+      "natureza": "POR_QUANTIDADE",
+      "saldo": 566825.0
      }
     ]
    },
@@ -1392,40 +1460,6 @@
      }
     ]
    },
-   "BMSA": {
-    "registrado": 5611725.24,
-    "empenhado_tg": 1803822.14,
-    "saldo": 3807903.1,
-    "por_quantidade": 3650545.45,
-    "por_valor": 157357.65,
-    "vence_ate_31dez": 141125.0,
-    "maiores": [
-     {
-      "ata": "00021/2026",
-      "compra": "90006/2025",
-      "gerenciadora": "160304",
-      "descricao": "AGENTE FOSFATIZANTE, COMPOSIÇÃO FOSFATO DE MANGANÊS, DENSIDADE DENSIDA",
-      "natureza": "POR_QUANTIDADE",
-      "saldo": 299998.0
-     },
-     {
-      "ata": "01212/2026",
-      "compra": "90013/2025",
-      "gerenciadora": "160307",
-      "descricao": "CONTROLE DE MOSCAS  Instalação de 15 armadilhas luminosas com placas a",
-      "natureza": "POR_QUANTIDADE",
-      "saldo": 132000.0
-     },
-     {
-      "ata": "00007/2026",
-      "compra": "90006/2025",
-      "gerenciadora": "160304",
-      "descricao": "TINTA, COR PRETA, APLICAÇÃO MATERIAL BÉLICO, ASPECTO FÍSICO PÓ, CARACT",
-      "natureza": "POR_QUANTIDADE",
-      "saldo": 88227.0
-     }
-    ]
-   },
    "ECT": {
     "registrado": 3429169.34,
     "empenhado_tg": 3056237.13,
@@ -1459,50 +1493,16 @@
       "saldo": 46000.0
      }
     ]
-   },
-   "BCMS": {
-    "registrado": 29564746.41,
-    "empenhado_tg": 2945243.8,
-    "saldo": 26619502.61,
-    "por_quantidade": 21093752.95,
-    "por_valor": 5525749.66,
-    "vence_ate_31dez": 76449.07,
-    "maiores": [
-     {
-      "ata": "00002/2025",
-      "compra": "90010/2024",
-      "gerenciadora": "160263",
-      "descricao": "Serviço de locação de ônibus (intramunicipal), por quilômetro, executi",
-      "natureza": "POR_QUANTIDADE",
-      "saldo": 17884000.0
-     },
-     {
-      "ata": "00050/2026",
-      "compra": "90007/2026",
-      "gerenciadora": "160329",
-      "descricao": "ACESSÓRIO CARRO BLINDADO, TIPO CENTRAL ELETRÔNICA ABS E CÂMBIO, CARACT",
-      "natureza": "POR_VALOR",
-      "saldo": 3775235.27
-     },
-     {
-      "ata": "00005/2026",
-      "compra": "90001/2026",
-      "gerenciadora": "160274",
-      "descricao": "ÓLEO LUBRIFICANTE., APRESENTAÇÃO LÍQUIDO VISCOSO, ORIGEM MINERAL, VISC",
-      "natureza": "POR_QUANTIDADE",
-      "saldo": 566825.0
-     }
-    ]
    }
   },
   "fora_da_coleta": {
-   "valor": 25747664.74,
-   "itens": 2396,
+   "valor": 25914986.86,
+   "itens": 2426,
    "por_classe": {
-    "COMPRA_DE_TERCEIRO_SEM_ATA_VIGENTE": 9735211.97,
-    "COMPRA_PROPRIA_SEM_ATA_VIGENTE": 5247830.31,
+    "COMPRA_DE_TERCEIRO_SEM_ATA_VIGENTE": 9812510.85,
+    "COMPRA_PROPRIA_SEM_ATA_VIGENTE": 5337203.55,
     "CONTRATO_ATIVO": 8725850.9,
-    "MESMA_COMPRA_ITEM_FORA": 1567943.09,
+    "MESMA_COMPRA_ITEM_FORA": 1568593.09,
     "COMPRA_DE_OMDS_SEM_ATA_VIGENTE": 470828.47
    }
   },
@@ -13521,10 +13521,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 10 dias",
+       "rotulo": "Fora da Portaria há 11 dias",
        "valor": 1509.54,
        "material": false,
-       "dias": 10
+       "dias": 11
       }
      }
     },
@@ -13546,10 +13546,10 @@
      "cod": "FORA",
      "nivel": 5,
      "cor": "red",
-     "rotulo": "Fora da Portaria há 10 dias",
+     "rotulo": "Fora da Portaria há 11 dias",
      "valor": 1509.54,
      "material": false,
-     "dias": 10,
+     "dias": 11,
      "n_ug": 1,
      "de_ug": 2
     }
@@ -13577,10 +13577,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 10 dias",
+       "rotulo": "Fora da Portaria há 11 dias",
        "valor": 16.23,
        "material": false,
-       "dias": 10
+       "dias": 11
       }
      },
      "167329": {
@@ -13604,10 +13604,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 10 dias",
+       "rotulo": "Fora da Portaria há 11 dias",
        "valor": 490.18,
        "material": false,
-       "dias": 10
+       "dias": 11
       }
      }
     },
@@ -13629,10 +13629,10 @@
      "cod": "FORA",
      "nivel": 5,
      "cor": "red",
-     "rotulo": "Fora da Portaria há 10 dias",
+     "rotulo": "Fora da Portaria há 11 dias",
      "valor": 506.41,
      "material": false,
-     "dias": 10,
+     "dias": 11,
      "n_ug": 2,
      "de_ug": 2
     }
@@ -13660,10 +13660,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 10 dias",
+       "rotulo": "Fora da Portaria há 11 dias",
        "valor": 66.71,
        "material": false,
-       "dias": 10
+       "dias": 11
       }
      },
      "167304": {
@@ -13687,10 +13687,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 10 dias",
+       "rotulo": "Fora da Portaria há 11 dias",
        "valor": 3435.05,
        "material": false,
-       "dias": 10
+       "dias": 11
       }
      }
     },
@@ -13712,10 +13712,10 @@
      "cod": "FORA",
      "nivel": 5,
      "cor": "red",
-     "rotulo": "Fora da Portaria há 10 dias",
+     "rotulo": "Fora da Portaria há 11 dias",
      "valor": 3501.76,
      "material": false,
-     "dias": 10,
+     "dias": 11,
      "n_ug": 2,
      "de_ug": 2
     }
@@ -13823,10 +13823,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 10 dias",
+       "rotulo": "Fora da Portaria há 11 dias",
        "valor": 95.0,
        "material": false,
-       "dias": 10
+       "dias": 11
       }
      },
      "167246": {
@@ -13850,10 +13850,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 10 dias",
+       "rotulo": "Fora da Portaria há 11 dias",
        "valor": 234.85,
        "material": false,
-       "dias": 10
+       "dias": 11
       }
      }
     },
@@ -13875,10 +13875,10 @@
      "cod": "FORA",
      "nivel": 5,
      "cor": "red",
-     "rotulo": "Fora da Portaria há 10 dias",
+     "rotulo": "Fora da Portaria há 11 dias",
      "valor": 329.85,
      "material": false,
-     "dias": 10,
+     "dias": 11,
      "n_ug": 2,
      "de_ug": 2
     }
@@ -13932,10 +13932,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 10 dias",
+       "rotulo": "Fora da Portaria há 11 dias",
        "valor": 1471.96,
        "material": false,
-       "dias": 10
+       "dias": 11
       }
      }
     },
@@ -13957,10 +13957,10 @@
      "cod": "FORA",
      "nivel": 5,
      "cor": "red",
-     "rotulo": "Fora da Portaria há 10 dias",
+     "rotulo": "Fora da Portaria há 11 dias",
      "valor": 1471.96,
      "material": false,
-     "dias": 10,
+     "dias": 11,
      "n_ug": 1,
      "de_ug": 2
     }
@@ -15282,7 +15282,7 @@
   "ano_inicial": 2023
  },
  "contratos": {
-  "data_coleta": "2026-12-06",
+  "data_coleta": "2026-12-07",
   "por_omds": [
    {
     "omds": "BaApLog",
@@ -15296,7 +15296,7 @@
       "objeto": "CONTRATAÇÃO DA EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFO (EBCT) PARA A EXECUÇÃO DE SERVIÇOS POSTAIS E DE TRANSPORTE LOGÍSTICO DE ENCOMENDAS E CARGAS, COM A POSSIBILIDADE DE INCLUIR SEGURO, DE ACORDO ",
       "vigencia_inicio": "2025-02-26",
       "vigencia_fim": "2027-02-14",
-      "dias_para_vencer": 70,
+      "dias_para_vencer": 69,
       "faixa": "até 90 dias",
       "valor_global_teto": 7500000.0,
       "situacao_api": "Ativo",
@@ -15355,7 +15355,7 @@
       "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS ADMINISTRATIVOS PARA O PAGAMENTO DE TAXAS, TARIFAS, SERVIÇOS E ENCARGOS DEVIDOS A EMPRESAS E INSTITUI",
       "vigencia_inicio": "2026-02-25",
       "vigencia_fim": "2027-02-24",
-      "dias_para_vencer": 80,
+      "dias_para_vencer": 79,
       "faixa": "até 90 dias",
       "valor_global_teto": 2613336.0,
       "situacao_api": "Ativo",
@@ -15414,7 +15414,7 @@
       "objeto": "CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE AGENCIAMENTO DE VIAGEM E EMISSÃO DE PASSAGENS AÉREAS INTERNACIONAIS.",
       "vigencia_inicio": "2025-03-13",
       "vigencia_fim": "2027-03-11",
-      "dias_para_vencer": 95,
+      "dias_para_vencer": 94,
       "faixa": "91 a 180 dias",
       "valor_global_teto": 175000.12,
       "situacao_api": "Ativo",
@@ -15473,7 +15473,7 @@
       "objeto": "CONTRATAÇÃO DE EMPRESA PARA SERVIÇO DE LOCAÇÃO DE ESPAÇO PARA A REALIZAÇÃO DO CONCURSO DA ESCOLA DE SARGENTO DE ARMAS DO EXÉRCITO, COORDENADO PELA BASE DE APOIO LOGÍSTICO, NAS CONDIÇÕES ESTABELECIDAS ",
       "vigencia_inicio": "2025-03-12",
       "vigencia_fim": "2027-03-11",
-      "dias_para_vencer": 95,
+      "dias_para_vencer": 94,
       "faixa": "91 a 180 dias",
       "valor_global_teto": 135405.0,
       "situacao_api": "Ativo",
@@ -15532,7 +15532,7 @@
       "objeto": "CONTRATAÇÃO DE SERVIÇO DE RASTREAMENTO E MONITORAMENTO VEICULAR.",
       "vigencia_inicio": "2023-06-26",
       "vigencia_fim": "2027-06-08",
-      "dias_para_vencer": 184,
+      "dias_para_vencer": 183,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 10788.0,
       "situacao_api": "Ativo",
@@ -15591,7 +15591,7 @@
       "objeto": "CONTRATAÇÃO DE SERVIÇO MÓVEL PESSOAL - SMP (DADOS MÓVEIS\nE VOZ), INCLUINDO APARELHOS MÓVEIS EM COMODATO",
       "vigencia_inicio": "2025-07-15",
       "vigencia_fim": "2027-07-14",
-      "dias_para_vencer": 220,
+      "dias_para_vencer": 219,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 8878.8,
       "situacao_api": "Ativo",
@@ -15650,7 +15650,7 @@
       "objeto": "CONTRATAÇÃO DE SOLUÇÃO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DE SERVIÇOS DE OUTSOURCING DE IMPRESSÃO CORPORATIVA.",
       "vigencia_inicio": "2025-08-28",
       "vigencia_fim": "2027-08-28",
-      "dias_para_vencer": 265,
+      "dias_para_vencer": 264,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 22080.0,
       "situacao_api": "Ativo",
@@ -15709,7 +15709,7 @@
       "objeto": "CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS\nDE AGENCIAMENTO DE VIAGEM E EMISSÃO DE PASSAGENS AÉREAS NACIONAIS",
       "vigencia_inicio": "2024-09-11",
       "vigencia_fim": "2027-09-12",
-      "dias_para_vencer": 280,
+      "dias_para_vencer": 279,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 7200024.0,
       "situacao_api": "Ativo",
@@ -15766,7 +15766,7 @@
       "objeto": "OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE SERVIÇOS COMUNS DE MANUTENÇÃO,\nPRESERVAÇÃO E RECUPERAÇÃO DE BENS IMÓVEIS, COM FORNECIMENTO INTEGRAL DOS INSUMOS, EQUIPAMENTOS E\nMÃO DE OBRA NECESSÁRIO",
       "vigencia_inicio": "2026-11-16",
       "vigencia_fim": "2027-11-16",
-      "dias_para_vencer": 345,
+      "dias_para_vencer": 344,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 1712660.4,
       "situacao_api": "Ativo",
@@ -15825,7 +15825,7 @@
       "objeto": "A DISTRIBUIÇÃO, PELA CONTRATADA, DA PUBLICIDADE LEGAL IMPRESSA E/OU ELETRÔNICA DE INTERESSE DO(A) CONTRATANTE, OBEDECIDAS ÀS DETERMINAÇÕES CONTIDAS NO ART. 74, CAPUT, DA LEI N° 14.133, DE 01 DE ABRIL ",
       "vigencia_inicio": "2025-03-08",
       "vigencia_fim": "2030-03-07",
-      "dias_para_vencer": 1187,
+      "dias_para_vencer": 1186,
       "faixa": "mais de 365 dias",
       "valor_global_teto": 10771.2,
       "situacao_api": "Ativo",
@@ -15884,7 +15884,7 @@
       "objeto": "CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO DE ENERGIA ELÉTRICA NA MODALIDADE VAREJISTA",
       "vigencia_inicio": "2025-04-03",
       "vigencia_fim": "2030-04-03",
-      "dias_para_vencer": 1214,
+      "dias_para_vencer": 1213,
       "faixa": "mais de 365 dias",
       "valor_global_teto": 1934184.0,
       "situacao_api": "Ativo",
@@ -15943,7 +15943,7 @@
       "objeto": "SERVIÇO DE PUBLICAÇÕES DE AVISOS DE  LICITAÇÕES E EDITAIS NO DIÁRIO OFICIAL DA UNIÃO.",
       "vigencia_inicio": "2016-03-28",
       "vigencia_fim": "2099-12-31",
-      "dias_para_vencer": 26688,
+      "dias_para_vencer": 26687,
       "faixa": "mais de 365 dias",
       "valor_global_teto": 2000.0,
       "situacao_api": "Ativo",
@@ -16002,7 +16002,7 @@
       "objeto": "SERVIÇO DE FORNECIMENTO DE REDE DE ÁGUA E DE REDE DE TRATAMENTO DE ESGOTO.",
       "vigencia_inicio": "2015-02-02",
       "vigencia_fim": "2099-12-31",
-      "dias_para_vencer": 26688,
+      "dias_para_vencer": 26687,
       "faixa": "mais de 365 dias",
       "valor_global_teto": 8000.0,
       "situacao_api": "Ativo",
@@ -16073,7 +16073,7 @@
       "objeto": "AQUISIÇÃO DE PEÇAS ORIGINAIS/ GENUÍNAS (ABNT NBR 15296), NAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
       "vigencia_inicio": "2026-01-30",
       "vigencia_fim": "2027-01-30",
-      "dias_para_vencer": 55,
+      "dias_para_vencer": 54,
       "faixa": "até 90 dias",
       "valor_global_teto": 455188.0,
       "situacao_api": "Ativo",
@@ -16130,7 +16130,7 @@
       "objeto": "AQUISIÇÃO CENTRALIZADA DE PEÇAS DE VTR AGRALE ÂMBITO NACIONAL, NAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
       "vigencia_inicio": "2026-02-02",
       "vigencia_fim": "2027-02-02",
-      "dias_para_vencer": 58,
+      "dias_para_vencer": 57,
       "faixa": "até 90 dias",
       "valor_global_teto": 299999.82,
       "situacao_api": "Ativo",
@@ -16187,7 +16187,7 @@
       "objeto": "AQUISIÇÃO CENTRALIZADA DE PEÇAS DE VTR AGRALE ÂMBITO NACIONAL, NAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
       "vigencia_inicio": "2026-02-02",
       "vigencia_fim": "2027-02-02",
-      "dias_para_vencer": 58,
+      "dias_para_vencer": 57,
       "faixa": "até 90 dias",
       "valor_global_teto": 159999.56,
       "situacao_api": "Ativo",
@@ -16244,7 +16244,7 @@
       "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇO DE MANUTENÇÃO CORRETIVA DE VIATURAS MILITARES E ADMINISTRATIVAS, SOB DEMANDA E COM FORNECIMENTO DE PEÇAS E COMPONENTES GENUÍNOS E/OU ORIG",
       "vigencia_inicio": "2026-02-02",
       "vigencia_fim": "2027-02-02",
-      "dias_para_vencer": 58,
+      "dias_para_vencer": 57,
       "faixa": "até 90 dias",
       "valor_global_teto": 69893.0,
       "situacao_api": "Ativo",
@@ -16301,7 +16301,7 @@
       "objeto": "CONTRATAÇÃO DE SOLUÇÃO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DE SERVIÇOS TERCEIRIZADOS DE OUTSOURCING DE IMPRESSÃO, CÓPIA E DIGITALIZAÇÃO SEM DEDICAÇÃO EXCLUSIVA DE MÃO-DE-OBRA PARA ATENDER AS NEC",
       "vigencia_inicio": "2025-02-10",
       "vigencia_fim": "2027-02-11",
-      "dias_para_vencer": 67,
+      "dias_para_vencer": 66,
       "faixa": "até 90 dias",
       "valor_global_teto": 19840.0,
       "situacao_api": "Ativo",
@@ -16358,7 +16358,7 @@
       "objeto": "CONTRATAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA DE CONDICIONADORES DE AR, NAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
       "vigencia_inicio": "2025-02-26",
       "vigencia_fim": "2027-02-26",
-      "dias_para_vencer": 82,
+      "dias_para_vencer": 81,
       "faixa": "até 90 dias",
       "valor_global_teto": 80943.42,
       "situacao_api": "Ativo",
@@ -16417,7 +16417,7 @@
       "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE SERVIÇOS COMUNS DE PACOTE DE SERVIÇOS EMPRESARIAL SMP",
       "vigencia_inicio": "2024-03-21",
       "vigencia_fim": "2027-03-21",
-      "dias_para_vencer": 105,
+      "dias_para_vencer": 104,
       "faixa": "91 a 180 dias",
       "valor_global_teto": 6192.0,
       "situacao_api": "Ativo",
@@ -16476,7 +16476,7 @@
       "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE SERVIÇOS COMUNS DE EMPRESA ESPECIALIZADA EM\nMANUTENÇÃO/REPAROS DE EQUIPAMENTOS E MÁQUINAS DE REFEITÓRIO, COZINHA INDUSTRIAL E ESTOQUE DE ALIMENTOS,\n",
       "vigencia_inicio": "2026-03-31",
       "vigencia_fim": "2027-03-31",
-      "dias_para_vencer": 115,
+      "dias_para_vencer": 114,
       "faixa": "91 a 180 dias",
       "valor_global_teto": 85066.89,
       "situacao_api": "Ativo",
@@ -16533,7 +16533,7 @@
       "objeto": "CONTRATAÇÃO DE PRODUTOS E SERVIÇOS POR MEIO DE PACOTE DE SERVIÇOS DOS CORREIOS MEDIANTE ADESÃO AO TERMO DE CONDIÇÕES COMERCIAIS",
       "vigencia_inicio": "2024-04-09",
       "vigencia_fim": "2027-04-10",
-      "dias_para_vencer": 125,
+      "dias_para_vencer": 124,
       "faixa": "91 a 180 dias",
       "valor_global_teto": 3587.95,
       "situacao_api": "Ativo",
@@ -16592,7 +16592,7 @@
       "objeto": "DISTRIBUIÇÃO DE PUBLICIDADE LEGAL E/OU ELETRÔNICA",
       "vigencia_inicio": "2024-05-10",
       "vigencia_fim": "2027-04-25",
-      "dias_para_vencer": 140,
+      "dias_para_vencer": 139,
       "faixa": "91 a 180 dias",
       "valor_global_teto": 14013.84,
       "situacao_api": "Ativo",
@@ -16649,7 +16649,7 @@
       "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A ESCOLHA DA PROPOSTA MAIS VANTAJOSA PARA A CONTRATAÇÃO, POR DISPENSA DE LICITAÇÃO, DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇO DE HOSPEDAGEM E MANUTENÇÃO DE SÍ",
       "vigencia_inicio": "2025-05-20",
       "vigencia_fim": "2027-05-21",
-      "dias_para_vencer": 166,
+      "dias_para_vencer": 165,
       "faixa": "91 a 180 dias",
       "valor_global_teto": 9000.0,
       "situacao_api": "Ativo",
@@ -16708,7 +16708,7 @@
       "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A AQUISIÇÃO CENTRALIZADA DE PEÇAS DE VTR AGRALE ÂMBITO NACIONAL, \nNAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
       "vigencia_inicio": "2026-05-28",
       "vigencia_fim": "2027-05-28",
-      "dias_para_vencer": 173,
+      "dias_para_vencer": 172,
       "faixa": "91 a 180 dias",
       "valor_global_teto": 500000.56,
       "situacao_api": "Ativo",
@@ -16767,7 +16767,7 @@
       "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A AQUISIÇÃO CENTRALIZADA DE PEÇAS DE VTR AGRALE ÂMBITO NACIONAL, \nNAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
       "vigencia_inicio": "2026-05-28",
       "vigencia_fim": "2027-05-28",
-      "dias_para_vencer": 173,
+      "dias_para_vencer": 172,
       "faixa": "91 a 180 dias",
       "valor_global_teto": 500702.32,
       "situacao_api": "Ativo",
@@ -16826,7 +16826,7 @@
       "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A AQUISIÇÃO DE MATERIAL PARA A MANUTENÇÃO DE VTR CASCAVEL \nÂMBITO NACIONAL, NAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
       "vigencia_inicio": "2026-05-28",
       "vigencia_fim": "2027-05-28",
-      "dias_para_vencer": 173,
+      "dias_para_vencer": 172,
       "faixa": "91 a 180 dias",
       "valor_global_teto": 399999.87,
       "situacao_api": "Ativo",
@@ -16885,7 +16885,7 @@
       "objeto": "CONTRATAÇÃO DE SERVIÇOS DE PASSAGEM AÉREA.",
       "vigencia_inicio": "2022-06-09",
       "vigencia_fim": "2027-06-10",
-      "dias_para_vencer": 186,
+      "dias_para_vencer": 185,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 120006.0,
       "situacao_api": "Ativo",
@@ -16944,7 +16944,7 @@
       "objeto": "É A CONTRATAÇÃO DO SERVIÇO DE COLETA, TRANSPORTE E DISPOSIÇÃO FINAL DE RESÍDUOS  GERADOS.",
       "vigencia_inicio": "2022-06-15",
       "vigencia_fim": "2027-06-16",
-      "dias_para_vencer": 192,
+      "dias_para_vencer": 191,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 196108.8,
       "situacao_api": "Ativo",
@@ -17003,7 +17003,7 @@
       "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO DE PEÇAS GENUÍNAS E INSUMOS DA MARCA/FABRICANTE AGRALE PARA MANUTENÇÃO DA VIATURA AGRALE MARRUÁ, UTILIZANDO O CRITÉRIO DE JUL",
       "vigencia_inicio": "2026-09-02",
       "vigencia_fim": "2027-09-02",
-      "dias_para_vencer": 270,
+      "dias_para_vencer": 269,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 1149999.74,
       "situacao_api": "Ativo",
@@ -17062,7 +17062,7 @@
       "objeto": "CONTRATAÇÃO DE SERVIÇO DE SISTEMA DE CONTROLE DE PONTO, ACESSO E HORAS TRABALHADAS EM REGIME DE COMODATO PARA O BATALHÃO CENTRAL DE MANUTENÇÃO E SUPRIMENTO (BCMS) INCLUINDO INSTALAÇÃO, OPERAÇÃO E MANU",
       "vigencia_inicio": "2024-09-11",
       "vigencia_fim": "2027-09-12",
-      "dias_para_vencer": 280,
+      "dias_para_vencer": 279,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 3888.0,
       "situacao_api": "Ativo",
@@ -17119,7 +17119,7 @@
       "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A AQUISIÇÃO DE VIATURA ADMINISTRATIVAS, NAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA.",
       "vigencia_inicio": "2026-11-05",
       "vigencia_fim": "2027-10-31",
-      "dias_para_vencer": 329,
+      "dias_para_vencer": 328,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 1176235.0,
       "situacao_api": "Ativo",
@@ -17176,7 +17176,7 @@
       "objeto": "EVENTUAL AQUISIÇÃO EM ÂMBITO NACIONAL DE PEÇAS DE VIATURAS AGRALE PARA USO NOS PARQUES REGIONAIS DE MANUTENÇÃO E UNIDADES LOGÍSTICAS RESPONSÁVEIS PELA MANUTENÇÃO DE 3° ESCALÃO  ESPECIFICADO NOS ITENS ",
       "vigencia_inicio": "2026-11-11",
       "vigencia_fim": "2027-11-11",
-      "dias_para_vencer": 340,
+      "dias_para_vencer": 339,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 650000.0,
       "situacao_api": "Ativo",
@@ -17235,7 +17235,7 @@
       "objeto": "CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE ENERGIA ELÉTRICA NA MODALIDADE VAREJISTA, A PARTIR DE 14/03/2025 PARA O PERÍODO DE TRANSIÇÃO E COM FORNECIMENTO EFETIVO EM 01/11/2025, COM AQUISIÇÃO DE ENER",
       "vigencia_inicio": "2025-05-08",
       "vigencia_fim": "2030-11-08",
-      "dias_para_vencer": 1433,
+      "dias_para_vencer": 1432,
       "faixa": "mais de 365 dias",
       "valor_global_teto": 199532.2,
       "situacao_api": "Ativo",
@@ -17294,7 +17294,7 @@
       "objeto": "CONTRATAÇÃO DE SERVIÇO DE FORNECIMENTO DE ENERGIA ELÉTRICA",
       "vigencia_inicio": "2020-11-25",
       "vigencia_fim": "2061-11-24",
-      "dias_para_vencer": 12772,
+      "dias_para_vencer": 12771,
       "faixa": "mais de 365 dias",
       "valor_global_teto": 921975.48,
       "situacao_api": "Ativo",
@@ -17353,7 +17353,7 @@
       "objeto": "CONSISTE, NA PRESTAÇÃO, POR PARTE DA CONTRATADA E DA EMPRESA RIO+SANEAMENTO BL3 SA, SOB SUAS EXCLUSIVAS RESPONSABILIDADES E DENTRO DA MELHOR TÉCNICA, DILIGÊNCIA, ZELO E PROBIDADE, DE SERVIÇOS DE ESGOT",
       "vigencia_inicio": "2025-02-26",
       "vigencia_fim": "2070-02-26",
-      "dias_para_vencer": 15788,
+      "dias_para_vencer": 15787,
       "faixa": "mais de 365 dias",
       "valor_global_teto": 836079.12,
       "situacao_api": "Ativo",
@@ -17424,7 +17424,7 @@
       "objeto": "AQUISICAO DE MATERIAL ELETRICO PARA O BMSA.",
       "vigencia_inicio": "2025-12-08",
       "vigencia_fim": "2026-12-08",
-      "dias_para_vencer": 2,
+      "dias_para_vencer": 1,
       "faixa": "até 90 dias",
       "valor_global_teto": 4000.01,
       "situacao_api": "Ativo",
@@ -17483,7 +17483,7 @@
       "objeto": "AQUISICAO DE MATERIAL DE CONSTRUCAO PARA O BMSA.",
       "vigencia_inicio": "2025-12-08",
       "vigencia_fim": "2026-12-08",
-      "dias_para_vencer": 2,
+      "dias_para_vencer": 1,
       "faixa": "até 90 dias",
       "valor_global_teto": 4999.89,
       "situacao_api": "Ativo",
@@ -17542,7 +17542,7 @@
       "objeto": "AQUISICAO DE MATERIAL DE CONSTRUCAO PARA O BMSA.",
       "vigencia_inicio": "2025-12-08",
       "vigencia_fim": "2026-12-08",
-      "dias_para_vencer": 2,
+      "dias_para_vencer": 1,
       "faixa": "até 90 dias",
       "valor_global_teto": 10988.32,
       "situacao_api": "Ativo",
@@ -17601,7 +17601,7 @@
       "objeto": "CONTRATACAO DE RECARGA DE EXTINTORES PARA O BMSA.",
       "vigencia_inicio": "2025-12-12",
       "vigencia_fim": "2026-12-12",
-      "dias_para_vencer": 6,
+      "dias_para_vencer": 5,
       "faixa": "até 90 dias",
       "valor_global_teto": 800.94,
       "situacao_api": "Ativo",
@@ -17660,7 +17660,7 @@
       "objeto": "CONTRATACAO DE SERVICO DE DEDETIZACAO PARA O BMSA.",
       "vigencia_inicio": "2025-12-12",
       "vigencia_fim": "2026-12-12",
-      "dias_para_vencer": 6,
+      "dias_para_vencer": 5,
       "faixa": "até 90 dias",
       "valor_global_teto": 2522.5,
       "situacao_api": "Ativo",
@@ -17719,7 +17719,7 @@
       "objeto": "CONTRATACAO DE SERVICO DE DESRATIZACAO PARA O BMSA.",
       "vigencia_inicio": "2025-12-23",
       "vigencia_fim": "2026-12-23",
-      "dias_para_vencer": 17,
+      "dias_para_vencer": 16,
       "faixa": "até 90 dias",
       "valor_global_teto": 407.05,
       "situacao_api": "Ativo",
@@ -17778,7 +17778,7 @@
       "objeto": "CONTRATACAO DE SERVICO DE DEDETIZACAO PARA O BMSA.",
       "vigencia_inicio": "2025-12-23",
       "vigencia_fim": "2026-12-23",
-      "dias_para_vencer": 17,
+      "dias_para_vencer": 16,
       "faixa": "até 90 dias",
       "valor_global_teto": 255.55,
       "situacao_api": "Ativo",
@@ -17837,7 +17837,7 @@
       "objeto": "PRESTAÇÃO DE SERVIÇOS DE TELEFONIA",
       "vigencia_inicio": "2024-02-02",
       "vigencia_fim": "2027-02-02",
-      "dias_para_vencer": 58,
+      "dias_para_vencer": 57,
       "faixa": "até 90 dias",
       "valor_global_teto": 537.58,
       "situacao_api": "Ativo",
@@ -17894,7 +17894,7 @@
       "objeto": "CONTRATACAO DE SERVICO DE SUBSTITUICAO DE BICO INJETOR DE AMBULANCIA JUMPER PARA SECAO DE TRANSPORTE DO BMSA.",
       "vigencia_inicio": "2026-02-11",
       "vigencia_fim": "2027-02-11",
-      "dias_para_vencer": 67,
+      "dias_para_vencer": 66,
       "faixa": "até 90 dias",
       "valor_global_teto": 2400.0,
       "situacao_api": "Ativo",
@@ -17956,7 +17956,7 @@
       "objeto": "AQUISICAO DE BOTIJAO DE GAS PARA O RANCHO DO BMSA.",
       "vigencia_inicio": "2026-02-23",
       "vigencia_fim": "2027-02-23",
-      "dias_para_vencer": 79,
+      "dias_para_vencer": 78,
       "faixa": "até 90 dias",
       "valor_global_teto": 27343.0,
       "situacao_api": "Ativo",
@@ -18018,7 +18018,7 @@
       "objeto": "AQUISICAO DE GENEROS ALIMENTICIOS PARA O RANCHO DO BMSA.",
       "vigencia_inicio": "2026-02-27",
       "vigencia_fim": "2027-02-27",
-      "dias_para_vencer": 83,
+      "dias_para_vencer": 82,
       "faixa": "até 90 dias",
       "valor_global_teto": 4800.0,
       "situacao_api": "Ativo",
@@ -18080,7 +18080,7 @@
       "objeto": "AQUISICAO DE GENEROS ALIMENTICIOS PARA O RANCHO DO BMSA.",
       "vigencia_inicio": "2026-02-27",
       "vigencia_fim": "2027-02-27",
-      "dias_para_vencer": 83,
+      "dias_para_vencer": 82,
       "faixa": "até 90 dias",
       "valor_global_teto": 5690.2,
       "situacao_api": "Ativo",
@@ -18139,7 +18139,7 @@
       "objeto": "AQUISICAO DE GENEROS ALIMENTICIOS PARA O RANCHO DO BMSA.",
       "vigencia_inicio": "2026-02-27",
       "vigencia_fim": "2027-02-27",
-      "dias_para_vencer": 83,
+      "dias_para_vencer": 82,
       "faixa": "até 90 dias",
       "valor_global_teto": 9613.0,
       "situacao_api": "Ativo",
@@ -18201,7 +18201,7 @@
       "objeto": "AQUISICAO DE GENEROS ALIMENTICIOS PARA O RANCHO DO BMSA.",
       "vigencia_inicio": "2026-02-27",
       "vigencia_fim": "2027-02-27",
-      "dias_para_vencer": 83,
+      "dias_para_vencer": 82,
       "faixa": "até 90 dias",
       "valor_global_teto": 197.0,
       "situacao_api": "Ativo",
@@ -18263,7 +18263,7 @@
       "objeto": "CONTRATAÇÃO DE SERVIÇO DE COLETA DE RESÍDUOS DA FOSFATIZAÇÃO.",
       "vigencia_inicio": "2025-05-27",
       "vigencia_fim": "2027-05-26",
-      "dias_para_vencer": 171,
+      "dias_para_vencer": 170,
       "faixa": "91 a 180 dias",
       "valor_global_teto": 27818.66,
       "situacao_api": "Ativo",
@@ -18322,7 +18322,7 @@
       "objeto": "AQUISIÇÃO DE INSUMOS PARA MANUTENÇÃO DE VIATURA BLINDADA PARA O BMSA.",
       "vigencia_inicio": "2025-06-25",
       "vigencia_fim": "2027-06-24",
-      "dias_para_vencer": 200,
+      "dias_para_vencer": 199,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 117061.6,
       "situacao_api": "Ativo",
@@ -18381,7 +18381,7 @@
       "objeto": "AQUISIÇÃO DE INSUMOS PARA MANUTENÇÃO DE VIATURA BLINDADA PARA O BMSA.",
       "vigencia_inicio": "2025-06-25",
       "vigencia_fim": "2027-06-24",
-      "dias_para_vencer": 200,
+      "dias_para_vencer": 199,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 9656.8,
       "situacao_api": "Ativo",
@@ -18440,7 +18440,7 @@
       "objeto": "AQUISIÇÃO DE INSUMOS PARA MANUTENÇÃO DE VIATURA BLINDADA PARA O BMSA.",
       "vigencia_inicio": "2025-06-25",
       "vigencia_fim": "2027-06-24",
-      "dias_para_vencer": 200,
+      "dias_para_vencer": 199,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 112816.8,
       "situacao_api": "Ativo",
@@ -18499,7 +18499,7 @@
       "objeto": "CONTRATAÇÃO DE OBRA DE ENGENHARIA PARA A EXECUÇÃO DE INFRAESTRUTURA DE REDE ELÉTRICA DE MÉDIA E BAIXA TENSÃO E ILUMINAÇÃO PÚBLICA DO BATALHÃO DE MANUTENÇÃO E SUPRIMENTO DE ARMAMENTO (BMSA).",
       "vigencia_inicio": "2025-08-08",
       "vigencia_fim": "2027-08-08",
-      "dias_para_vencer": 245,
+      "dias_para_vencer": 244,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 2418848.45,
       "situacao_api": "Ativo",
@@ -18558,7 +18558,7 @@
       "objeto": "SERVIÇO DE EMISSÃO DE PASSAGENS AEREAS",
       "vigencia_inicio": "2024-09-09",
       "vigencia_fim": "2027-09-08",
-      "dias_para_vencer": 276,
+      "dias_para_vencer": 275,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 650218.47,
       "situacao_api": "Ativo",
@@ -18617,7 +18617,7 @@
       "objeto": "CONTRATAÇÃO DE DE PRODUTOS E SERVIÇOS POR MEIO DE PACOTE DE SERVIÇOS DOS CORREIOS",
       "vigencia_inicio": "2023-10-09",
       "vigencia_fim": "2027-10-09",
-      "dias_para_vencer": 307,
+      "dias_para_vencer": 306,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 2000.0,
       "situacao_api": "Ativo",
@@ -18676,7 +18676,7 @@
       "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE COLETA, TRANSPORTE E DESTINAÇÃO FINAL DE RESÍDUOS PARA ATENDER O BATALHÃO DE MANUTENÇÃO E SUPRIMENTO DE ARMAMENTO.",
       "vigencia_inicio": "2023-11-20",
       "vigencia_fim": "2027-11-20",
-      "dias_para_vencer": 349,
+      "dias_para_vencer": 348,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 82461.12,
       "situacao_api": "Ativo",
@@ -18733,7 +18733,7 @@
       "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE IMPRESSÃO (OUTSOURCING DE IMPRESSÃO) NA MODALIDADE FRANQUIA MENSAL DE PÁGINAS MAIS EXCEDENTES, CONFORME CONDIÇÕES, QUANTIDADES E EXIG",
       "vigencia_inicio": "2024-11-27",
       "vigencia_fim": "2027-11-26",
-      "dias_para_vencer": 355,
+      "dias_para_vencer": 354,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 11617.2,
       "situacao_api": "Ativo",
@@ -18792,7 +18792,7 @@
       "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO DE\nENERGIA ELÉTRICA NA MODALIDADE VAREJISTA.",
       "vigencia_inicio": "2025-05-30",
       "vigencia_fim": "2030-11-30",
-      "dias_para_vencer": 1455,
+      "dias_para_vencer": 1454,
       "faixa": "mais de 365 dias",
       "valor_global_teto": 73459.06,
       "situacao_api": "Ativo",
@@ -18851,7 +18851,7 @@
       "objeto": "SERVIÇO DE FORNECIMENTO DE ENERGIA ELÉTRICA - LIGHT",
       "vigencia_inicio": "2017-01-02",
       "vigencia_fim": "2099-12-31",
-      "dias_para_vencer": 26688,
+      "dias_para_vencer": 26687,
       "faixa": "mais de 365 dias",
       "valor_global_teto": 8000.0,
       "situacao_api": "Ativo",
@@ -18922,7 +18922,7 @@
       "objeto": "CONTRATAÇÃO DE SERVIÇO DE AGENCIAMENTO DE VIAGENS, COMPREENDENDO RESERVA, SEGURO, EMISSÃO, MARCAÇÃO, REMARCAÇÃO E CANCELAMENTO DE PASSAGENS AÉREAS NACIONAIS, INTERNACIONAIS E RODOVIÁRIAS",
       "vigencia_inicio": "2024-05-21",
       "vigencia_fim": "2027-05-21",
-      "dias_para_vencer": 166,
+      "dias_para_vencer": 165,
       "faixa": "91 a 180 dias",
       "valor_global_teto": 110043.92,
       "situacao_api": "Ativo",
@@ -18982,7 +18982,7 @@
       "objeto": "SERVIÇO DE ADMINISTRAÇÃO E GERENCIAMENTO DE MANUTENÇÃO PREVENTIVA E CORRETIVA DOS VEÍCULOS AUTOMOTORES PERTENCENTES AO PATRIMÔNIO DA UNIÃO E DISTRIBUÍDOS AO ESTABELECIMENTO CENTRAL DE TRANSPORTES (ECT",
       "vigencia_inicio": "2022-07-26",
       "vigencia_fim": "2027-07-26",
-      "dias_para_vencer": 232,
+      "dias_para_vencer": 231,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 1790475.7,
       "situacao_api": "Ativo",
@@ -19041,7 +19041,7 @@
       "objeto": "CONTRATAÇÃO DE PUBLICIDADE LEGAL IMPRESSA E/OU ELETRÔNICA DE INTERESSE DO(A) CONTRATANTE.",
       "vigencia_inicio": "2025-07-02",
       "vigencia_fim": "2030-07-02",
-      "dias_para_vencer": 1304,
+      "dias_para_vencer": 1303,
       "faixa": "mais de 365 dias",
       "valor_global_teto": 5160.0,
       "situacao_api": "Ativo",
@@ -19098,7 +19098,7 @@
       "objeto": "PRESTAÇÃO DE SRVIÇO POSTAL DE COMUNICAÇÃO POR CORREIO JUNTO À EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS - ECT",
       "vigencia_inicio": "2023-05-05",
       "vigencia_fim": "2035-05-05",
-      "dias_para_vencer": 3072,
+      "dias_para_vencer": 3071,
       "faixa": "mais de 365 dias",
       "valor_global_teto": 13757.0,
       "situacao_api": "Ativo",
@@ -19155,7 +19155,7 @@
       "objeto": "CONTRATAÇÃO DE SERVIÇOS DE ÁGUA E ESGOTO -  FORNECIMENTO DE ÁGUA ENCANADA, TRATADA E ESGOTO DOMÉSTICO",
       "vigencia_inicio": "2021-12-01",
       "vigencia_fim": "2060-12-03",
-      "dias_para_vencer": 12416,
+      "dias_para_vencer": 12415,
       "faixa": "mais de 365 dias",
       "valor_global_teto": 267183.0,
       "situacao_api": "Ativo",
@@ -19226,7 +19226,7 @@
       "objeto": "CONTRATAÇÃO DE SERVIÇOS DE TELEFONIA MÓVEL.",
       "vigencia_inicio": "2024-04-19",
       "vigencia_fim": "2027-04-18",
-      "dias_para_vencer": 133,
+      "dias_para_vencer": 132,
       "faixa": "91 a 180 dias",
       "valor_global_teto": 4787.64,
       "situacao_api": "Ativo",
@@ -19286,7 +19286,7 @@
       "objeto": "PRESTAÇÃO DE SERVIÇOS DE POSTAGENS",
       "vigencia_inicio": "2022-06-08",
       "vigencia_fim": "2027-06-02",
-      "dias_para_vencer": 178,
+      "dias_para_vencer": 177,
       "faixa": "91 a 180 dias",
       "valor_global_teto": 360000.0,
       "situacao_api": "Ativo",
@@ -19348,7 +19348,7 @@
       "objeto": "PRESTAÇÃO DE SERVIÇOS DE POSTAGEM",
       "vigencia_inicio": "2022-06-01",
       "vigencia_fim": "2027-06-08",
-      "dias_para_vencer": 184,
+      "dias_para_vencer": 183,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 360000.0,
       "situacao_api": "Ativo",
@@ -19405,7 +19405,7 @@
       "objeto": "CONTRATAÇÃO DE SERVIÇOS COMUNS DE REFORMA DE TELHADO, \nNAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA",
       "vigencia_inicio": "2026-10-01",
       "vigencia_fim": "2027-09-30",
-      "dias_para_vencer": 298,
+      "dias_para_vencer": 297,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 125379.21,
       "situacao_api": "Ativo",
@@ -19464,7 +19464,7 @@
       "objeto": "PRESTAÇÃO DE SERVIÇOS PÚBLICOS DE ABASTECIMENTO DE ÁGUA E ESGOTAMENTO SANITÁRIO.",
       "vigencia_inicio": "2024-08-20",
       "vigencia_fim": "2029-08-19",
-      "dias_para_vencer": 987,
+      "dias_para_vencer": 986,
       "faixa": "mais de 365 dias",
       "valor_global_teto": 657506.88,
       "situacao_api": "Ativo",
@@ -19519,7 +19519,7 @@
       "objeto": "SERVIÇO DE FORNECIMENTO DE ENERGIA ELÉTRICA",
       "vigencia_inicio": "2024-10-21",
       "vigencia_fim": "2029-10-21",
-      "dias_para_vencer": 1050,
+      "dias_para_vencer": 1049,
       "faixa": "mais de 365 dias",
       "valor_global_teto": 423200.16,
       "situacao_api": "Ativo",
@@ -19578,7 +19578,7 @@
       "objeto": "PRESTAÇÃO DE SERVIÇO DE FORNECIMENTO DE ENERGIA",
       "vigencia_inicio": "2025-06-27",
       "vigencia_fim": "2030-06-27",
-      "dias_para_vencer": 1299,
+      "dias_para_vencer": 1298,
       "faixa": "mais de 365 dias",
       "valor_global_teto": 100000.0,
       "situacao_api": "Ativo",
@@ -19637,7 +19637,7 @@
       "objeto": "DISTRIBUIÇÃO, PELA CONTRATADA, DA PUBLICIDADE LEGAL IMPRESSA E/OU ELETRÔNICA DE INTERESSE DO(A) CONTRATANTE",
       "vigencia_inicio": "2025-09-12",
       "vigencia_fim": "2030-09-11",
-      "dias_para_vencer": 1375,
+      "dias_para_vencer": 1374,
       "faixa": "mais de 365 dias",
       "valor_global_teto": 44860.0,
       "situacao_api": "Ativo",
@@ -19696,7 +19696,7 @@
       "objeto": "CONTRATAÇÃO DE SERVIÇOS DE OUTSOURCING DE IMPRESSÃO NA\nMODALIDADE DE FRANQUIA MENSAL DE PÁGINAS MAIS EXCEDENTE, NAS CONDIÇÕES ESTABELECIDAS NO TERMO DE\nREFERÊNCIA DO PREGÃO ELETRÔNICO N. 90009/2025, D",
       "vigencia_inicio": "2026-09-16",
       "vigencia_fim": "2031-09-15",
-      "dias_para_vencer": 1744,
+      "dias_para_vencer": 1743,
       "faixa": "mais de 365 dias",
       "valor_global_teto": 27600.0,
       "situacao_api": "Ativo",
@@ -19755,7 +19755,7 @@
       "objeto": "CONTRATAÇÃO DE SERVIÇO DE PUBLICIDADELEGAL COM A IMPRENSA NACIONAL PARA PUBLICAÇÃONO DOU",
       "vigencia_inicio": "2015-11-09",
       "vigencia_fim": "2099-12-31",
-      "dias_para_vencer": 26688,
+      "dias_para_vencer": 26687,
       "faixa": "mais de 365 dias",
       "valor_global_teto": 6074.0,
       "situacao_api": "Ativo",
@@ -19831,7 +19831,7 @@
       "objeto": "CONTRATAÇÃO DE PRODUTOS E SERVIÇOS POR MEIO DE PACOTE DE SERVIÇOS DOS CORREIOS",
       "vigencia_inicio": "2025-01-14",
       "vigencia_fim": "2027-01-30",
-      "dias_para_vencer": 55,
+      "dias_para_vencer": 54,
       "faixa": "até 90 dias",
       "valor_global_teto": 10000.0,
       "situacao_api": "Ativo",
@@ -19891,7 +19891,7 @@
       "objeto": "O OBJETO DA PRESENTE LICITAÇÃO É A EVENTUAL CONTRATAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREDIAL SOB\nDEMANDA, NÃO CONTÍNUOS, PARA O 1º DEPÓSITO DE SUPRIMENTO, CONFORME CONDIÇÕES, QUANTIDADES E\nEXIGÊNCIAS EST",
       "vigencia_inicio": "2026-05-22",
       "vigencia_fim": "2027-05-21",
-      "dias_para_vencer": 166,
+      "dias_para_vencer": 165,
       "faixa": "91 a 180 dias",
       "valor_global_teto": 239991.0,
       "situacao_api": "Ativo",
@@ -19950,7 +19950,7 @@
       "objeto": "FORNECIMENTO DE ITENS DE ROUPAS DE BANHO, NAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA",
       "vigencia_inicio": "2026-06-23",
       "vigencia_fim": "2027-06-23",
-      "dias_para_vencer": 199,
+      "dias_para_vencer": 198,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 369900.0,
       "situacao_api": "Ativo",
@@ -20009,7 +20009,7 @@
       "objeto": "FORNECIMENTO DE ITENS DE UNIFORMES, NAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA",
       "vigencia_inicio": "2026-06-23",
       "vigencia_fim": "2027-06-23",
-      "dias_para_vencer": 199,
+      "dias_para_vencer": 198,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 544870.0,
       "situacao_api": "Ativo",
@@ -20068,7 +20068,7 @@
       "objeto": "AQUISIÇÃO DE VEÍCULO ADMINISTRATIVO SEDÃ 75 CV",
       "vigencia_inicio": "2026-07-09",
       "vigencia_fim": "2027-07-08",
-      "dias_para_vencer": 214,
+      "dias_para_vencer": 213,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 101000.0,
       "situacao_api": "Ativo",
@@ -20127,7 +20127,7 @@
       "objeto": "OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE SERVIÇOS COMUNS DE ENGENHARIA (PREVENTIVA E\nCORRETIVA), POR DEMANDA, COM MAIOR PERCENTUAL DE DESCONTO SOBRE A TABELA SINAPI/RJ, COM FORNECIMENTO\nDE MA",
       "vigencia_inicio": "2026-07-09",
       "vigencia_fim": "2027-07-09",
-      "dias_para_vencer": 215,
+      "dias_para_vencer": 214,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 120012.0,
       "situacao_api": "Ativo",
@@ -20186,7 +20186,7 @@
       "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE SERVIÇOS COMUNS DE ENGENHARIA (PREVENTIVA E\nCORRETIVA), POR DEMANDA, COM MAIOR PERCENTUAL DE DESCONTO SOBRE A TABELA SINAPI/RJ, COM FORNECIMENTO\nDE ",
       "vigencia_inicio": "2026-07-20",
       "vigencia_fim": "2027-07-20",
-      "dias_para_vencer": 226,
+      "dias_para_vencer": 225,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 1112950.0,
       "situacao_api": "Ativo",
@@ -20245,7 +20245,7 @@
       "objeto": "FORNECIMENTO DE ITENS DE UNIFORMES",
       "vigencia_inicio": "2026-07-22",
       "vigencia_fim": "2027-07-21",
-      "dias_para_vencer": 227,
+      "dias_para_vencer": 226,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 351114.0,
       "situacao_api": "Ativo",
@@ -20304,7 +20304,7 @@
       "objeto": "PRESTAÇÃO DE SERVIÇO DE MANUTENÇÃO PREVENTIVA E CORRETIVA DAS CÂMARAS FRIGORÍFICAS DO 1º DEPÓSITO DE SUPRIMENTO. FUNDAMENTO LEGAL: LEI Nº 8.666/93. VIGÊNCIA: 01/09/2022 A 31/08/2023. VALOR TOTAL: R$ 6",
       "vigencia_inicio": "2022-09-01",
       "vigencia_fim": "2027-08-19",
-      "dias_para_vencer": 256,
+      "dias_para_vencer": 255,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 739603.04,
       "situacao_api": "Ativo",
@@ -20363,7 +20363,7 @@
       "objeto": "CONTRATAÇÃO DO FORNECIMENTO DE ITENS DE UNIFORMES, NAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA",
       "vigencia_inicio": "2026-09-10",
       "vigencia_fim": "2027-09-10",
-      "dias_para_vencer": 278,
+      "dias_para_vencer": 277,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 1142670.0,
       "situacao_api": "Ativo",
@@ -20422,7 +20422,7 @@
       "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE SERVIÇOS COMUNS DE ENGENHARIA (PREVENTIVA E CORRETIVA), POR DEMANDA, COM MAIOR PERCENTUAL DE DESCONTO SOBRE A TABELA SINAPI/RJ, COM FORNECIMENTO DE ",
       "vigencia_inicio": "2026-09-10",
       "vigencia_fim": "2027-09-10",
-      "dias_para_vencer": 278,
+      "dias_para_vencer": 277,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 133900.0,
       "situacao_api": "Ativo",
@@ -20481,7 +20481,7 @@
       "objeto": "PRESTAÇÃO DE SERVIÇOS PÚBLICOS DE ABASTECIMENTO DE ÁGUA E DE ESGOTAMENTO SANITÁRIO",
       "vigencia_inicio": "2026-09-10",
       "vigencia_fim": "2027-09-10",
-      "dias_para_vencer": 278,
+      "dias_para_vencer": 277,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 900000.0,
       "situacao_api": "Ativo",
@@ -20540,7 +20540,7 @@
       "objeto": "EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE MANUTENÇÃO PREDIAL, SOB DEMANDA, PARA ATENDER ÀS INSTALAÇÕES DO 1º DEPÓSITO DE SUPRIMENTO",
       "vigencia_inicio": "2026-09-25",
       "vigencia_fim": "2027-09-25",
-      "dias_para_vencer": 293,
+      "dias_para_vencer": 292,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 254445.1,
       "situacao_api": "Ativo",
@@ -20599,7 +20599,7 @@
       "objeto": "O OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE SERVIÇOS COMUNS DE ENGENHARIA (PREVENTIVA E\nCORRETIVA), POR DEMANDA, COM MAIOR PERCENTUAL DE DESCONTO SOBRE A TABELA SINAPI/RJ, COM FORNECIMENTO\nDE ",
       "vigencia_inicio": "2026-09-28",
       "vigencia_fim": "2027-09-29",
-      "dias_para_vencer": 297,
+      "dias_para_vencer": 296,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 257000.0,
       "situacao_api": "Ativo",
@@ -20658,7 +20658,7 @@
       "objeto": "CONTRATAÇÃO DE SERVIÇOS COMUNS E CONTINUADOS DE IMPRESSÃO CORPORATIVA POR MEIO DE OUTSOURCING, CONTEMPLANDO O FORNECIMENTO DE IMPRESSORAS MULTIFUNCIONAIS, SOFTWARE DE GERENCIAMENTO DE IMPRESSÕES, ASSI",
       "vigencia_inicio": "2026-11-17",
       "vigencia_fim": "2027-11-16",
-      "dias_para_vencer": 345,
+      "dias_para_vencer": 344,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 42096.0,
       "situacao_api": "Ativo",
@@ -20717,7 +20717,7 @@
       "objeto": "CONTRATAÇÃO DE SERVIÇOS COMUNS E CONTINUADOS DE COLETA, TRANSPORTE E DESTINAÇÃO FINAL AMBIENTALMENTE ADEQUADA DE RESÍDUOS SÓLIDOS GERADOS PELO 1º DEPÓSITO DE SUPRIMENTO",
       "vigencia_inicio": "2026-11-18",
       "vigencia_fim": "2027-11-18",
-      "dias_para_vencer": 347,
+      "dias_para_vencer": 346,
       "faixa": "181 a 365 dias",
       "valor_global_teto": 184500.0,
       "situacao_api": "Ativo",
@@ -20776,7 +20776,7 @@
       "objeto": "CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE ÁGUA E TRATAMENTO DE ESGOTO",
       "vigencia_inicio": "2025-07-10",
       "vigencia_fim": "2031-07-01",
-      "dias_para_vencer": 1668,
+      "dias_para_vencer": 1667,
       "faixa": "mais de 365 dias",
       "valor_global_teto": 700000.0,
       "situacao_api": "Ativo",
