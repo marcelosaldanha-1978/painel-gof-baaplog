@@ -1,12 +1,12 @@
 {
- "data": "2026-11-30",
- "stamp": "20261130_2354",
+ "data": "2026-12-08",
+ "stamp": "20261208_0019",
  "linhas_lidas_pncp": 10,
  "publicados": 10,
  "gravaveis": 3,
  "so_dono": 0,
  "divergencias": 1,
- "eventos": 1,
+ "eventos": 0,
  "atas_diferentes": 0,
  "contratos_ligados": 0,
  "pendencia": true,
@@ -16,12 +16,6 @@
    "pregao": "PE 108/2026",
    "tipo": "RELANCAMENTO?",
    "detalhe": "mesmo processo na UASG 160307: PE 114/2026 (seq. 23583), situacao Divulgada no PNCP. Nao consta nas observacoes da linha"
-  },
-  {
-   "linha": 9,
-   "pregao": "PE 76/2026",
-   "tipo": "evento",
-   "detalhe": "homologado: 0 -> 2203282.08"
   },
   {
    "celula": "Z9",
