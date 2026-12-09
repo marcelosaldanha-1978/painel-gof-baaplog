@@ -20,16 +20,16 @@
     "bloco": "carteira de licitações (planilha GCALC)",
     "caminho": "dados/carteira_processos.json",
     "arquivo": "carteira_processos.json",
-    "sha256": "ce3cb422219a4ed7e4a10a5781d08cb0a93ecc135c38765de81eea4d692ee6c0",
-    "data_dado": "2026-12-08"
+    "sha256": "4a100246263c2bd8151b413c4b4506268cb56c50ca7ef0cc2b79f81e7920c103",
+    "data_dado": "2026-12-09"
    },
    {
     "nome": "kpis_painel",
     "bloco": "KPI do painel GCALC",
     "caminho": "dados/kpis_painel.json",
     "arquivo": "kpis_painel.json",
-    "sha256": "68b98cf6ce07d42bc6e39a3cfccd02c45a4c1b729b04dbe02e53797999fbd819",
-    "data_dado": "2026-12-08"
+    "sha256": "767056fcd0a1fbe3990e80f16bbef3f99615592c43ccc6a76eca313194c6194f",
+    "data_dado": "2026-12-09"
    },
    {
     "nome": "atas",
@@ -102,7 +102,7 @@
    "nivel": "OK",
    "atrasado": false
   },
-  "commit": "10cc349c16ff",
+  "commit": "a8f4d7ee30d2",
   "rodape": {
    "dado_pessoal": "Favorecido identificado; CPF de pessoa física mascarado.",
    "fontes": [
@@ -117,15 +117,15 @@
      "nome": "carteira",
      "bloco": "carteira de licitações (planilha GCALC)",
      "caminho": "dados/carteira_processos.json",
-     "data_dado": "2026-12-08",
-     "sha256": "ce3cb422219a4ed7e4a10a5781d08cb0a93ecc135c38765de81eea4d692ee6c0"
+     "data_dado": "2026-12-09",
+     "sha256": "4a100246263c2bd8151b413c4b4506268cb56c50ca7ef0cc2b79f81e7920c103"
     },
     {
      "nome": "kpis_painel",
      "bloco": "KPI do painel GCALC",
      "caminho": "dados/kpis_painel.json",
-     "data_dado": "2026-12-08",
-     "sha256": "68b98cf6ce07d42bc6e39a3cfccd02c45a4c1b729b04dbe02e53797999fbd819"
+     "data_dado": "2026-12-09",
+     "sha256": "767056fcd0a1fbe3990e80f16bbef3f99615592c43ccc6a76eca313194c6194f"
     },
     {
      "nome": "atas",
@@ -183,7 +183,7 @@
    ],
    "vigia": "Vigia da ponte: última conferência em 08/12/2026 às 13h40 (OK).",
    "vigia_atrasado": false,
-   "versao": "Motor v0.5 · código 10cc349c16ff"
+   "versao": "Motor v0.5 · código a8f4d7ee30d2"
   }
  },
  "b1": {
@@ -633,8 +633,8 @@
    "nao_publicados": 2
   },
   "kpis_painel": {
-   "lido_em": "2026-12-08",
-   "origem": "Planilha GCALC_BAAPLOG_-_VF, lida em 2026-12-08 pela conta de serviço só de leitura (gof-painel-leitura@claude-workspace-mcp-486219.iam.gserviceaccount.com); aba Painel, linha 5 (A5:E5)",
+   "lido_em": "2026-12-09",
+   "origem": "Planilha GCALC_BAAPLOG_-_VF, lida em 2026-12-09 pela conta de serviço só de leitura (gof-painel-leitura@claude-workspace-mcp-486219.iam.gserviceaccount.com); aba Painel, linha 5 (A5:E5)",
    "processos": "12",
    "valor_estimado": "R$ 75.312.730,52",
    "score_bsc": "66,9%",
