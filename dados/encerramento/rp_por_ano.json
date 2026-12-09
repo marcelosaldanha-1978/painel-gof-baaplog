@@ -119,14 +119,14 @@
    "bloqueio": "2027-06-30",
    "cancelamento": "2028-12-31",
    "inscrito": 2895629.07,
-   "liquidado": 2745032.94,
+   "liquidado": 2761614.68,
    "cancelado": 41474.38,
-   "a_liquidar": 109121.75,
+   "a_liquidar": 92540.01,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 96.23
+   "indice": 96.8
   },
   {
    "omds": "BMSA",
@@ -167,14 +167,14 @@
    "bloqueio": "2027-06-30",
    "cancelamento": "2028-12-31",
    "inscrito": 2344747.89,
-   "liquidado": 2262596.23,
+   "liquidado": 2267445.78,
    "cancelado": 165.42,
-   "a_liquidar": 81986.24,
+   "a_liquidar": 77136.69,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 96.5
+   "indice": 96.71
   },
   {
    "omds": "ECT",
@@ -437,28 +437,28 @@
    "bloqueio": "2027-06-30",
    "cancelamento": "2028-12-31",
    "inscrito": 2910036.7,
-   "liquidado": 2759440.57,
+   "liquidado": 2776022.31,
    "cancelado": 41474.38,
-   "a_liquidar": 109121.75,
+   "a_liquidar": 92540.01,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 96.25
+   "indice": 96.82
   },
   {
    "omds": "BMSA",
    "rotulo": "BMSA",
    "ano": "total",
    "inscrito": 2918728.86,
-   "liquidado": 2763152.73,
+   "liquidado": 2779734.47,
    "cancelado": 46454.38,
-   "a_liquidar": 109121.75,
+   "a_liquidar": 92540.01,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 96.26
+   "indice": 96.83
   },
   {
    "omds": "ECT",
@@ -483,28 +483,28 @@
    "bloqueio": "2027-06-30",
    "cancelamento": "2028-12-31",
    "inscrito": 2345171.89,
-   "liquidado": 2263020.23,
+   "liquidado": 2267869.78,
    "cancelado": 165.42,
-   "a_liquidar": 81986.24,
+   "a_liquidar": 77136.69,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 96.5
+   "indice": 96.71
   },
   {
    "omds": "ECT",
    "rotulo": "ECT",
    "ano": "total",
    "inscrito": 2345463.98,
-   "liquidado": 2263312.32,
+   "liquidado": 2268161.87,
    "cancelado": 165.42,
-   "a_liquidar": 81986.24,
+   "a_liquidar": 77136.69,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 96.5
+   "indice": 96.71
   },
   {
    "omds": "DCMun",
@@ -777,30 +777,14 @@
    "ne": "160321000012025NE000005",
    "ano": 2025,
    "favorecido": "MERU VIAGENS LTDA",
-   "a_liquidar": 21110.51,
+   "a_liquidar": 16260.96,
    "inscrito": 39371.47,
-   "liquidado": 18260.96,
+   "liquidado": 23110.51,
    "cancelado": 0.0,
    "bloqueado": 0.0,
    "em_liquidacao": 0.0,
    "objeto": "AQUISICAO DE PASSAGEM AEREA - AQ/REQ 01 DO COT DE 21JAN25 - NC 400129 DE 14JAN25 - PREGAO ELETRONICO 06/2023 UASG 160298 - CONTRATO 21/2024",
    "chave": "16029805000212024 - UASG MINUTA: 160321",
-   "modalidade": "12 · PREGAO"
-  },
-  {
-   "omds": "BMSA",
-   "ug": "160304",
-   "ne": "160304000012025NE000411",
-   "ano": 2025,
-   "favorecido": "UNIVERSAL IMPORTACAO EXPORTACAO E COMERCIO LIMITADA",
-   "a_liquidar": 16581.74,
-   "inscrito": 49996.0,
-   "liquidado": 33414.26,
-   "cancelado": 0.0,
-   "bloqueado": 0.0,
-   "em_liquidacao": 0.0,
-   "objeto": "AQUISICAO DE ACESSORIOS PARA CASCAVEL PARA OFICINA DO BMSA // UGNP 160450 - 90011/2024 // 2025NC000254 - COEX // ATENDE A REQ 98 - SECAO DE MANUTENCAO.",
-   "chave": "16045005900112024 - UASG MINUTA: 160304",
    "modalidade": "12 · PREGAO"
   },
   {
@@ -932,10 +916,10 @@
    "modalidade": "06 · DISPENSA DE LICITACAO"
   }
  ],
- "data_dado": "2026-12-07",
+ "data_dado": "2026-12-08",
  "avisos": {},
  "nes": 604,
  "conferencia": "Σ 631100000 por NE = item 43 da régua em todas as UG; Σ531 = Σ631 em cada NE",
  "criterio_indice": "(liquidado + cancelado) ÷ (inscrito + reinscrito), Diretriz 26-27",
- "fonte": "TG, assinatura «GOF-BaApLog-CONF-RPNP por NE» (2026-12-08_rpnp_por_ne.csv (assinatura do TG via ponte))"
+ "fonte": "TG, assinatura «GOF-BaApLog-CONF-RPNP por NE» (2026-12-09_rpnp_por_ne.csv (assinatura do TG via ponte))"
 }

@@ -1,22 +1,22 @@
 {
- "data_dado": "2026-12-07",
+ "data_dado": "2026-12-08",
  "por_ug": [
   {
    "ug": "160238",
    "omds": "Cmdo BaApLog",
    "n_ne": 3,
-   "valor": 76855.32,
+   "valor": 82270.32,
    "por_tipo": {
     "diárias": {
      "n_ne": 3,
-     "valor": 76855.32
+     "valor": 82270.32
     }
    },
    "ne": [
     {
      "ne": "160238000012026NE000017",
      "tipo": "diárias",
-     "valor": 74270.32
+     "valor": 79685.32
     },
     {
      "ne": "160238000012026NE000265",
@@ -81,11 +81,11 @@
    "ug": "160321",
    "omds": "ECT",
    "n_ne": 6,
-   "valor": 180648.5,
+   "valor": 163578.5,
    "por_tipo": {
     "diárias": {
      "n_ne": 2,
-     "valor": 148648.5
+     "valor": 131578.5
     },
     "suprimento de fundos": {
      "n_ne": 4,
@@ -101,7 +101,7 @@
     {
      "ne": "160321000012026NE000227",
      "tipo": "diárias",
-     "valor": 134468.0
+     "valor": 117398.0
     },
     {
      "ne": "160321000012026NE000263",
@@ -199,8 +199,8 @@
   }
  ],
  "n_ne": 20,
- "total": 279998.12,
+ "total": 268343.12,
  "conferencia": "Σ (622920101 + 622920102) por UG = item 24 da régua, mesma data, ao centavo",
  "regra": "Diretriz 6.d.3 da Portaria SEF/C Ex nº 399/2026: vedada a inscrição em RPNP; liquidar ou anular",
- "fonte": "TG, assinatura «GOF-BaApLog-CONF-A liquidar por NE e natureza detalhada» (2026-12-08_a_liquidar_natureza.csv, via ponte)"
+ "fonte": "TG, assinatura «GOF-BaApLog-CONF-A liquidar por NE e natureza detalhada» (2026-12-09_a_liquidar_natureza.csv, via ponte)"
 }
