@@ -20,16 +20,16 @@
     "bloco": "carteira de licitações (planilha GCALC)",
     "caminho": "dados/carteira_processos.json",
     "arquivo": "carteira_processos.json",
-    "sha256": "4a100246263c2bd8151b413c4b4506268cb56c50ca7ef0cc2b79f81e7920c103",
-    "data_dado": "2026-12-09"
+    "sha256": "297c848e3520b143160c9bf1de28a6ea3e648b761a374ef5f69000a55f3d3648",
+    "data_dado": "2026-12-10"
    },
    {
     "nome": "kpis_painel",
     "bloco": "KPI do painel GCALC",
     "caminho": "dados/kpis_painel.json",
     "arquivo": "kpis_painel.json",
-    "sha256": "767056fcd0a1fbe3990e80f16bbef3f99615592c43ccc6a76eca313194c6194f",
-    "data_dado": "2026-12-09"
+    "sha256": "305e3fc7f90d7e4f88cabf116d7f2df87cfe5c91d4420a105147ae7344adbf1a",
+    "data_dado": "2026-12-10"
    },
    {
     "nome": "atas",
@@ -97,12 +97,12 @@
   "data_portal": "2026-11-30",
   "data_tg": "2026-12-08",
   "vigia": {
-   "hora": "2026-12-09 05:40",
-   "estado": "AGUARDANDO_MONTAGEM",
-   "nivel": "AVISO",
+   "hora": "2026-12-09 13:40",
+   "estado": "OK",
+   "nivel": "OK",
    "atrasado": false
   },
-  "commit": "0bebab603194",
+  "commit": "8147bc5d0968",
   "rodape": {
    "dado_pessoal": "Favorecido identificado; CPF de pessoa física mascarado.",
    "fontes": [
@@ -117,15 +117,15 @@
      "nome": "carteira",
      "bloco": "carteira de licitações (planilha GCALC)",
      "caminho": "dados/carteira_processos.json",
-     "data_dado": "2026-12-09",
-     "sha256": "4a100246263c2bd8151b413c4b4506268cb56c50ca7ef0cc2b79f81e7920c103"
+     "data_dado": "2026-12-10",
+     "sha256": "297c848e3520b143160c9bf1de28a6ea3e648b761a374ef5f69000a55f3d3648"
     },
     {
      "nome": "kpis_painel",
      "bloco": "KPI do painel GCALC",
      "caminho": "dados/kpis_painel.json",
-     "data_dado": "2026-12-09",
-     "sha256": "767056fcd0a1fbe3990e80f16bbef3f99615592c43ccc6a76eca313194c6194f"
+     "data_dado": "2026-12-10",
+     "sha256": "305e3fc7f90d7e4f88cabf116d7f2df87cfe5c91d4420a105147ae7344adbf1a"
     },
     {
      "nome": "atas",
@@ -181,9 +181,9 @@
     "Crédito em tela e RPNP: TG, assinaturas entregues em 09/12 (dados até 08/12). Vencido = saldo da célula coberto por NC de outra UG com prazo escrito anterior a 09/12; NC de «empenho imediato» conta como vencida; piso e teto porque o TG não dá saldo por NC; ajuste de ND da própria UG não é rastreado à NC de origem (piso conservador). Etiqueta pela Portaria: a UGR recolhe todo o crédito em tela em 26/11; depois disso, saldo sem prazo escrito futuro (ou prorrogação registrada) fica «fora da Portaria»; menos de R$ 10 é resíduo.",
     "Empenho e liquidação: TG, assinatura «GOF-BaApLog-CONF-Emissao 5229 x execucao 6229 por NE 2026» (contas 6229201xx), pela «ponte do TG da BaApLog»; a liquidar = 622920101 + 622920102; liquidado = 622920103 + 622920104; idade em dias corridos desde a emissão."
    ],
-   "vigia": "Vigia da ponte: última conferência em 09/12/2026 às 05h40 (AGUARDANDO_MONTAGEM).",
+   "vigia": "Vigia da ponte: última conferência em 09/12/2026 às 13h40 (OK).",
    "vigia_atrasado": false,
-   "versao": "Motor v0.5 · código 0bebab603194"
+   "versao": "Motor v0.5 · código 8147bc5d0968"
   }
  },
  "b1": {
@@ -633,8 +633,8 @@
    "nao_publicados": 2
   },
   "kpis_painel": {
-   "lido_em": "2026-12-09",
-   "origem": "Planilha GCALC_BAAPLOG_-_VF, lida em 2026-12-09 pela conta de serviço só de leitura (gof-painel-leitura@claude-workspace-mcp-486219.iam.gserviceaccount.com); aba Painel, linha 5 (A5:E5)",
+   "lido_em": "2026-12-10",
+   "origem": "Planilha GCALC_BAAPLOG_-_VF, lida em 2026-12-10 pela conta de serviço só de leitura (gof-painel-leitura@claude-workspace-mcp-486219.iam.gserviceaccount.com); aba Painel, linha 5 (A5:E5)",
    "processos": "12",
    "valor_estimado": "R$ 75.312.730,52",
    "score_bsc": "66,9%",
