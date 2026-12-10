@@ -1,22 +1,22 @@
 {
- "data_dado": "2026-12-08",
+ "data_dado": "2026-12-09",
  "por_ug": [
   {
    "ug": "160238",
    "omds": "Cmdo BaApLog",
    "n_ne": 3,
-   "valor": 82270.32,
+   "valor": 73435.32,
    "por_tipo": {
     "diárias": {
      "n_ne": 3,
-     "valor": 82270.32
+     "valor": 73435.32
     }
    },
    "ne": [
     {
      "ne": "160238000012026NE000017",
      "tipo": "diárias",
-     "valor": 79685.32
+     "valor": 70850.32
     },
     {
      "ne": "160238000012026NE000265",
@@ -52,16 +52,12 @@
   {
    "ug": "160307",
    "omds": "1º D Sup",
-   "n_ne": 2,
-   "valor": 2485.0,
+   "n_ne": 1,
+   "valor": 300.0,
    "por_tipo": {
     "ajuda de custo": {
      "n_ne": 1,
      "valor": 300.0
-    },
-    "diárias": {
-     "n_ne": 1,
-     "valor": 2185.0
     }
    },
    "ne": [
@@ -69,11 +65,6 @@
      "ne": "160307000012026NE000387",
      "tipo": "ajuda de custo",
      "valor": 300.0
-    },
-    {
-     "ne": "160307000012026NE000509",
-     "tipo": "diárias",
-     "valor": 2185.0
     }
    ]
   },
@@ -128,16 +119,12 @@
   {
    "ug": "160329",
    "omds": "BCMS",
-   "n_ne": 2,
-   "valor": 4948.8,
+   "n_ne": 1,
+   "valor": 3615.0,
    "por_tipo": {
     "diárias": {
      "n_ne": 1,
      "valor": 3615.0
-    },
-    "indenização de transporte": {
-     "n_ne": 1,
-     "valor": 1333.8
     }
    },
    "ne": [
@@ -145,11 +132,6 @@
      "ne": "160329000012026NE000034",
      "tipo": "diárias",
      "valor": 3615.0
-    },
-    {
-     "ne": "160329000012026NE000376",
-     "tipo": "indenização de transporte",
-     "valor": 1333.8
     }
    ]
   },
@@ -198,9 +180,9 @@
    ]
   }
  ],
- "n_ne": 20,
- "total": 268343.12,
+ "n_ne": 18,
+ "total": 255989.32,
  "conferencia": "Σ (622920101 + 622920102) por UG = item 24 da régua, mesma data, ao centavo",
  "regra": "Diretriz 6.d.3 da Portaria SEF/C Ex nº 399/2026: vedada a inscrição em RPNP; liquidar ou anular",
- "fonte": "TG, assinatura «GOF-BaApLog-CONF-A liquidar por NE e natureza detalhada» (2026-12-09_a_liquidar_natureza.csv, via ponte)"
+ "fonte": "TG, assinatura «GOF-BaApLog-CONF-A liquidar por NE e natureza detalhada» (2026-12-10_a_liquidar_natureza.csv, via ponte)"
 }

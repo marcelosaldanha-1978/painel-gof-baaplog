@@ -119,14 +119,14 @@
    "bloqueio": "2027-06-30",
    "cancelamento": "2028-12-31",
    "inscrito": 2895629.07,
-   "liquidado": 2761614.68,
+   "liquidado": 2826131.75,
    "cancelado": 41474.38,
-   "a_liquidar": 92540.01,
+   "a_liquidar": 28022.94,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 96.8
+   "indice": 99.03
   },
   {
    "omds": "BMSA",
@@ -167,14 +167,14 @@
    "bloqueio": "2027-06-30",
    "cancelamento": "2028-12-31",
    "inscrito": 2344747.89,
-   "liquidado": 2267445.78,
+   "liquidado": 2312140.91,
    "cancelado": 165.42,
-   "a_liquidar": 77136.69,
+   "a_liquidar": 32441.56,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 96.71
+   "indice": 98.62
   },
   {
    "omds": "ECT",
@@ -311,14 +311,14 @@
    "bloqueio": "2027-06-30",
    "cancelamento": "2028-12-31",
    "inscrito": 4586899.54,
-   "liquidado": 4390625.91,
+   "liquidado": 4446327.48,
    "cancelado": 0.0,
-   "a_liquidar": 196273.63,
+   "a_liquidar": 140572.06,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 95.72
+   "indice": 96.94
   }
  ],
  "por_omds": [
@@ -437,28 +437,28 @@
    "bloqueio": "2027-06-30",
    "cancelamento": "2028-12-31",
    "inscrito": 2910036.7,
-   "liquidado": 2776022.31,
+   "liquidado": 2840539.38,
    "cancelado": 41474.38,
-   "a_liquidar": 92540.01,
+   "a_liquidar": 28022.94,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 96.82
+   "indice": 99.04
   },
   {
    "omds": "BMSA",
    "rotulo": "BMSA",
    "ano": "total",
    "inscrito": 2918728.86,
-   "liquidado": 2779734.47,
+   "liquidado": 2844251.54,
    "cancelado": 46454.38,
-   "a_liquidar": 92540.01,
+   "a_liquidar": 28022.94,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 96.83
+   "indice": 99.04
   },
   {
    "omds": "ECT",
@@ -483,28 +483,28 @@
    "bloqueio": "2027-06-30",
    "cancelamento": "2028-12-31",
    "inscrito": 2345171.89,
-   "liquidado": 2267869.78,
+   "liquidado": 2312564.91,
    "cancelado": 165.42,
-   "a_liquidar": 77136.69,
+   "a_liquidar": 32441.56,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 96.71
+   "indice": 98.62
   },
   {
    "omds": "ECT",
    "rotulo": "ECT",
    "ano": "total",
    "inscrito": 2345463.98,
-   "liquidado": 2268161.87,
+   "liquidado": 2312857.0,
    "cancelado": 165.42,
-   "a_liquidar": 77136.69,
+   "a_liquidar": 32441.56,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 96.71
+   "indice": 98.62
   },
   {
    "omds": "DCMun",
@@ -607,28 +607,28 @@
    "bloqueio": "2027-06-30",
    "cancelamento": "2028-12-31",
    "inscrito": 4586899.54,
-   "liquidado": 4390625.91,
+   "liquidado": 4446327.48,
    "cancelado": 0.0,
-   "a_liquidar": 196273.63,
+   "a_liquidar": 140572.06,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 95.72
+   "indice": 96.94
   },
   {
    "omds": "1oDSup",
    "rotulo": "1º D Sup",
    "ano": "total",
    "inscrito": 4587248.07,
-   "liquidado": 4390974.44,
+   "liquidado": 4446676.01,
    "cancelado": 0.0,
-   "a_liquidar": 196273.63,
+   "a_liquidar": 140572.06,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 95.72
+   "indice": 96.94
   }
  ],
  "alertas": [
@@ -649,9 +649,9 @@
    "ne": "160307000012025NE000187",
    "ano": 2025,
    "favorecido": "AGUAS DO RIO 4 SPE S.A",
-   "a_liquidar": 196273.63,
+   "a_liquidar": 140572.06,
    "inscrito": 213489.1,
-   "liquidado": 17215.47,
+   "liquidado": 72917.04,
    "cancelado": 0.0,
    "bloqueado": 0.0,
    "em_liquidacao": 0.0,
@@ -706,38 +706,6 @@
    "objeto": "2025NC401268 - COLOG, DE 28 JAN 25ATENDER DESPESAS DE SERVICOS NAO EXCLUSIVOS DOS CORREIOS.",
    "chave": "16023806900062025 - UASG MINUTA: 160238",
    "modalidade": "06 · DISPENSA DE LICITACAO"
-  },
-  {
-   "omds": "BMSA",
-   "ug": "160304",
-   "ne": "160304000012025NE000460",
-   "ano": 2025,
-   "favorecido": "COMPANHIA ESTADUAL DE AGUAS E ESGOTOS CEDAE",
-   "a_liquidar": 64517.07,
-   "inscrito": 850819.11,
-   "liquidado": 786302.04,
-   "cancelado": 0.0,
-   "bloqueado": 0.0,
-   "em_liquidacao": 0.0,
-   "objeto": "CONTRATACAO DE SERVICO DE AGUA E ESGOTO PARA O BMSA // INEX 04/2025 - 160304 // 2025NC018266 - DGO // ATENDE A REQ 07 - FISCAL DE CONTRATO",
-   "chave": "16030407000102025 - UASG MINUTA: 160304",
-   "modalidade": "07 · INEXIGIBILIDADE"
-  },
-  {
-   "omds": "ECT",
-   "ug": "160321",
-   "ne": "160321000012025NE000034",
-   "ano": 2025,
-   "favorecido": "AGUAS DO RIO 4 SPE S.A",
-   "a_liquidar": 54286.39,
-   "inscrito": 283266.83,
-   "liquidado": 228980.44,
-   "cancelado": 0.0,
-   "bloqueado": 0.0,
-   "em_liquidacao": 0.0,
-   "objeto": "VISA ATENDER DESPESAS COM SERVICO DE FORNECIMENTO DE AGUA E TRATAMENTO DE ESGOTO (SI:44) 2025NC004764 - 18FEV25 - DGO - REQUISICAO NR 01 FISC_CONTRATO/ECT CONTRATO:08/2021 - INXG:02/2021 - UASG:160321",
-   "chave": "16032107000082021 - UASG MINUTA: 160321",
-   "modalidade": "07 · INEXIGIBILIDADE"
   },
   {
    "omds": "BaApLog",
@@ -818,6 +786,22 @@
    "objeto": "MANUTENCAO E CONSERV. DE MAQUINAS E EQUIPAMENTOS - 90007/2024 - 1602462025NC409007, 23JUN25 - 160504S: 17 REC: 02/COS",
    "chave": "16024605900072024 - UASG MINUTA: 160246",
    "modalidade": "12 · PREGAO"
+  },
+  {
+   "omds": "ECT",
+   "ug": "160321",
+   "ne": "160321000012025NE000034",
+   "ano": 2025,
+   "favorecido": "AGUAS DO RIO 4 SPE S.A",
+   "a_liquidar": 9591.26,
+   "inscrito": 283266.83,
+   "liquidado": 273675.57,
+   "cancelado": 0.0,
+   "bloqueado": 0.0,
+   "em_liquidacao": 0.0,
+   "objeto": "VISA ATENDER DESPESAS COM SERVICO DE FORNECIMENTO DE AGUA E TRATAMENTO DE ESGOTO (SI:44) 2025NC004764 - 18FEV25 - DGO - REQUISICAO NR 01 FISC_CONTRATO/ECT CONTRATO:08/2021 - INXG:02/2021 - UASG:160321",
+   "chave": "16032107000082021 - UASG MINUTA: 160321",
+   "modalidade": "07 · INEXIGIBILIDADE"
   },
   {
    "omds": "ECT",
@@ -916,10 +900,10 @@
    "modalidade": "06 · DISPENSA DE LICITACAO"
   }
  ],
- "data_dado": "2026-12-08",
+ "data_dado": "2026-12-09",
  "avisos": {},
  "nes": 604,
  "conferencia": "Σ 631100000 por NE = item 43 da régua em todas as UG; Σ531 = Σ631 em cada NE",
  "criterio_indice": "(liquidado + cancelado) ÷ (inscrito + reinscrito), Diretriz 26-27",
- "fonte": "TG, assinatura «GOF-BaApLog-CONF-RPNP por NE» (2026-12-09_rpnp_por_ne.csv (assinatura do TG via ponte))"
+ "fonte": "TG, assinatura «GOF-BaApLog-CONF-RPNP por NE» (2026-12-10_rpnp_por_ne.csv (assinatura do TG via ponte))"
 }
