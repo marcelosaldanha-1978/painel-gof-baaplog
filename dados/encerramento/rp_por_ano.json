@@ -231,14 +231,14 @@
    "bloqueio": "2027-06-30",
    "cancelamento": "2028-12-31",
    "inscrito": 2287882.6,
-   "liquidado": 2063488.46,
+   "liquidado": 2163432.96,
    "cancelado": 9471.01,
-   "a_liquidar": 214923.13,
+   "a_liquidar": 114978.63,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 90.61
+   "indice": 94.97
   },
   {
    "omds": "DCMun",
@@ -311,14 +311,14 @@
    "bloqueio": "2027-06-30",
    "cancelamento": "2028-12-31",
    "inscrito": 4586899.54,
-   "liquidado": 4446327.48,
+   "liquidado": 4496443.53,
    "cancelado": 0.0,
-   "a_liquidar": 140572.06,
+   "a_liquidar": 90456.01,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 96.94
+   "indice": 98.03
   }
  ],
  "por_omds": [
@@ -545,28 +545,28 @@
    "bloqueio": "2027-06-30",
    "cancelamento": "2028-12-31",
    "inscrito": 2929253.0,
-   "liquidado": 2704655.12,
+   "liquidado": 2804599.62,
    "cancelado": 9471.01,
-   "a_liquidar": 215126.87,
+   "a_liquidar": 115182.37,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 92.66
+   "indice": 96.07
   },
   {
    "omds": "DCMun",
    "rotulo": "DC Mun",
    "ano": "total",
    "inscrito": 2949988.86,
-   "liquidado": 2706078.23,
+   "liquidado": 2806022.73,
    "cancelado": 12283.76,
-   "a_liquidar": 215126.87,
+   "a_liquidar": 115182.37,
    "em_liquidacao": 0.0,
    "bloqueado": 16500.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 92.15
+   "indice": 95.54
   },
   {
    "omds": "1oDSup",
@@ -607,28 +607,28 @@
    "bloqueio": "2027-06-30",
    "cancelamento": "2028-12-31",
    "inscrito": 4586899.54,
-   "liquidado": 4446327.48,
+   "liquidado": 4496443.53,
    "cancelado": 0.0,
-   "a_liquidar": 140572.06,
+   "a_liquidar": 90456.01,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 96.94
+   "indice": 98.03
   },
   {
    "omds": "1oDSup",
    "rotulo": "1º D Sup",
    "ano": "total",
    "inscrito": 4587248.07,
-   "liquidado": 4446676.01,
+   "liquidado": 4496792.06,
    "cancelado": 0.0,
-   "a_liquidar": 140572.06,
+   "a_liquidar": 90456.01,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 96.94
+   "indice": 98.03
   }
  ],
  "alertas": [
@@ -649,31 +649,15 @@
    "ne": "160307000012025NE000187",
    "ano": 2025,
    "favorecido": "AGUAS DO RIO 4 SPE S.A",
-   "a_liquidar": 140572.06,
+   "a_liquidar": 90456.01,
    "inscrito": 213489.1,
-   "liquidado": 72917.04,
+   "liquidado": 123033.09,
    "cancelado": 0.0,
    "bloqueado": 0.0,
    "em_liquidacao": 0.0,
    "objeto": "2025NC006585 DE 08ABR25 DA DGO , INEX 55/2025 - UGG, CONFORME REQ 13/2025 - FISCAL DE CONTRATO, FINALIDADE: ATENDER FORNECIMENTO AGUA E ESGOTO",
    "chave": "16030707000082025 - UASG MINUTA: 160307",
    "modalidade": "07 · INEXIGIBILIDADE"
-  },
-  {
-   "omds": "DCMun",
-   "ug": "160246",
-   "ne": "160246000012025NE000402",
-   "ano": 2025,
-   "favorecido": "GENAP EMPREENDIMENTOS LTDA",
-   "a_liquidar": 99944.5,
-   "inscrito": 99944.5,
-   "liquidado": 0.0,
-   "cancelado": 0.0,
-   "bloqueado": 0.0,
-   "em_liquidacao": 0.0,
-   "objeto": "MANUTENCAO E CONSERV. DE BENS IMOVEIS - PREGAO 90006/2025 - 7622002025NC42150, 22AGO25 - 160504SI: 16 REQ: 086/ALMOX",
-   "chave": "76220005900062025 - UASG MINUTA: 160246",
-   "modalidade": "12 · PREGAO"
   },
   {
    "omds": "DCMun",
@@ -900,10 +884,10 @@
    "modalidade": "06 · DISPENSA DE LICITACAO"
   }
  ],
- "data_dado": "2026-12-09",
+ "data_dado": "2026-12-10",
  "avisos": {},
  "nes": 604,
  "conferencia": "Σ 631100000 por NE = item 43 da régua em todas as UG; Σ531 = Σ631 em cada NE",
  "criterio_indice": "(liquidado + cancelado) ÷ (inscrito + reinscrito), Diretriz 26-27",
- "fonte": "TG, assinatura «GOF-BaApLog-CONF-RPNP por NE» (2026-12-10_rpnp_por_ne.csv (assinatura do TG via ponte))"
+ "fonte": "TG, assinatura «GOF-BaApLog-CONF-RPNP por NE» (2026-12-11_rpnp_por_ne.csv (assinatura do TG via ponte))"
 }
