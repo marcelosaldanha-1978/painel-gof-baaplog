@@ -3,7 +3,7 @@
   "versao_motor": "0.5",
   "regra_vinculo": "2.0",
   "base_b1": "liquido",
-  "hoje": "2026-12-12",
+  "hoje": "2026-12-13",
   "fase": "A",
   "fontes": [
    {
@@ -34,10 +34,10 @@
    {
     "nome": "atas",
     "bloco": "atas vigentes (PNCP)",
-    "caminho": "saida/atas_pncp_2026-12-12.json",
-    "arquivo": "atas_pncp_2026-12-12.json",
-    "sha256": "73849d24988153bc5aa56778b29208e9636ccad79912e5772709342b4f869a26",
-    "data_dado": "2026-12-12"
+    "caminho": "saida/atas_pncp_2026-12-13.json",
+    "arquivo": "atas_pncp_2026-12-13.json",
+    "sha256": "02d608d7af9f0fa038349d090ff631b58abd8279a32fe6c6883a41c2da2916d7",
+    "data_dado": "2026-12-13"
    },
    {
     "nome": "fichas_pncp",
@@ -102,7 +102,7 @@
    "nivel": "OK",
    "atrasado": false
   },
-  "commit": "8e242e7fd3cb",
+  "commit": "9cf63e615680",
   "rodape": {
    "dado_pessoal": "Favorecido identificado; CPF de pessoa física mascarado.",
    "fontes": [
@@ -130,9 +130,9 @@
     {
      "nome": "atas",
      "bloco": "atas vigentes (PNCP)",
-     "caminho": "saida/atas_pncp_2026-12-12.json",
-     "data_dado": "2026-12-12",
-     "sha256": "73849d24988153bc5aa56778b29208e9636ccad79912e5772709342b4f869a26"
+     "caminho": "saida/atas_pncp_2026-12-13.json",
+     "data_dado": "2026-12-13",
+     "sha256": "02d608d7af9f0fa038349d090ff631b58abd8279a32fe6c6883a41c2da2916d7"
     },
     {
      "nome": "fichas_pncp",
@@ -183,7 +183,7 @@
    ],
    "vigia": "Vigia da ponte: última conferência em 12/12/2026 às 13h40 (OK).",
    "vigia_atrasado": false,
-   "versao": "Motor v0.5 · código 8e242e7fd3cb"
+   "versao": "Motor v0.5 · código 9cf63e615680"
   }
  },
  "b1": {
@@ -654,7 +654,7 @@
     "processo": "PE 90315/2026",
     "ata": "00014/2026",
     "vigencia_fim": "2027-05-17",
-    "dias": 156
+    "dias": 155
    }
   },
   "processos": [
@@ -820,7 +820,7 @@
      "desde": "2026-11-04"
     }
    ],
-   "dias": 35
+   "dias": 36
   },
   "conferencia": {
    "data": "2026-12-08",
@@ -863,7 +863,7 @@
    ],
    "fonte": "confronto semanal planilha x PNCP/Compras.gov no runner (D19 parte 1); a gravacao do provado e sessao do Claude"
   },
-  "data_dado_atas": "2026-12-12"
+  "data_dado_atas": "2026-12-13"
  },
  "encerramento": {
   "norma": "Portaria SEF/C Ex nº 399, de 24/09/2026 (EB90-D-08.001)",
@@ -874,7 +874,7 @@
     "texto": "Data-limite para a UGE emitir NE (a UGR pode prorrogar, em caráter excepcional) e nomear em BI quem indica RPNP",
     "vencido": true,
     "dias_uteis": 0,
-    "dias_corridos": -17
+    "dias_corridos": -18
    },
    {
     "data": "2026-11-26",
@@ -882,7 +882,7 @@
     "texto": "A UGR recolhe todo o crédito que restar em tela",
     "vencido": true,
     "dias_uteis": 0,
-    "dias_corridos": -16
+    "dias_corridos": -17
    },
    {
     "data": "2026-12-03",
@@ -890,7 +890,7 @@
     "texto": "Data-limite de NE dos créditos remanejados",
     "vencido": true,
     "dias_uteis": 0,
-    "dias_corridos": -9
+    "dias_corridos": -10
    },
    {
     "data": "2026-12-04",
@@ -898,7 +898,7 @@
     "texto": "Última NC do EME ou da UGR",
     "vencido": true,
     "dias_uteis": 0,
-    "dias_corridos": -8
+    "dias_corridos": -9
    },
    {
     "data": "2026-12-15",
@@ -906,7 +906,7 @@
     "texto": "Fase interna das demandas do PCA 2027 concluída",
     "vencido": false,
     "dias_uteis": 2,
-    "dias_corridos": 3
+    "dias_corridos": 2
    },
    {
     "data": "2026-12-23",
@@ -914,7 +914,7 @@
     "texto": "Fim da indicação no SIAFI das NE a inscrever em RPNP (início em 01/12) e desbloqueio de RPNP de 2024",
     "vencido": false,
     "dias_uteis": 8,
-    "dias_corridos": 11
+    "dias_corridos": 10
    },
    {
     "data": "2026-12-30",
@@ -922,7 +922,7 @@
     "texto": "Liquidar RPNP inscrito até 2023; ordens bancárias até 14h; anular NE não indicadas",
     "vencido": false,
     "dias_uteis": 12,
-    "dias_corridos": 18
+    "dias_corridos": 17
    }
   ],
   "feriados_considerados": [
@@ -12550,10 +12550,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 16 dias",
+       "rotulo": "Fora da Portaria há 17 dias",
        "valor": 17931.68,
        "material": false,
-       "dias": 16
+       "dias": 17
       }
      },
      "167238": {
@@ -12577,10 +12577,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 16 dias",
+       "rotulo": "Fora da Portaria há 17 dias",
        "valor": 1058.32,
        "material": false,
-       "dias": 16
+       "dias": 17
       }
      }
     },
@@ -12602,10 +12602,10 @@
      "cod": "FORA",
      "nivel": 5,
      "cor": "red",
-     "rotulo": "Fora da Portaria há 16 dias",
+     "rotulo": "Fora da Portaria há 17 dias",
      "valor": 18990.0,
      "material": false,
-     "dias": 16,
+     "dias": 17,
      "n_ug": 2,
      "de_ug": 2
     }
@@ -12633,10 +12633,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 16 dias",
+       "rotulo": "Fora da Portaria há 17 dias",
        "valor": 1251.14,
        "material": false,
-       "dias": 16
+       "dias": 17
       }
      },
      "167329": {
@@ -12660,10 +12660,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 16 dias",
+       "rotulo": "Fora da Portaria há 17 dias",
        "valor": 162.38,
        "material": false,
-       "dias": 16
+       "dias": 17
       }
      }
     },
@@ -12685,10 +12685,10 @@
      "cod": "FORA",
      "nivel": 5,
      "cor": "red",
-     "rotulo": "Fora da Portaria há 16 dias",
+     "rotulo": "Fora da Portaria há 17 dias",
      "valor": 1413.52,
      "material": false,
-     "dias": 16,
+     "dias": 17,
      "n_ug": 2,
      "de_ug": 2
     }
@@ -12716,10 +12716,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 16 dias",
+       "rotulo": "Fora da Portaria há 17 dias",
        "valor": 89198.49,
        "material": false,
-       "dias": 16
+       "dias": 17
       }
      },
      "167304": {
@@ -12743,10 +12743,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 16 dias",
+       "rotulo": "Fora da Portaria há 17 dias",
        "valor": 6320.08,
        "material": false,
-       "dias": 16
+       "dias": 17
       }
      }
     },
@@ -12768,10 +12768,10 @@
      "cod": "FORA",
      "nivel": 5,
      "cor": "red",
-     "rotulo": "Fora da Portaria há 16 dias",
+     "rotulo": "Fora da Portaria há 17 dias",
      "valor": 95518.57,
      "material": false,
-     "dias": 16,
+     "dias": 17,
      "n_ug": 2,
      "de_ug": 2
     }
@@ -12879,10 +12879,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 16 dias",
+       "rotulo": "Fora da Portaria há 17 dias",
        "valor": 31305.22,
        "material": false,
-       "dias": 16
+       "dias": 17
       }
      },
      "167246": {
@@ -12906,10 +12906,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 16 dias",
+       "rotulo": "Fora da Portaria há 17 dias",
        "valor": 234.85,
        "material": false,
-       "dias": 16
+       "dias": 17
       }
      }
     },
@@ -12931,10 +12931,10 @@
      "cod": "FORA",
      "nivel": 5,
      "cor": "red",
-     "rotulo": "Fora da Portaria há 16 dias",
+     "rotulo": "Fora da Portaria há 17 dias",
      "valor": 31540.07,
      "material": false,
-     "dias": 16,
+     "dias": 17,
      "n_ug": 2,
      "de_ug": 2
     }
@@ -12988,10 +12988,10 @@
        "cod": "FORA",
        "nivel": 5,
        "cor": "red",
-       "rotulo": "Fora da Portaria há 16 dias",
+       "rotulo": "Fora da Portaria há 17 dias",
        "valor": 1471.96,
        "material": false,
-       "dias": 16
+       "dias": 17
       }
      }
     },
@@ -13013,10 +13013,10 @@
      "cod": "FORA",
      "nivel": 5,
      "cor": "red",
-     "rotulo": "Fora da Portaria há 16 dias",
+     "rotulo": "Fora da Portaria há 17 dias",
      "valor": 1471.96,
      "material": false,
-     "dias": 16,
+     "dias": 17,
      "n_ug": 1,
      "de_ug": 2
     }
