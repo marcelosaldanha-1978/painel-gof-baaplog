@@ -7,7 +7,7 @@ Recalcula, SEM importar o motor, os números que o `dados.json` publica, a parti
 sai com código 1 e a publicação não acontece (CI do `painel-gof-baaplog`).
 
 O que se recalcula:
-  B1  total e nº de NE das 6 OMDS; por OMDS, UG 160 e 167; soma dos meses = total da OMDS.
+  B1  total e nº de NE das 6 OMDS; por OMDS, UG 160 e 167; cada mês e a soma dos meses = total da OMDS.
       v2 (LOG-181): extrato versao 2 = base LIQUIDA; NE com valor 0,00 (anulada por inteiro) fora da contagem; emissao
       bruta de apoio; total liquido = total_item23 declarado no extrato; vinculo pela chave SIASG por pregao.
   B3  nº de processos, estimado e homologado somados da carteira.
@@ -222,6 +222,13 @@ def main(argv=None):
         chk("B1 %s total" % linha["omds"], round(v["160"] + v["167"], 2), linha["total"])
         chk("B1 %s ne" % linha["omds"], v["n160"] + v["n167"], linha["ne"])
         chk("B1 %s soma dos meses" % linha["omds"], round(sum(v["meses"]), 2), round(sum(linha["por_mes"]), 2))
+        # mês a mês (14/12/2026): a soma não pega valor trocado ou deslocado de um mês para outro; conferido com os 20
+        # dias de histórico versionado (dados/painel x dados/execucao), sem divergência acima de R$ 0,01
+        if len(linha["por_mes"]) != 12:
+            falhas.append("B1 %s por_mes com %d posições, esperado 12" % (linha["omds"], len(linha["por_mes"])))
+        else:
+            for m in range(12):
+                chk("B1 %s mês %02d" % (linha["omds"], m + 1), round(v["meses"][m], 2), linha["por_mes"][m])
     falhas += conferir_v24(D)  # v2.4: só age se o dados.json tiver os blocos (OM sem eles: nada muda)
     procs = cart["processos"]
     if not gcalc:  # OM sem carteira GCALC: B3 e B4 desligados no config
