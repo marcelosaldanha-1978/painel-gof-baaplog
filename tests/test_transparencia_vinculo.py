@@ -235,3 +235,35 @@ def test_seis_omds_reais_v12():
     assert (n["CONFIRMADO"], n["ALERTA"], n["CITADO_SEM_ATA"], n["AMBIGUO"], n["PROVAVEL"]) == (85, 1, 83, 34, 196)
     amb = [v for v in vin if v["nivel"] == "AMBIGUO"]
     assert round(sum(tr._num(v["valor"]) for v in amb), 2) == 203099.98
+
+
+# ---------------------------------------------------------------- HTTP 401: interrompe na primeira ocorrencia (16/12/2026)
+class _Resp401:
+    status_code = 401
+
+    def json(self):
+        return {}
+
+
+def test_portal_http_401_interrompe_a_coleta_na_primeira_requisicao(monkeypatch):
+    import datetime as dt
+
+    import requests
+    chamadas = []
+    monkeypatch.setenv("PORTAL_TRANSPARENCIA_API_KEY", "chave-ficticia-de-teste")
+    monkeypatch.setattr(tr, "PAUSA", 0)
+    monkeypatch.setattr(requests, "get", lambda *a, **k: chamadas.append(1) or _Resp401())
+    with pytest.raises(tr.ChaveRecusada, match="401"):
+        tr.coletar(dt.date(2026, 12, 14), dt.date(2026, 12, 15))  # 2 dias uteis x todas as UG: so 1 requisicao pode sair
+    assert len(chamadas) == 1
+
+
+def test_portal_main_com_chave_recusada_retorna_1_e_nao_grava(monkeypatch, tmp_path, capsys):
+    import gof_portal as gpo
+
+    def _recusa(*a, **k):
+        raise tr.ChaveRecusada("HTTP 401 em 160336 2026-12-14 p1")
+    monkeypatch.setattr(tr, "coletar", _recusa)
+    assert gpo.main(["--saida", str(tmp_path / "portal"), "--desde", "2026-12-14", "--ate", "2026-12-15"]) == 1
+    assert "chave recusada" in capsys.readouterr().out
+    assert not (tmp_path / "portal" / "extrato_portal.json").exists()
