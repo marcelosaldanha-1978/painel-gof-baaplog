@@ -36,7 +36,7 @@
     "bloco": "atas vigentes (PNCP)",
     "caminho": "saida/atas_pncp_2026-12-21.json",
     "arquivo": "atas_pncp_2026-12-21.json",
-    "sha256": "a1cd1ee324adf127333181ad0b8715dad90fde69a936bc47c0c7da88aa271b04",
+    "sha256": "bac99f0acc2a1814560c592315afa34cc008ecb40164341406d116bf80fed3d6",
     "data_dado": "2026-12-21"
    },
    {
@@ -44,8 +44,8 @@
     "bloco": "fichas PNCP da carteira GCALC",
     "caminho": "dados/pncp/ultimo.json",
     "arquivo": "ultimo.json",
-    "sha256": "5e355d51938527f395807af13f2812b0caafbc186bede252c1964c4500a8bce1",
-    "data_dado": "2026-12-08"
+    "sha256": "e348080fc5b4ea015f8f57abd8ada1d0111df5806bc968c0a4449ad90c8c9ef1",
+    "data_dado": "2026-12-21"
    },
    {
     "nome": "liquidacao",
@@ -97,12 +97,12 @@
   "data_portal": "2026-12-16",
   "data_tg": "2026-12-18",
   "vigia": {
-   "hora": "2026-12-21 05:40",
+   "hora": "2026-12-21 13:40",
    "estado": "FONTE_PARADA",
    "nivel": "AVISO",
    "atrasado": false
   },
-  "commit": "ba57d0590038",
+  "commit": "f7824a278104",
   "rodape": {
    "dado_pessoal": "Favorecido identificado; CPF de pessoa física mascarado.",
    "fontes": [
@@ -132,14 +132,14 @@
      "bloco": "atas vigentes (PNCP)",
      "caminho": "saida/atas_pncp_2026-12-21.json",
      "data_dado": "2026-12-21",
-     "sha256": "a1cd1ee324adf127333181ad0b8715dad90fde69a936bc47c0c7da88aa271b04"
+     "sha256": "bac99f0acc2a1814560c592315afa34cc008ecb40164341406d116bf80fed3d6"
     },
     {
      "nome": "fichas_pncp",
      "bloco": "fichas PNCP da carteira GCALC",
      "caminho": "dados/pncp/ultimo.json",
-     "data_dado": "2026-12-08",
-     "sha256": "5e355d51938527f395807af13f2812b0caafbc186bede252c1964c4500a8bce1"
+     "data_dado": "2026-12-21",
+     "sha256": "e348080fc5b4ea015f8f57abd8ada1d0111df5806bc968c0a4449ad90c8c9ef1"
     },
     {
      "nome": "liquidacao",
@@ -181,9 +181,9 @@
     "Crédito em tela e RPNP: TG, assinaturas entregues em 19/12 (dados até 18/12). Vencido = saldo da célula coberto por NC de outra UG com prazo escrito anterior a 19/12; NC de «empenho imediato» conta como vencida; piso e teto porque o TG não dá saldo por NC; ajuste de ND da própria UG não é rastreado à NC de origem (piso conservador). Etiqueta pela Portaria: a UGR recolhe todo o crédito em tela em 26/11; depois disso, saldo sem prazo escrito futuro (ou prorrogação registrada) fica «fora da Portaria»; menos de R$ 10 é resíduo.",
     "Empenho e liquidação: TG, assinatura «GOF-BaApLog-CONF-Emissao 5229 x execucao 6229 por NE 2026» (contas 6229201xx), pela «ponte do TG da BaApLog»; a liquidar = 622920101 + 622920102; liquidado = 622920103 + 622920104; idade em dias corridos desde a emissão."
    ],
-   "vigia": "Vigia da ponte: última conferência em 21/12/2026 às 05h40 (FONTE_PARADA).",
+   "vigia": "Vigia da ponte: última conferência em 21/12/2026 às 13h40 (FONTE_PARADA).",
    "vigia_atrasado": false,
-   "versao": "Motor v0.5 · código ba57d0590038"
+   "versao": "Motor v0.5 · código f7824a278104"
   }
  },
  "b1": {
@@ -647,7 +647,7 @@
  "b4": {
   "atas": {
    "fonte": "PNCP (atas de registro de preços dos processos da carteira)",
-   "n_vigentes": 155,
+   "n_vigentes": 156,
    "a_vencer": [],
    "limite_dias": 90,
    "proxima": {
@@ -1265,8 +1265,8 @@
   }
  },
  "capacidade": {
-  "data_coleta": "2026-12-15",
-  "extrato_tg": "2026-12-11",
+  "data_coleta": "2026-12-21",
+  "extrato_tg": "2026-12-18",
   "versao_saldo": "0.2",
   "regra": "saldo = quantidade registrada para a UASG (API do Compras.gov.br) × valor unitário − empenhado líquido pela UASG naquele item (TG); as UG 160xxx e 167xxx contam juntas",
   "limites": [
@@ -1275,19 +1275,19 @@
    "carona aprovada em ata de outro órgão sem nenhuma NE não aparece (API pública não consulta por UASG aderente)"
   ],
   "total": {
-   "registrado": 98861058.64,
-   "empenhado_tg": 11728942.0,
-   "saldo": 87132116.64,
-   "por_quantidade": 49886774.19,
-   "por_valor": 37245342.45,
-   "vence_ate_31dez": 2818846.53
+   "registrado": 98497393.11,
+   "empenhado_tg": 10822743.0,
+   "saldo": 87674650.11,
+   "por_quantidade": 50248917.64,
+   "por_valor": 37425732.47,
+   "vence_ate_31dez": 2914656.26
   },
   "por_omds": {
    "1º D Sup": {
-    "registrado": 10756507.58,
+    "registrado": 10876519.58,
     "empenhado_tg": 3033460.6,
-    "saldo": 7723046.98,
-    "por_quantidade": 7233326.17,
+    "saldo": 7843058.98,
+    "por_quantidade": 7353338.17,
     "por_valor": 489720.81,
     "vence_ate_31dez": 0.0,
     "maiores": [
@@ -1318,12 +1318,12 @@
     ]
    },
    "Cmdo BaApLog": {
-    "registrado": 46229233.14,
-    "empenhado_tg": 463781.27,
-    "saldo": 45765451.87,
-    "por_quantidade": 14709628.14,
-    "por_valor": 31055823.73,
-    "vence_ate_31dez": 2702696.26,
+    "registrado": 46355133.14,
+    "empenhado_tg": 464871.27,
+    "saldo": 45890261.87,
+    "por_quantidade": 14829938.14,
+    "por_valor": 31060323.73,
+    "vence_ate_31dez": 2823006.26,
     "maiores": [
      {
       "ata": "00002/2025",
@@ -1351,47 +1351,13 @@
      }
     ]
    },
-   "DC Mun": {
-    "registrado": 3653122.03,
-    "empenhado_tg": 518442.94,
-    "saldo": 3134679.09,
-    "por_quantidade": 3118304.49,
-    "por_valor": 16374.6,
-    "vence_ate_31dez": 33559.2,
-    "maiores": [
-     {
-      "ata": "90007/2024",
-      "compra": "90007/2024",
-      "gerenciadora": "160246",
-      "descricao": "Piso Intertravado",
-      "natureza": "POR_QUANTIDADE",
-      "saldo": 514387.54
-     },
-     {
-      "ata": "90007/2024",
-      "compra": "90007/2024",
-      "gerenciadora": "160246",
-      "descricao": "Manutenção de Telhado",
-      "natureza": "POR_QUANTIDADE",
-      "saldo": 422010.6
-     },
-     {
-      "ata": "90007/2024",
-      "compra": "90007/2024",
-      "gerenciadora": "160246",
-      "descricao": "Manutenção de Forro.",
-      "natureza": "POR_QUANTIDADE",
-      "saldo": 268000.0
-     }
-    ]
-   },
    "BMSA": {
-    "registrado": 5276884.14,
-    "empenhado_tg": 1749522.26,
-    "saldo": 3527361.88,
-    "por_quantidade": 3370004.23,
-    "por_valor": 157357.65,
-    "vence_ate_31dez": 17000.0,
+    "registrado": 5523904.76,
+    "empenhado_tg": 1792672.14,
+    "saldo": 3731232.62,
+    "por_quantidade": 3582195.95,
+    "por_valor": 149036.67,
+    "vence_ate_31dez": 89050.0,
     "maiores": [
      {
       "ata": "00021/2026",
@@ -1420,12 +1386,12 @@
     ]
    },
    "BCMS": {
-    "registrado": 29520829.41,
-    "empenhado_tg": 2912184.8,
-    "saldo": 26608644.61,
-    "por_quantidade": 21082894.95,
-    "por_valor": 5525749.66,
-    "vence_ate_31dez": 65591.07,
+    "registrado": 29642436.51,
+    "empenhado_tg": 2912571.97,
+    "saldo": 26729864.54,
+    "por_quantidade": 21019903.88,
+    "por_valor": 5709960.66,
+    "vence_ate_31dez": 2600.0,
     "maiores": [
      {
       "ata": "00002/2025",
@@ -1453,11 +1419,45 @@
      }
     ]
    },
+   "DC Mun": {
+    "registrado": 3558736.78,
+    "empenhado_tg": 457616.89,
+    "saldo": 3101119.89,
+    "por_quantidade": 3084745.29,
+    "por_valor": 16374.6,
+    "vence_ate_31dez": 0.0,
+    "maiores": [
+     {
+      "ata": "90007/2024",
+      "compra": "90007/2024",
+      "gerenciadora": "160246",
+      "descricao": "Piso Intertravado",
+      "natureza": "POR_QUANTIDADE",
+      "saldo": 514387.54
+     },
+     {
+      "ata": "90007/2024",
+      "compra": "90007/2024",
+      "gerenciadora": "160246",
+      "descricao": "Manutenção de Telhado",
+      "natureza": "POR_QUANTIDADE",
+      "saldo": 422010.6
+     },
+     {
+      "ata": "90007/2024",
+      "compra": "90007/2024",
+      "gerenciadora": "160246",
+      "descricao": "Manutenção de Forro.",
+      "natureza": "POR_QUANTIDADE",
+      "saldo": 268000.0
+     }
+    ]
+   },
    "ECT": {
-    "registrado": 3424482.34,
-    "empenhado_tg": 3051550.13,
-    "saldo": 372932.21,
-    "por_quantidade": 372616.21,
+    "registrado": 2540662.34,
+    "empenhado_tg": 2161550.13,
+    "saldo": 379112.21,
+    "por_quantidade": 378796.21,
     "por_valor": 316.0,
     "vence_ate_31dez": 0.0,
     "maiores": [
@@ -1489,12 +1489,12 @@
    }
   },
   "fora_da_coleta": {
-   "valor": 25930173.86,
-   "itens": 2433,
+   "valor": 26836372.86,
+   "itens": 2421,
    "por_classe": {
-    "COMPRA_DE_TERCEIRO_SEM_ATA_VIGENTE": 14067154.72,
+    "COMPRA_DE_TERCEIRO_SEM_ATA_VIGENTE": 14006623.67,
     "COMPRA_PROPRIA_SEM_ATA_VIGENTE": 5587628.79,
-    "MESMA_COMPRA_ITEM_FORA": 5791777.88,
+    "MESMA_COMPRA_ITEM_FORA": 6758507.93,
     "COMPRA_DE_OMDS_SEM_ATA_VIGENTE": 483612.47
    }
   },
