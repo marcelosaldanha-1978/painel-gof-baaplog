@@ -1,19 +1,19 @@
 {
 "versao": 2,
-"data_execucao": "2026-12-18",
+"data_execucao": "2026-12-21",
 "origem": [
 {
-"arquivo": "2026-12-19_emissao_sem_pessoa.tsv (assinatura do TG via ponte)",
-"sha256": "43ef6d7bfb9c3c99e28fa144be3176325e65f9364cfd64859832411558c0a378"
+"arquivo": "2026-12-22_emissao_sem_pessoa.tsv (assinatura do TG via ponte)",
+"sha256": "c781e726c788cd08dd01a4c284b4dc9dda2ec47d8ed6c0c580b3db7e0ebcda38"
 },
 {
-"arquivo": "2026-12-19_info_complementar.tsv (assinatura do TG via ponte)",
-"sha256": "61681989f6b3c8dc52334a0be30548d02de5953e825d850b7deda5d9031629ed"
+"arquivo": "2026-12-22_info_complementar.tsv (assinatura do TG via ponte)",
+"sha256": "5193ad5bc52e92be2db51bc3e66c1ac538d0dc91a851cb51b94357a9eeab4826"
 }
 ],
 "regra_vinculo": "2.0",
 "base": "liquido_6229201",
-"total_item23": 58918765.07,
+"total_item23": 61426728.06,
 "campos": [
 "documento",
 "ug",
@@ -3073,7 +3073,7 @@
 "documento": "160238000012026NE000252",
 "ug": "160238",
 "data": "30/06/2026",
-"valor": 225.0,
+"valor": 0.0,
 "valor_emitido": 225.0,
 "modalidade": "12",
 "nivel": "SIASG",
@@ -4161,7 +4161,7 @@
 "documento": "160238000012026NE000340",
 "ug": "160238",
 "data": "26/08/2026",
-"valor": 7587.0,
+"valor": 998.0,
 "valor_emitido": 7587.0,
 "modalidade": "12",
 "nivel": null,
@@ -5417,7 +5417,7 @@
 "documento": "160238000012026NE000442",
 "ug": "160238",
 "data": "05/11/2026",
-"valor": 140850.62,
+"valor": 146791.59,
 "valor_emitido": 95799.45,
 "modalidade": "12",
 "nivel": null,
@@ -6527,6 +6527,20 @@
 "documento": "160238000012026NE000532",
 "ug": "160238",
 "data": "18/12/2026",
+"valor": 0.0,
+"valor_emitido": 1858.5,
+"modalidade": "12",
+"nivel": "SIASG",
+"pregao": "PE 90013/2025",
+"candidatos": [
+"PE 90013/2025"
+],
+"chave": "160307-05-90013/2025"
+},
+{
+"documento": "160238000012026NE000533",
+"ug": "160238",
+"data": "21/12/2026",
 "valor": 1971.9,
 "valor_emitido": 1858.5,
 "modalidade": "12",
@@ -6536,6 +6550,48 @@
 "PE 90013/2025"
 ],
 "chave": "160307-05-90013/2025"
+},
+{
+"documento": "160238000012026NE000534",
+"ug": "160238",
+"data": "21/12/2026",
+"valor": 3217.0,
+"valor_emitido": 3217.0,
+"modalidade": "12",
+"nivel": "SIASG",
+"pregao": "PE 90012/2026",
+"candidatos": [
+"PE 90012/2026"
+],
+"chave": "160238-05-90012/2026"
+},
+{
+"documento": "160238000012026NE000535",
+"ug": "160238",
+"data": "21/12/2026",
+"valor": 2195.2,
+"valor_emitido": 2195.2,
+"modalidade": "12",
+"nivel": "SIASG",
+"pregao": "PE 90012/2026",
+"candidatos": [
+"PE 90012/2026"
+],
+"chave": "160238-05-90012/2026"
+},
+{
+"documento": "160238000012026NE000536",
+"ug": "160238",
+"data": "21/12/2026",
+"valor": 950.0,
+"valor_emitido": 950.0,
+"modalidade": "12",
+"nivel": "SIASG",
+"pregao": "PE 90012/2026",
+"candidatos": [
+"PE 90012/2026"
+],
+"chave": "160238-05-90012/2026"
 },
 {
 "documento": "160246000012026NE000001",
@@ -6697,7 +6753,7 @@
 "documento": "160246000012026NE000014",
 "ug": "160246",
 "data": "26/02/2026",
-"valor": 29783.79,
+"valor": 29779.79,
 "valor_emitido": 29783.79,
 "modalidade": "12",
 "nivel": null,
@@ -7837,7 +7893,7 @@
 "documento": "160246000012026NE000109",
 "ug": "160246",
 "data": "30/04/2026",
-"valor": 1200.0,
+"valor": 1300.0,
 "valor_emitido": 698.4,
 "modalidade": "06",
 "nivel": null,
@@ -8749,7 +8805,7 @@
 "documento": "160246000012026NE000185",
 "ug": "160246",
 "data": "22/06/2026",
-"valor": 2100.0,
+"valor": 2520.0,
 "valor_emitido": 420.0,
 "modalidade": "08",
 "nivel": null,
@@ -9577,7 +9633,7 @@
 "documento": "160246000012026NE000252",
 "ug": "160246",
 "data": "20/08/2026",
-"valor": 22292.24,
+"valor": 22291.98,
 "valor_emitido": 22292.24,
 "modalidade": "12",
 "nivel": null,
@@ -10913,7 +10969,7 @@
 "documento": "160246000012026NE000356",
 "ug": "160246",
 "data": "19/10/2026",
-"valor": 2158.89,
+"valor": 218.89,
 "valor_emitido": 76284.94,
 "modalidade": "12",
 "nivel": "SIASG",
@@ -11539,7 +11595,7 @@
 "documento": "160246000012026NE000407",
 "ug": "160246",
 "data": "19/11/2026",
-"valor": 3783.7,
+"valor": 243.7,
 "valor_emitido": 3783.7,
 "modalidade": "12",
 "nivel": "SIASG",
@@ -11938,6 +11994,32 @@
 "PE 90023/2025"
 ],
 "chave": "160246-05-90023/2025"
+},
+{
+"documento": "160246000012026NE000439",
+"ug": "160246",
+"data": "21/12/2026",
+"valor": 3540.0,
+"valor_emitido": 3540.0,
+"modalidade": "12",
+"nivel": null,
+"pregao": null,
+"candidatos": [],
+"chave": "110404-05-90043/2025"
+},
+{
+"documento": "160246000012026NE000440",
+"ug": "160246",
+"data": "21/12/2026",
+"valor": 1940.0,
+"valor_emitido": 1940.0,
+"modalidade": "12",
+"nivel": "SIASG",
+"pregao": "PE 90012/2026",
+"candidatos": [
+"PE 90012/2026"
+],
+"chave": "160238-05-90012/2026"
 },
 {
 "documento": "160304000012026NE000001",
@@ -13299,7 +13381,7 @@
 "documento": "160304000012026NE000114",
 "ug": "160304",
 "data": "04/05/2026",
-"valor": 2327.6,
+"valor": 2877.6,
 "valor_emitido": 1100.0,
 "modalidade": "06",
 "nivel": null,
@@ -15321,7 +15403,7 @@
 "documento": "160304000012026NE000282",
 "ug": "160304",
 "data": "13/07/2026",
-"valor": 1750.0,
+"valor": 2100.0,
 "valor_emitido": 350.0,
 "modalidade": "07",
 "nivel": null,
@@ -19166,6 +19248,18 @@
 "PE 90008/2025"
 ],
 "chave": "160329-05-90008/2025"
+},
+{
+"documento": "160304000012026NE000602",
+"ug": "160304",
+"data": "21/12/2026",
+"valor": 1482.0,
+"valor_emitido": 1482.0,
+"modalidade": "08",
+"nivel": null,
+"pregao": null,
+"candidatos": [],
+"chave": null
 },
 {
 "documento": "160307000012026NE000001",
@@ -24421,7 +24515,7 @@
 "documento": "160307000012026NE000438",
 "ug": "160307",
 "data": "01/10/2026",
-"valor": 14325.06,
+"valor": 13235.03,
 "valor_emitido": 14325.06,
 "modalidade": "12",
 "nivel": null,
@@ -24697,7 +24791,7 @@
 "documento": "160307000012026NE000461",
 "ug": "160307",
 "data": "14/10/2026",
-"valor": 60118.0,
+"valor": 50759.8,
 "valor_emitido": 60118.0,
 "modalidade": "12",
 "nivel": null,
@@ -25225,7 +25319,7 @@
 "documento": "160307000012026NE000505",
 "ug": "160307",
 "data": "03/11/2026",
-"valor": 4720.0,
+"valor": 0.0,
 "valor_emitido": 4720.0,
 "modalidade": "12",
 "nivel": null,
@@ -25297,7 +25391,7 @@
 "documento": "160307000012026NE000511",
 "ug": "160307",
 "data": "04/11/2026",
-"valor": 2760.0,
+"valor": 0.0,
 "valor_emitido": 2760.0,
 "modalidade": "12",
 "nivel": null,
@@ -25755,7 +25849,7 @@
 "documento": "160307000012026NE000549",
 "ug": "160307",
 "data": "08/12/2026",
-"valor": 6640.64,
+"valor": 0.0,
 "valor_emitido": 6640.64,
 "modalidade": "12",
 "nivel": null,
@@ -25918,6 +26012,90 @@
 "pregao": null,
 "candidatos": [],
 "chave": "160129-05-90036/2026"
+},
+{
+"documento": "160307000012026NE000563",
+"ug": "160307",
+"data": "21/12/2026",
+"valor": 2368867.37,
+"valor_emitido": 2368867.37,
+"modalidade": "12",
+"nivel": null,
+"pregao": null,
+"candidatos": [],
+"chave": "160301-05-90002/2026"
+},
+{
+"documento": "160307000012026NE000564",
+"ug": "160307",
+"data": "21/12/2026",
+"valor": 21002.64,
+"valor_emitido": 21002.64,
+"modalidade": "06",
+"nivel": null,
+"pregao": null,
+"candidatos": [],
+"chave": "160307-06-00103/2026"
+},
+{
+"documento": "160307000012026NE000565",
+"ug": "160307",
+"data": "21/12/2026",
+"valor": 4720.0,
+"valor_emitido": 4720.0,
+"modalidade": "12",
+"nivel": null,
+"pregao": null,
+"candidatos": [],
+"chave": "160298-05-00009/2026"
+},
+{
+"documento": "160307000012026NE000566",
+"ug": "160307",
+"data": "21/12/2026",
+"valor": 58884.0,
+"valor_emitido": 58884.0,
+"modalidade": "12",
+"nivel": null,
+"pregao": null,
+"candidatos": [],
+"chave": "160307-05-00106/2026"
+},
+{
+"documento": "160307000012026NE000567",
+"ug": "160307",
+"data": "21/12/2026",
+"valor": 41098.2,
+"valor_emitido": 41098.2,
+"modalidade": "12",
+"nivel": null,
+"pregao": null,
+"candidatos": [],
+"chave": "160307-05-00106/2026"
+},
+{
+"documento": "160307000012026NE000568",
+"ug": "160307",
+"data": "21/12/2026",
+"valor": 9358.2,
+"valor_emitido": 9358.2,
+"modalidade": "12",
+"nivel": null,
+"pregao": null,
+"candidatos": [],
+"chave": "160298-05-00009/2026"
+},
+{
+"documento": "160307000012026NE000569",
+"ug": "160307",
+"data": "21/12/2026",
+"valor": 6640.64,
+"valor_emitido": 6640.64,
+"modalidade": "12",
+"nivel": null,
+"pregao": null,
+"candidatos": [],
+"chave": "160455-05-90004/2025"
 },
 {
 "documento": "160321000012026NE000001",
@@ -29644,6 +29822,42 @@
 "pregao": null,
 "candidatos": [],
 "chave": "201057-05-90016/2025"
+},
+{
+"documento": "160321000012026NE000311",
+"ug": "160321",
+"data": "21/12/2026",
+"valor": 934.78,
+"valor_emitido": 934.78,
+"modalidade": "12",
+"nivel": null,
+"pregao": null,
+"candidatos": [],
+"chave": "160298-05-90019/2025"
+},
+{
+"documento": "160321000012026NE000312",
+"ug": "160321",
+"data": "21/12/2026",
+"valor": 4219.15,
+"valor_emitido": 4060.9,
+"modalidade": "12",
+"nivel": null,
+"pregao": null,
+"candidatos": [],
+"chave": "160298-05-00009/2026"
+},
+{
+"documento": "160321000012026NE000313",
+"ug": "160321",
+"data": "21/12/2026",
+"valor": 4846.0,
+"valor_emitido": 4846.0,
+"modalidade": "12",
+"nivel": null,
+"pregao": null,
+"candidatos": [],
+"chave": "160298-05-00009/2026"
 },
 {
 "documento": "160329000012026NE000001",
@@ -35903,7 +36117,7 @@
 "documento": "167238000012026NE000108",
 "ug": "167238",
 "data": "21/09/2026",
-"valor": 7226.1,
+"valor": 0.0,
 "valor_emitido": 37850.4,
 "modalidade": "12",
 "nivel": null,
@@ -36347,7 +36561,7 @@
 "documento": "167238000012026NE000144",
 "ug": "167238",
 "data": "11/12/2026",
-"valor": 650.0,
+"valor": 0.0,
 "valor_emitido": 650.0,
 "modalidade": "12",
 "nivel": "SIASG",
@@ -36408,6 +36622,18 @@
 "pregao": null,
 "candidatos": [],
 "chave": "160296-05-90034/2025"
+},
+{
+"documento": "167238000012026NE000149",
+"ug": "167238",
+"data": "21/12/2026",
+"valor": 7226.01,
+"valor_emitido": 7226.01,
+"modalidade": "12",
+"nivel": null,
+"pregao": null,
+"candidatos": [],
+"chave": "160531-05-90006/2025"
 },
 {
 "documento": "167246000012026NE000001",
@@ -38289,7 +38515,7 @@
 "documento": "167246000012026NE000156",
 "ug": "167246",
 "data": "11/12/2026",
-"valor": 973.58,
+"valor": 699.0,
 "valor_emitido": 5071.0,
 "modalidade": "12",
 "nivel": "SIASG",
@@ -38322,6 +38548,20 @@
 "pregao": null,
 "candidatos": [],
 "chave": null
+},
+{
+"documento": "167246000012026NE000159",
+"ug": "167246",
+"data": "21/12/2026",
+"valor": 274.4,
+"valor_emitido": 274.4,
+"modalidade": "12",
+"nivel": "SIASG",
+"pregao": "PE 90012/2026",
+"candidatos": [
+"PE 90012/2026"
+],
+"chave": "160238-05-90012/2026"
 },
 {
 "documento": "167304000012026NE000001",
@@ -40872,6 +41112,18 @@
 "pregao": null,
 "candidatos": [],
 "chave": "160270-05-90001/2025"
+},
+{
+"documento": "167321000012026NE000036",
+"ug": "167321",
+"data": "19/12/2026",
+"valor": 4224.24,
+"valor_emitido": 4224.24,
+"modalidade": "12",
+"nivel": null,
+"pregao": null,
+"candidatos": [],
+"chave": "160299-05-90013/2024"
 },
 {
 "documento": "167329000012026NE000001",

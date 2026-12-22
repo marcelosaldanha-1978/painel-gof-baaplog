@@ -1,5 +1,5 @@
 {
- "data_dado": "2026-12-18",
+ "data_dado": "2026-12-21",
  "por_ug": [
   {
    "ug": "160238",
@@ -60,6 +60,25 @@
      "ne": "160246000012026NE000434",
      "tipo": "ajuda de custo",
      "valor": 1718.97
+    }
+   ]
+  },
+  {
+   "ug": "160304",
+   "omds": "BMSA",
+   "n_ne": 1,
+   "valor": 1482.0,
+   "por_tipo": {
+    "indenização de transporte": {
+     "n_ne": 1,
+     "valor": 1482.0
+    }
+   },
+   "ne": [
+    {
+     "ne": "160304000012026NE000602",
+     "tipo": "indenização de transporte",
+     "valor": 1482.0
     }
    ]
   },
@@ -193,9 +212,9 @@
    ]
   }
  ],
- "n_ne": 19,
- "total": 210971.62,
+ "n_ne": 20,
+ "total": 212453.62,
  "conferencia": "Σ (622920101 + 622920102) por UG = item 24 da régua, mesma data, ao centavo",
  "regra": "Diretriz 6.d.3 da Portaria SEF/C Ex nº 399/2026: vedada a inscrição em RPNP; liquidar ou anular",
- "fonte": "TG, assinatura «GOF-BaApLog-CONF-A liquidar por NE e natureza detalhada» (2026-12-19_a_liquidar_natureza.csv, via ponte)"
+ "fonte": "TG, assinatura «GOF-BaApLog-CONF-A liquidar por NE e natureza detalhada» (2026-12-22_a_liquidar_natureza.csv, via ponte)"
 }

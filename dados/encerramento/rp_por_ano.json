@@ -167,14 +167,14 @@
    "bloqueio": "2027-06-30",
    "cancelamento": "2028-12-31",
    "inscrito": 2344747.89,
-   "liquidado": 2312150.91,
+   "liquidado": 2314943.59,
    "cancelado": 165.42,
-   "a_liquidar": 32431.56,
+   "a_liquidar": 29638.88,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 98.62
+   "indice": 98.74
   },
   {
    "omds": "ECT",
@@ -483,28 +483,28 @@
    "bloqueio": "2027-06-30",
    "cancelamento": "2028-12-31",
    "inscrito": 2345171.89,
-   "liquidado": 2312574.91,
+   "liquidado": 2315367.59,
    "cancelado": 165.42,
-   "a_liquidar": 32431.56,
+   "a_liquidar": 29638.88,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 98.62
+   "indice": 98.74
   },
   {
    "omds": "ECT",
    "rotulo": "ECT",
    "ano": "total",
    "inscrito": 2345463.98,
-   "liquidado": 2312867.0,
+   "liquidado": 2315659.68,
    "cancelado": 165.42,
-   "a_liquidar": 32431.56,
+   "a_liquidar": 29638.88,
    "em_liquidacao": 0.0,
    "bloqueado": 0.0,
    "excetuado": 0.0,
    "a_classificar": 0.0,
-   "indice": 98.62
+   "indice": 98.74
   },
   {
    "omds": "DCMun",
@@ -724,22 +724,6 @@
    "modalidade": "12 · PREGAO"
   },
   {
-   "omds": "ECT",
-   "ug": "160321",
-   "ne": "160321000012025NE000005",
-   "ano": 2025,
-   "favorecido": "MERU VIAGENS LTDA",
-   "a_liquidar": 16260.96,
-   "inscrito": 39371.47,
-   "liquidado": 23110.51,
-   "cancelado": 0.0,
-   "bloqueado": 0.0,
-   "em_liquidacao": 0.0,
-   "objeto": "AQUISICAO DE PASSAGEM AEREA - AQ/REQ 01 DO COT DE 21JAN25 - NC 400129 DE 14JAN25 - PREGAO ELETRONICO 06/2023 UASG 160298 - CONTRATO 21/2024",
-   "chave": "16029805000212024 - UASG MINUTA: 160321",
-   "modalidade": "12 · PREGAO"
-  },
-  {
    "omds": "DCMun",
    "ug": "160246",
    "ne": "160246000012025NE000408",
@@ -769,6 +753,22 @@
    "em_liquidacao": 0.0,
    "objeto": "MANUTENCAO E CONSERV. DE MAQUINAS E EQUIPAMENTOS - 90007/2024 - 1602462025NC409007, 23JUN25 - 160504S: 17 REC: 02/COS",
    "chave": "16024605900072024 - UASG MINUTA: 160246",
+   "modalidade": "12 · PREGAO"
+  },
+  {
+   "omds": "ECT",
+   "ug": "160321",
+   "ne": "160321000012025NE000005",
+   "ano": 2025,
+   "favorecido": "MERU VIAGENS LTDA",
+   "a_liquidar": 13468.28,
+   "inscrito": 39371.47,
+   "liquidado": 25903.19,
+   "cancelado": 0.0,
+   "bloqueado": 0.0,
+   "em_liquidacao": 0.0,
+   "objeto": "AQUISICAO DE PASSAGEM AEREA - AQ/REQ 01 DO COT DE 21JAN25 - NC 400129 DE 14JAN25 - PREGAO ELETRONICO 06/2023 UASG 160298 - CONTRATO 21/2024",
+   "chave": "16029805000212024 - UASG MINUTA: 160321",
    "modalidade": "12 · PREGAO"
   },
   {
@@ -868,10 +868,10 @@
    "modalidade": "07 · INEXIGIBILIDADE"
   }
  ],
- "data_dado": "2026-12-18",
+ "data_dado": "2026-12-21",
  "avisos": {},
  "nes": 604,
  "conferencia": "Σ 631100000 por NE = item 43 da régua em todas as UG; Σ531 = Σ631 em cada NE",
  "criterio_indice": "(liquidado + cancelado) ÷ (inscrito + reinscrito), Diretriz 26-27",
- "fonte": "TG, assinatura «GOF-BaApLog-CONF-RPNP por NE» (2026-12-19_rpnp_por_ne.csv (assinatura do TG via ponte))"
+ "fonte": "TG, assinatura «GOF-BaApLog-CONF-RPNP por NE» (2026-12-22_rpnp_por_ne.csv (assinatura do TG via ponte))"
 }
