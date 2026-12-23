@@ -868,10 +868,10 @@
    "modalidade": "07 · INEXIGIBILIDADE"
   }
  ],
- "data_dado": "2026-12-21",
+ "data_dado": "2026-12-22",
  "avisos": {},
  "nes": 604,
  "conferencia": "Σ 631100000 por NE = item 43 da régua em todas as UG; Σ531 = Σ631 em cada NE",
  "criterio_indice": "(liquidado + cancelado) ÷ (inscrito + reinscrito), Diretriz 26-27",
- "fonte": "TG, assinatura «GOF-BaApLog-CONF-RPNP por NE» (2026-12-22_rpnp_por_ne.csv (assinatura do TG via ponte))"
+ "fonte": "TG, assinatura «GOF-BaApLog-CONF-RPNP por NE» (2026-12-23_rpnp_por_ne.csv (assinatura do TG via ponte))"
 }
